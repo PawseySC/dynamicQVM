@@ -1,0 +1,191 @@
+2026-03-16 07:17:49,021 - INFO - DynQ Benchmark - Workload 1
+2026-03-16 07:17:49,021 - INFO - Backend: ibm_pittsburgh  Mode: simulator
+2026-03-16 07:17:49,021 - INFO - Log file: ./benchmark_results/pittsburgh/dynq/small/dynq_simulator_workload1_20260316_071749.log
+2026-03-16 07:17:49,021 - INFO - ============================================================
+
+2026-03-16 07:17:49,021 - INFO - 
+============================================================
+2026-03-16 07:17:49,022 - INFO - DynQ Benchmark - Workload 1
+2026-03-16 07:17:49,022 - INFO - ============================================================
+2026-03-16 07:17:49,022 - INFO - Backend: aer_simulator
+2026-03-16 07:17:49,022 - INFO - Execution mode: Noise Simulator
+2026-03-16 07:17:49,022 - INFO - Total circuits: 29
+2026-03-16 07:17:49,022 - INFO - Max batch size: 3
+2026-03-16 07:17:49,022 - INFO - Simulation device: GPU
+2026-03-16 07:17:49,022 - INFO - 
+============================================================
+2026-03-16 07:17:49,022 - INFO - Initializing Noise Simulator
+2026-03-16 07:17:49,022 - INFO - ============================================================
+2026-03-16 07:17:49,022 - INFO - Simulator pkl path: cache/backends/aer_simulator_backend_data.pkl
+2026-03-16 07:17:49,022 - INFO - ✓ Simulator initialized
+2026-03-16 07:17:49,022 - INFO - 
+============================================================
+2026-03-16 07:17:49,022 - INFO - Phase 1: Discovering Atomic Units
+2026-03-16 07:17:49,022 - INFO - ============================================================
+2026-03-16 07:17:49,037 - INFO - ✓ Discovered 10 atomic units in 0.01s
+2026-03-16 07:17:49,037 - INFO -   Unit sizes: [12, 14, 14, 15, 14, 15, 16, 16, 20, 20]
+2026-03-16 07:17:49,041 - INFO - 
+============================================================
+2026-03-16 07:17:49,041 - INFO - Allocating and Executing Circuits (with Retry)
+2026-03-16 07:17:49,041 - INFO - ============================================================
+2026-03-16 07:17:49,042 - INFO - 
+Batch 1: Processing circuits 1-3
+2026-03-16 07:17:49,042 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:17:49,042 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:17:49,045 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:17:49,045 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:17:49,045 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:17:49,045 - INFO -     - Circuit Depth:  57
+2026-03-16 07:17:49,046 - INFO -     - Total Gates:    165
+2026-03-16 07:17:50,449 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-209 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:50,453 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-209 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:50,454 - INFO - 
+Batch 2: Processing circuits 4-6
+2026-03-16 07:17:50,457 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:17:50,457 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:17:50,482 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:17:50,482 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:17:50,483 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:17:50,486 - INFO -     - Circuit Depth:  815
+2026-03-16 07:17:50,487 - INFO -     - Total Gates:    1555
+2026-03-16 07:17:52,466 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-210 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:52,468 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-210 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:52,470 - INFO - 
+Batch 3: Processing circuits 7-9
+2026-03-16 07:17:52,472 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:17:52,472 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:17:52,483 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:17:52,483 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:17:52,483 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:17:52,486 - INFO -     - Circuit Depth:  173
+2026-03-16 07:17:52,486 - INFO -     - Total Gates:    1251
+2026-03-16 07:17:54,765 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-211 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:54,768 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-211 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:54,770 - INFO - 
+Batch 4: Processing circuits 10-12
+2026-03-16 07:17:54,771 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:17:54,771 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:17:54,774 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:17:54,774 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:17:54,774 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:17:54,774 - INFO -     - Circuit Depth:  78
+2026-03-16 07:17:54,775 - INFO -     - Total Gates:    159
+2026-03-16 07:17:57,364 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-212 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:57,366 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-212 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:57,368 - INFO - 
+Batch 5: Processing circuits 13-15
+2026-03-16 07:17:57,369 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:17:57,369 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:17:57,375 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:17:57,375 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:17:57,376 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:17:57,377 - INFO -     - Circuit Depth:  71
+2026-03-16 07:17:57,377 - INFO -     - Total Gates:    533
+2026-03-16 07:17:59,850 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-213 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:59,852 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-213 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:17:59,854 - INFO - 
+Batch 6: Processing circuits 16-18
+2026-03-16 07:17:59,855 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:17:59,855 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:17:59,857 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:17:59,857 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:17:59,857 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:17:59,857 - INFO -     - Circuit Depth:  12
+2026-03-16 07:17:59,857 - INFO -     - Total Gates:    56
+2026-03-16 07:18:02,281 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-214 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:02,283 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-214 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:02,285 - INFO - 
+Batch 7: Processing circuits 19-21
+2026-03-16 07:18:02,286 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:18:02,286 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:18:02,291 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:18:02,291 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:18:02,291 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:18:02,292 - INFO -     - Circuit Depth:  110
+2026-03-16 07:18:02,292 - INFO -     - Total Gates:    322
+2026-03-16 07:18:04,998 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-215 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:05,001 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-215 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:05,003 - INFO - 
+Batch 8: Processing circuits 22-24
+2026-03-16 07:18:05,003 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:18:05,003 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:18:05,005 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:18:05,005 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:18:05,005 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:18:05,006 - INFO -     - Circuit Depth:  9
+2026-03-16 07:18:05,006 - INFO -     - Total Gates:    43
+2026-03-16 07:18:07,597 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-216 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:07,599 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-216 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:07,602 - INFO - 
+Batch 9: Processing circuits 25-27
+2026-03-16 07:18:07,603 - INFO -   ✓ Allocated 3/3 circuits
+2026-03-16 07:18:07,603 - INFO -   → Running on noise simulator with 3 circuits...
+2026-03-16 07:18:07,605 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:18:07,605 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:18:07,605 - INFO -     - Active Qubits:  40 qubits
+2026-03-16 07:18:07,605 - INFO -     - Circuit Depth:  34
+2026-03-16 07:18:07,605 - INFO -     - Total Gates:    90
+2026-03-16 07:18:10,309 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-217 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:10,311 - INFO -   ✗ Execution failed for 3 circuit(s): 'Number of qubits (156) in circuit-217 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:10,314 - INFO - 
+Batch 10: Processing circuits 28-29
+2026-03-16 07:18:10,314 - INFO -   ✓ Allocated 2/2 circuits
+2026-03-16 07:18:10,314 - INFO -   → Running on noise simulator with 2 circuits...
+2026-03-16 07:18:10,316 - INFO -   ℹ Combined Circuit Stats:
+2026-03-16 07:18:10,316 - INFO -     - Physical Width: 156 qubits
+2026-03-16 07:18:10,316 - INFO -     - Active Qubits:  26 qubits
+2026-03-16 07:18:10,317 - INFO -     - Circuit Depth:  28
+2026-03-16 07:18:10,317 - INFO -     - Total Gates:    102
+2026-03-16 07:18:12,980 - INFO -   ✗ Error executing circuits: 'Number of qubits (156) in circuit-218 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,983 - INFO -   ✗ Execution failed for 2 circuit(s): 'Number of qubits (156) in circuit-218 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,985 - INFO - 
+============================================================
+2026-03-16 07:18:12,985 - INFO - Benchmark Complete
+2026-03-16 07:18:12,986 - INFO - ============================================================
+2026-03-16 07:18:12,986 - INFO - Total circuits: 29
+2026-03-16 07:18:12,986 - INFO - 
+Allocation Statistics:
+2026-03-16 07:18:12,986 - INFO -   - First attempt success: 29 (100.0%)
+2026-03-16 07:18:12,986 - INFO -   - Retry success: 0 (0.0%)
+2026-03-16 07:18:12,986 - INFO -   - Final success rate: 29/29 (100.0%)
+2026-03-16 07:18:12,986 - INFO -   - Final failures: 0 circuits
+2026-03-16 07:18:12,986 - INFO - 
+Execution Statistics:
+2026-03-16 07:18:12,986 - INFO -   - Circuits executed successfully: 0 (0.0%)
+2026-03-16 07:18:12,986 - INFO -   - Execution failures: 29 circuits
+2026-03-16 07:18:12,986 - INFO - 
+Execution Failures:
+2026-03-16 07:18:12,986 - INFO -   ✗ adder_n4_0: 'Number of qubits (156) in circuit-209 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ basis_change_n3_1: 'Number of qubits (156) in circuit-209 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ basis_test_n4_2: 'Number of qubits (156) in circuit-209 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ basis_trotter_n4_3: 'Number of qubits (156) in circuit-210 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ bell_n4_4: 'Number of qubits (156) in circuit-210 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ cat_state_n4_5: 'Number of qubits (156) in circuit-210 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ deutsch_n2_6: 'Number of qubits (156) in circuit-211 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ dnn_n2_7: 'Number of qubits (156) in circuit-211 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ dnn_n8_8: 'Number of qubits (156) in circuit-211 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ error_correctiond3_n5_9: 'Number of qubits (156) in circuit-212 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ fredkin_n3_10: 'Number of qubits (156) in circuit-212 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,986 - INFO -   ✗ grover_n2_11: 'Number of qubits (156) in circuit-212 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ hs4_n4_12: 'Number of qubits (156) in circuit-213 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ ising_n10_13: 'Number of qubits (156) in circuit-213 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ iswap_n2_14: 'Number of qubits (156) in circuit-213 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ linearsolver_n3_15: 'Number of qubits (156) in circuit-214 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ lpn_n5_16: 'Number of qubits (156) in circuit-214 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ qaoa_n3_17: 'Number of qubits (156) in circuit-214 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ qaoa_n6_18: 'Number of qubits (156) in circuit-215 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ qec_en_n5_19: 'Number of qubits (156) in circuit-215 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ qft_n4_20: 'Number of qubits (156) in circuit-215 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ qrng_n4_21: 'Number of qubits (156) in circuit-216 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ quantumwalks_n2_22: 'Number of qubits (156) in circuit-216 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ simon_n6_23: 'Number of qubits (156) in circuit-216 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ teleportation_n3_24: 'Number of qubits (156) in circuit-217 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ toffoli_n3_25: 'Number of qubits (156) in circuit-217 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ variational_n4_26: 'Number of qubits (156) in circuit-217 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ vqe_n4_27: 'Number of qubits (156) in circuit-218 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO -   ✗ wstate_n3_28: 'Number of qubits (156) in circuit-218 is greater than maximum (133) in the coupling_map'
+2026-03-16 07:18:12,987 - INFO - 
+Total jobs submitted: 0
+2026-03-16 07:18:12,987 - INFO - Total time: 23.96s
+2026-03-16 07:18:12,989 - INFO - 
+✓ Results saved to: ./benchmark_results/pittsburgh/dynq/small/benchmark_results_1.json

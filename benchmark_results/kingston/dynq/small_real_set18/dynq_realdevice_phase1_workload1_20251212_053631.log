@@ -1,0 +1,68 @@
+2025-12-12 05:36:31,980 - INFO - DynQ Benchmark - Workload 1
+2025-12-12 05:36:31,980 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real_set18/dynq_realdevice_phase1_workload1_20251212_053631.log
+2025-12-12 05:36:31,980 - INFO - Mode: realdevice, Phase: phase1
+2025-12-12 05:36:31,981 - INFO - ============================================================
+
+2025-12-12 05:36:31,981 - INFO - 
+============================================================
+2025-12-12 05:36:31,981 - INFO - DynQ Benchmark - Workload 1
+2025-12-12 05:36:31,981 - INFO - ============================================================
+2025-12-12 05:36:31,981 - INFO - Backend: ibm_kingston
+2025-12-12 05:36:31,981 - INFO - Execution mode: Real Device
+2025-12-12 05:36:31,981 - INFO - Phase 2 Features: Disabled
+2025-12-12 05:36:31,981 - INFO - Total circuits: 29
+2025-12-12 05:36:31,981 - INFO - Max batch size: 18
+2025-12-12 05:36:31,981 - INFO - 
+============================================================
+2025-12-12 05:36:31,981 - INFO - Phase 1: Discovering Atomic Units
+2025-12-12 05:36:31,981 - INFO - ============================================================
+2025-12-12 05:36:33,031 - INFO - ✓ Discovered 15 atomic units in 1.05s
+2025-12-12 05:36:33,031 - INFO -   Unit sizes: [2, 3, 3, 3, 3, 7, 20, 6, 20, 20, 20, 1, 8, 20, 20]
+2025-12-12 05:36:33,037 - INFO - 
+============================================================
+2025-12-12 05:36:33,037 - INFO - Phase 2: Allocating and Executing Circuits (with Retry)
+2025-12-12 05:36:33,037 - INFO - ============================================================
+2025-12-12 05:36:33,037 - INFO - 
+Batch 1: Processing circuits 1-18
+2025-12-12 05:36:33,041 - INFO -   ✓ Allocated 14/18 circuits
+2025-12-12 05:36:33,041 - INFO -     - Single Unit: 14
+2025-12-12 05:36:33,041 - INFO -   ⚠ Failed to allocate: iswap_n2
+2025-12-12 05:36:33,041 - INFO -   ⚠ Failed to allocate: linearsolver_n3
+2025-12-12 05:36:33,041 - INFO -   ⚠ Failed to allocate: lpn_n5
+2025-12-12 05:36:33,042 - INFO -   ⚠ Failed to allocate: qaoa_n3
+2025-12-12 05:36:33,042 - INFO -   → 4 circuits will be retried in next batch
+2025-12-12 05:36:33,042 - INFO -   → Submitting job to real device with 14 circuits...
+2025-12-12 05:36:34,379 - INFO -   ✓ Job submitted: d4tjiong0u6s73d8p8b0
+2025-12-12 05:36:34,379 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:36:34,380 - INFO - 
+Batch 2: 4 retries + 11 new circuits
+2025-12-12 05:36:34,381 - INFO -   ✓ Allocated 14/15 circuits
+2025-12-12 05:36:34,381 - INFO -     - Single Unit: 14
+2025-12-12 05:36:34,381 - INFO -   ⚠ Failed to allocate: wstate_n3
+2025-12-12 05:36:34,382 - INFO -   → 1 circuits will be retried in next batch
+2025-12-12 05:36:34,382 - INFO -   → Submitting job to real device with 14 circuits...
+2025-12-12 05:36:35,245 - INFO -   ✓ Job submitted: d4tjioteastc73cg7f2g
+2025-12-12 05:36:35,245 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:36:35,245 - INFO - 
+Batch 3: 1 retries + 0 new circuits
+2025-12-12 05:36:35,246 - INFO -   ✓ Allocated 1/1 circuits
+2025-12-12 05:36:35,246 - INFO -     - Single Unit: 1
+2025-12-12 05:36:35,246 - INFO -   → Submitting job to real device with 1 circuits...
+2025-12-12 05:36:36,273 - INFO -   ✓ Job submitted: d4tjip4gk3fc73asvj90
+2025-12-12 05:36:36,274 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:36:36,274 - INFO - 
+============================================================
+2025-12-12 05:36:36,274 - INFO - Benchmark Complete
+2025-12-12 05:36:36,274 - INFO - ============================================================
+2025-12-12 05:36:36,274 - INFO - Total circuits: 29
+2025-12-12 05:36:36,274 - INFO - 
+Allocation Statistics:
+2025-12-12 05:36:36,274 - INFO -   - First attempt success: 24 circuits (82.8%)
+2025-12-12 05:36:36,274 - INFO -   - Retry success: 5 circuits (17.2%)
+2025-12-12 05:36:36,274 - INFO -   - Final success rate: 29/29 (100.0%)
+2025-12-12 05:36:36,274 - INFO -   - Final failures: 0 circuits
+2025-12-12 05:36:36,274 - INFO - 
+Total jobs submitted: 3
+2025-12-12 05:36:36,274 - INFO - Total time: 4.29s
+2025-12-12 05:36:36,278 - INFO - 
+✓ Results saved to: ./benchmark_results/kingston/dynq/small_real_set18/benchmark_results_1.json

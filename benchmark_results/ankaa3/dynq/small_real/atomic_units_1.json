@@ -1,0 +1,2124 @@
+{
+  "backend_name": "Ankaa-3",
+  "num_qubits": 80,
+  "atomic_units": [
+    {
+      "unit_id": "comm_1",
+      "qubits": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        9,
+        14,
+        15,
+        16,
+        17,
+        21,
+        22,
+        23,
+        28,
+        29,
+        30
+      ],
+      "score": 0.24681379001742537,
+      "size": 17,
+      "avg_gate_error": 0.03491086464395892,
+      "avg_readout_error": 0.029764705882352967,
+      "connectivity": 0.17647058823529413,
+      "is_connected": true,
+      "num_couplers": 24,
+      "metadata": {
+        "is_connected": true,
+        "connectivity": 0.17647058823529413,
+        "avg_gate_error": 0.03491086464395892,
+        "avg_readout_error": 0.029764705882352967
+      },
+      "subgraph_config": {
+        "name": "Ankaa-3_subgraph",
+        "directed": false,
+        "qubits": [
+          {
+            "qubit_id": 0,
+            "t1": 62.363394935260885,
+            "t2": 42.010436702266674,
+            "single_qubit_error": 0.0005030703530806147,
+            "readout_error": 0.028000000000000025,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 1,
+            "t1": 58.82847421267989,
+            "t2": 2.5037335633637525,
+            "single_qubit_error": 0.002142145841255827,
+            "readout_error": 0.03700000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 2,
+            "t1": 23.336198156309607,
+            "t2": 14.63838145743246,
+            "single_qubit_error": 0.00245199803741758,
+            "readout_error": 0.04400000000000004,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 3,
+            "t1": 50.021015998602536,
+            "t2": 35.42768794462248,
+            "single_qubit_error": 0.0010284643754123746,
+            "readout_error": 0.020000000000000018,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 7,
+            "t1": 47.06213405292203,
+            "t2": 38.53523609809173,
+            "single_qubit_error": 0.0012926229114992305,
+            "readout_error": 0.03300000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 8,
+            "t1": 43.25099521151898,
+            "t2": 24.055085910523744,
+            "single_qubit_error": 0.0015476229232995742,
+            "readout_error": 0.02200000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 9,
+            "t1": 27.840984139881897,
+            "t2": 12.950593885729944,
+            "single_qubit_error": 0.0018377497554880051,
+            "readout_error": 0.03600000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 14,
+            "t1": 33.254819963079996,
+            "t2": 22.878222537769943,
+            "single_qubit_error": 0.0012175916932180009,
+            "readout_error": 0.02400000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 15,
+            "t1": 35.24928973486219,
+            "t2": 18.953681432787302,
+            "single_qubit_error": 0.0012552466058224354,
+            "readout_error": 0.04600000000000004,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 16,
+            "t1": 32.89903236680658,
+            "t2": 20.522223785901517,
+            "single_qubit_error": 0.0010996124348315872,
+            "readout_error": 0.016000000000000014,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 17,
+            "t1": 37.82286008102709,
+            "t2": 24.998482064386707,
+            "single_qubit_error": 0.05874118165691322,
+            "readout_error": 0.04400000000000004,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 21,
+            "t1": 49.69778969221572,
+            "t2": 19.67030636507161,
+            "single_qubit_error": 0.002648757944030411,
+            "readout_error": 0.010000000000000009,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 22,
+            "t1": 23.975349451310635,
+            "t2": 19.254841790994348,
+            "single_qubit_error": 0.0016468772316927671,
+            "readout_error": 0.009000000000000008,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 23,
+            "t1": 32.05718646848155,
+            "t2": 17.684604358914058,
+            "single_qubit_error": 0.0010475423762648095,
+            "readout_error": 0.03300000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 28,
+            "t1": 18.516674476387607,
+            "t2": 23.578160435189233,
+            "single_qubit_error": 0.0023865653972792167,
+            "readout_error": 0.027000000000000024,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 29,
+            "t1": 22.875968342050967,
+            "t2": 19.12267478143548,
+            "single_qubit_error": 0.002242057197027192,
+            "readout_error": 0.040000000000000036,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 30,
+            "t1": 35.91733768626426,
+            "t2": 22.48236931601255,
+            "single_qubit_error": 0.0011325687176612087,
+            "readout_error": 0.03700000000000003,
+            "frequency": null,
+            "metadata": {}
+          }
+        ],
+        "couplers": [
+          {
+            "qubit_pair": [
+              7,
+              0
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              1,
+              0
+            ],
+            "gate_error": 0.03533130514953764,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              2,
+              1
+            ],
+            "gate_error": 0.02892679551875421,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              8,
+              1
+            ],
+            "gate_error": 0.01983675077703917,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              9,
+              2
+            ],
+            "gate_error": 0.007581913459640766,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              3,
+              2
+            ],
+            "gate_error": 0.009632934516320746,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              8,
+              7
+            ],
+            "gate_error": 0.006008184376414372,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              14,
+              7
+            ],
+            "gate_error": 0.00587418249362015,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              9,
+              8
+            ],
+            "gate_error": 0.009590731444406586,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              15,
+              8
+            ],
+            "gate_error": 0.011231567333881198,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              16,
+              9
+            ],
+            "gate_error": 0.011785121241220553,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              21,
+              14
+            ],
+            "gate_error": 0.01765836913482699,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              15,
+              14
+            ],
+            "gate_error": 0.018217430609690166,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              16,
+              15
+            ],
+            "gate_error": 0.008487477936089949,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              22,
+              15
+            ],
+            "gate_error": 0.011439874201299549,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              23,
+              16
+            ],
+            "gate_error": 0.009691105609003436,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              17,
+              16
+            ],
+            "gate_error": 0.022550962441739153,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              28,
+              21
+            ],
+            "gate_error": 0.008030365407985185,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              22,
+              21
+            ],
+            "gate_error": 0.018822635000402377,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              23,
+              22
+            ],
+            "gate_error": 0.015647719226452805,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              29,
+              22
+            ],
+            "gate_error": 0.007232687965608053,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              30,
+              23
+            ],
+            "gate_error": 0.00864421772059043,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              29,
+              28
+            ],
+            "gate_error": 0.0261707023240928,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              30,
+              29
+            ],
+            "gate_error": 0.019467717566397758,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "comm_0",
+      "qubits": [
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        18,
+        19,
+        20,
+        26,
+        27
+      ],
+      "score": 0.21407354886972196,
+      "size": 12,
+      "avg_gate_error": 0.1368575571668812,
+      "avg_readout_error": 0.039416666666666676,
+      "connectivity": 0.24242424242424243,
+      "is_connected": true,
+      "num_couplers": 16,
+      "metadata": {
+        "is_connected": true,
+        "connectivity": 0.24242424242424243,
+        "avg_gate_error": 0.1368575571668812,
+        "avg_readout_error": 0.039416666666666676
+      },
+      "subgraph_config": {
+        "name": "Ankaa-3_subgraph",
+        "directed": false,
+        "qubits": [
+          {
+            "qubit_id": 4,
+            "t1": 64.37896920763464,
+            "t2": 35.35597563075754,
+            "single_qubit_error": 0.0006234729874512457,
+            "readout_error": 0.027000000000000024,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 5,
+            "t1": 55.72545549470398,
+            "t2": 27.34239912971503,
+            "single_qubit_error": 0.001533657311549197,
+            "readout_error": 0.06899999999999995,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 6,
+            "t1": 28.562724896152854,
+            "t2": 29.53607697153693,
+            "single_qubit_error": 0.0008129669139635975,
+            "readout_error": 0.026000000000000023,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 10,
+            "t1": 24.76166358955645,
+            "t2": 16.66331099725582,
+            "single_qubit_error": 0.0400193534740616,
+            "readout_error": 0.08699999999999997,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 11,
+            "t1": 41.6931410429644,
+            "t2": 26.325531642168443,
+            "single_qubit_error": 0.001039705443312,
+            "readout_error": 0.02200000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 12,
+            "t1": 49.51036888178883,
+            "t2": 25.690394032329426,
+            "single_qubit_error": 0.0010407917680459455,
+            "readout_error": 0.028000000000000025,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 13,
+            "t1": 35.51520738120928,
+            "t2": 1.4035716828786349,
+            "single_qubit_error": 0.008845182485715752,
+            "readout_error": 0.04700000000000004,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 18,
+            "t1": 44.57661850820749,
+            "t2": 21.295811682753296,
+            "single_qubit_error": 0.022867067467420954,
+            "readout_error": 0.015000000000000013,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 19,
+            "t1": 38.499667252445136,
+            "t2": 26.82038324186564,
+            "single_qubit_error": 0.0009610554582519804,
+            "readout_error": 0.03600000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 20,
+            "t1": 32.217885450824824,
+            "t2": 27.122286675673735,
+            "single_qubit_error": 0.0013565567664975964,
+            "readout_error": 0.016000000000000014,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 26,
+            "t1": 35.38606734032612,
+            "t2": 13.215139053279756,
+            "single_qubit_error": 0.002239155684832017,
+            "readout_error": 0.08999999999999997,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 27,
+            "t1": 59.20078527954509,
+            "t2": 27.939822173639328,
+            "single_qubit_error": 0.0007951822552569876,
+            "readout_error": 0.010000000000000009,
+            "frequency": null,
+            "metadata": {}
+          }
+        ],
+        "couplers": [
+          {
+            "qubit_pair": [
+              11,
+              4
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              5,
+              4
+            ],
+            "gate_error": 0.012312211197496814,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              6,
+              5
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              12,
+              5
+            ],
+            "gate_error": 0.015158379729834026,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              13,
+              6
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              11,
+              10
+            ],
+            "gate_error": 0.029361768259142385,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              12,
+              11
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              18,
+              11
+            ],
+            "gate_error": 0.014177723070421644,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              13,
+              12
+            ],
+            "gate_error": 0.04357577119422318,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              19,
+              12
+            ],
+            "gate_error": 0.008195946217381955,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              20,
+              13
+            ],
+            "gate_error": 0.007746625857998568,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              19,
+              18
+            ],
+            "gate_error": 0.012120698832853605,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              20,
+              19
+            ],
+            "gate_error": 0.0101132232932436,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              26,
+              19
+            ],
+            "gate_error": 0.01831736778751636,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              27,
+              20
+            ],
+            "gate_error": 0.01142431608363681,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              27,
+              26
+            ],
+            "gate_error": 0.0072168831463503835,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "comm_2",
+      "qubits": [
+        24,
+        25,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        52,
+        53
+      ],
+      "score": 0.13900381398149728,
+      "size": 20,
+      "avg_gate_error": 0.10210044948526516,
+      "avg_readout_error": 0.05580000000000003,
+      "connectivity": 0.1368421052631579,
+      "is_connected": true,
+      "num_couplers": 26,
+      "metadata": {
+        "is_connected": true,
+        "connectivity": 0.1368421052631579,
+        "avg_gate_error": 0.10210044948526516,
+        "avg_readout_error": 0.05580000000000003
+      },
+      "subgraph_config": {
+        "name": "Ankaa-3_subgraph",
+        "directed": false,
+        "qubits": [
+          {
+            "qubit_id": 24,
+            "t1": 46.108092641938825,
+            "t2": 26.009281338890133,
+            "single_qubit_error": 0.0015926821776112154,
+            "readout_error": 0.04200000000000004,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 25,
+            "t1": 26.85951911329809,
+            "t2": 18.6395227543823,
+            "single_qubit_error": 0.0014949646228845648,
+            "readout_error": 0.03700000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 31,
+            "t1": 28.142695623012415,
+            "t2": 17.302415634024015,
+            "single_qubit_error": 0.001701284598005559,
+            "readout_error": 0.03200000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 32,
+            "t1": 8.697380297517654,
+            "t2": 10.45521748488376,
+            "single_qubit_error": 0.018097741140035595,
+            "readout_error": 0.03600000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 33,
+            "t1": 26.86720292532918,
+            "t2": 19.82252444365784,
+            "single_qubit_error": 0.0049078079773051675,
+            "readout_error": 0.11599999999999999,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 34,
+            "t1": 60.05835683442484,
+            "t2": 36.36072733947948,
+            "single_qubit_error": 0.0007808487217827453,
+            "readout_error": 0.03400000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 35,
+            "t1": 46.66024282351522,
+            "t2": 31.177782013003252,
+            "single_qubit_error": 0.0009710729293227471,
+            "readout_error": 0.052000000000000046,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 36,
+            "t1": 32.09271434378991,
+            "t2": 14.230997131603472,
+            "single_qubit_error": 0.0015001395678128082,
+            "readout_error": 0.041000000000000036,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 37,
+            "t1": 15.621732870840788,
+            "t2": 12.330154526285495,
+            "single_qubit_error": 0.0020553868949213516,
+            "readout_error": 0.05900000000000005,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 38,
+            "t1": 32.67849960986169,
+            "t2": 19.563607004835504,
+            "single_qubit_error": 0.0015154534665480224,
+            "readout_error": 0.03600000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 39,
+            "t1": 33.299730649583026,
+            "t2": 20.6416406089982,
+            "single_qubit_error": 0.004298835718411609,
+            "readout_error": 0.038000000000000034,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 40,
+            "t1": 24.870409611965627,
+            "t2": 8.9747173497301,
+            "single_qubit_error": 0.004406920583172047,
+            "readout_error": 0.05300000000000005,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 41,
+            "t1": 4.392133792663344,
+            "t2": 17.668044832275243,
+            "single_qubit_error": 0.021048721614303045,
+            "readout_error": 0.21500000000000008,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 42,
+            "t1": 49.421134668437006,
+            "t2": 17.72269479172195,
+            "single_qubit_error": 0.0014931038891358162,
+            "readout_error": 0.02100000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 43,
+            "t1": 48.36712331801607,
+            "t2": 27.14442577600451,
+            "single_qubit_error": 0.0015298560836424224,
+            "readout_error": 0.013000000000000012,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 44,
+            "t1": 50.60850179972043,
+            "t2": 14.276916503908057,
+            "single_qubit_error": 0.0014419075224582079,
+            "readout_error": 0.018000000000000016,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 45,
+            "t1": 60.44692979445543,
+            "t2": 14.113186091124774,
+            "single_qubit_error": 0.011132987826438012,
+            "readout_error": 0.08699999999999997,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 46,
+            "t1": 37.75856246446274,
+            "t2": 19.09829158064369,
+            "single_qubit_error": 0.0022644264611412224,
+            "readout_error": 0.05300000000000005,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 52,
+            "t1": 31.42069746231435,
+            "t2": 22.048877821312377,
+            "single_qubit_error": 0.0010631731298837988,
+            "readout_error": 0.01200000000000001,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 53,
+            "t1": 23.09988154425291,
+            "t2": 20.34373267334466,
+            "single_qubit_error": 0.00108895270205156,
+            "readout_error": 0.121,
+            "frequency": null,
+            "metadata": {}
+          }
+        ],
+        "couplers": [
+          {
+            "qubit_pair": [
+              25,
+              24
+            ],
+            "gate_error": 0.012581372922841227,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              31,
+              24
+            ],
+            "gate_error": 0.00976190005229638,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              32,
+              25
+            ],
+            "gate_error": 0.08129302015654083,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              32,
+              31
+            ],
+            "gate_error": 0.05795239641911243,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              38,
+              31
+            ],
+            "gate_error": 0.011954972460339608,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              39,
+              32
+            ],
+            "gate_error": 0.009307566594497163,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              33,
+              32
+            ],
+            "gate_error": 0.015542834383971194,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              34,
+              33
+            ],
+            "gate_error": 0.007713309934731183,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              40,
+              33
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              41,
+              34
+            ],
+            "gate_error": 0.04608854348798863,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              36,
+              35
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              37,
+              36
+            ],
+            "gate_error": 0.01597409983767717,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              42,
+              36
+            ],
+            "gate_error": 0.014694342003352845,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              43,
+              37
+            ],
+            "gate_error": 0.010408601294349173,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              38,
+              37
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              39,
+              38
+            ],
+            "gate_error": 0.015706459494822855,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              44,
+              38
+            ],
+            "gate_error": 0.013265228540712215,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              40,
+              39
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              45,
+              39
+            ],
+            "gate_error": 0.04802119492716517,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              41,
+              40
+            ],
+            "gate_error": 0.07853960798642623,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              46,
+              40
+            ],
+            "gate_error": 0.11555541196097519,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              44,
+              43
+            ],
+            "gate_error": 0.011605169614141042,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              45,
+              44
+            ],
+            "gate_error": 0.011014887525344408,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              46,
+              45
+            ],
+            "gate_error": 0.021917256327044443,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              52,
+              46
+            ],
+            "gate_error": 0.02167588044914659,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              53,
+              52
+            ],
+            "gate_error": 0.02403763024341843,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "comm_4",
+      "qubits": [
+        64,
+        65,
+        66,
+        67,
+        71,
+        72,
+        73,
+        74,
+        49,
+        50,
+        51,
+        56,
+        57,
+        58,
+        59,
+        60,
+        63
+      ],
+      "score": 0.12305882352941178,
+      "size": 17,
+      "avg_gate_error": 0.20331423278383445,
+      "avg_readout_error": 0.06052941176470589,
+      "connectivity": 0.17647058823529413,
+      "is_connected": true,
+      "num_couplers": 24,
+      "metadata": {
+        "is_connected": true,
+        "connectivity": 0.17647058823529413,
+        "avg_gate_error": 0.20331423278383445,
+        "avg_readout_error": 0.06052941176470589
+      },
+      "subgraph_config": {
+        "name": "Ankaa-3_subgraph",
+        "directed": false,
+        "qubits": [
+          {
+            "qubit_id": 64,
+            "t1": 23.467324555159763,
+            "t2": 3.969557888616748,
+            "single_qubit_error": 0.004381101231956563,
+            "readout_error": 0.08699999999999997,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 65,
+            "t1": 13.666908430076674,
+            "t2": 18.3777696050047,
+            "single_qubit_error": 0.003142709534887822,
+            "readout_error": 0.10299999999999998,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 66,
+            "t1": 46.26334074653293,
+            "t2": 22.13836797437807,
+            "single_qubit_error": 0.0012946915151912375,
+            "readout_error": 0.03500000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 67,
+            "t1": 45.96783844346142,
+            "t2": 28.46839169734494,
+            "single_qubit_error": 0.0009988788314642116,
+            "readout_error": 0.03500000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 71,
+            "t1": 30.03927002986906,
+            "t2": 23.056413182009905,
+            "single_qubit_error": 0.0011755854274315691,
+            "readout_error": 0.02200000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 72,
+            "t1": 40.45521850182254,
+            "t2": 25.073784745588412,
+            "single_qubit_error": 0.0011496628891134453,
+            "readout_error": 0.03200000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 73,
+            "t1": 37.2692301047195,
+            "t2": 18.696240695392778,
+            "single_qubit_error": 0.0010445259622799963,
+            "readout_error": 0.02200000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 74,
+            "t1": 48.47259323947917,
+            "t2": 31.735260842991053,
+            "single_qubit_error": 0.0012458257852140386,
+            "readout_error": 0.02100000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 49,
+            "t1": 34.31441103929345,
+            "t2": 24.759189152012695,
+            "single_qubit_error": 0.0016090358783251713,
+            "readout_error": 0.020000000000000018,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 50,
+            "t1": 18.398499370686498,
+            "t2": 10.937447527004096,
+            "single_qubit_error": 0.00443961130884396,
+            "readout_error": 0.10499999999999998,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 51,
+            "t1": 0.0,
+            "t2": 5.367916245724302,
+            "single_qubit_error": 0.5,
+            "readout_error": 0.33499999999999996,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 56,
+            "t1": 16.38012146210066,
+            "t2": 11.288287612210011,
+            "single_qubit_error": 0.00151610961662485,
+            "readout_error": 0.02200000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 57,
+            "t1": 33.594121136459876,
+            "t2": 19.949712397826506,
+            "single_qubit_error": 0.0017407894576576544,
+            "readout_error": 0.031000000000000028,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 58,
+            "t1": 46.73006910360655,
+            "t2": 27.17055118761635,
+            "single_qubit_error": 0.003824799570449011,
+            "readout_error": 0.029000000000000026,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 59,
+            "t1": 19.05673098079319,
+            "t2": 16.27139320592441,
+            "single_qubit_error": 0.0019480704707331986,
+            "readout_error": 0.07499999999999996,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 60,
+            "t1": 17.981933468913525,
+            "t2": 22.2852436826404,
+            "single_qubit_error": 0.0010221735932719467,
+            "readout_error": 0.018000000000000016,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 63,
+            "t1": 26.32510475741867,
+            "t2": 18.045742305128343,
+            "single_qubit_error": 0.0010845750291056389,
+            "readout_error": 0.03700000000000003,
+            "frequency": null,
+            "metadata": {}
+          }
+        ],
+        "couplers": [
+          {
+            "qubit_pair": [
+              64,
+              57
+            ],
+            "gate_error": 0.008066363156711165,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              64,
+              63
+            ],
+            "gate_error": 0.017920228832203566,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              71,
+              64
+            ],
+            "gate_error": 0.007098283420017171,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              65,
+              58
+            ],
+            "gate_error": 0.011710001170557205,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              66,
+              65
+            ],
+            "gate_error": 0.06756061019644444,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              72,
+              65
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              66,
+              59
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              67,
+              66
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              73,
+              66
+            ],
+            "gate_error": 0.019106321532978754,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              67,
+              60
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              74,
+              67
+            ],
+            "gate_error": 0.016272249787735227,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              72,
+              71
+            ],
+            "gate_error": 0.009132372709819148,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              73,
+              72
+            ],
+            "gate_error": 0.024980741634937575,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              74,
+              73
+            ],
+            "gate_error": 0.013583392703198749,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              50,
+              49
+            ],
+            "gate_error": 0.012277957480269053,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              56,
+              49
+            ],
+            "gate_error": 0.07129195554583723,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              51,
+              50
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              57,
+              50
+            ],
+            "gate_error": 0.004521805419670399,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              58,
+              51
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              63,
+              56
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              57,
+              56
+            ],
+            "gate_error": 0.00835759106327616,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              58,
+              57
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              59,
+              58
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              60,
+              59
+            ],
+            "gate_error": 0.0876617121583716,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          }
+        ]
+      }
+    },
+    {
+      "unit_id": "comm_3",
+      "qubits": [
+        68,
+        69,
+        70,
+        75,
+        76,
+        77,
+        78,
+        47,
+        48,
+        79,
+        54,
+        55,
+        61,
+        62
+      ],
+      "score": 0.12206551526424265,
+      "size": 14,
+      "avg_gate_error": 0.23939983986061705,
+      "avg_readout_error": 0.06485714285714288,
+      "connectivity": 0.1978021978021978,
+      "is_connected": true,
+      "num_couplers": 18,
+      "metadata": {
+        "is_connected": true,
+        "connectivity": 0.1978021978021978,
+        "avg_gate_error": 0.23939983986061705,
+        "avg_readout_error": 0.06485714285714288
+      },
+      "subgraph_config": {
+        "name": "Ankaa-3_subgraph",
+        "directed": false,
+        "qubits": [
+          {
+            "qubit_id": 68,
+            "t1": 45.785729688718746,
+            "t2": 28.76901455350911,
+            "single_qubit_error": 0.0009753323472135866,
+            "readout_error": 0.03300000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 69,
+            "t1": 46.52622584844224,
+            "t2": 26.342121191680334,
+            "single_qubit_error": 0.0006520731787278411,
+            "readout_error": 0.009000000000000008,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 70,
+            "t1": 39.74776537196689,
+            "t2": 20.324048930708827,
+            "single_qubit_error": 0.0013134377519952167,
+            "readout_error": 0.04600000000000004,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 75,
+            "t1": 60.920926850949186,
+            "t2": 34.4622602206357,
+            "single_qubit_error": 0.000539271326442825,
+            "readout_error": 0.02200000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 76,
+            "t1": 33.77630303691426,
+            "t2": 34.80659492427485,
+            "single_qubit_error": 0.0008442467775580109,
+            "readout_error": 0.026000000000000023,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 77,
+            "t1": 63.94005395615743,
+            "t2": 1.9871895253764649,
+            "single_qubit_error": 0.5,
+            "readout_error": 0.272,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 78,
+            "t1": 51.62347110743149,
+            "t2": 31.342745801854477,
+            "single_qubit_error": 0.0009654271921809565,
+            "readout_error": 0.015000000000000013,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 47,
+            "t1": 12.26135873544365,
+            "t2": 4.359046971602609,
+            "single_qubit_error": 0.002203903072428015,
+            "readout_error": 0.245,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 48,
+            "t1": 43.305572781537904,
+            "t2": 26.052661755038287,
+            "single_qubit_error": 0.0016833250094163699,
+            "readout_error": 0.06000000000000005,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 79,
+            "t1": 35.65618024925499,
+            "t2": 20.697163995997418,
+            "single_qubit_error": 0.001468533439736408,
+            "readout_error": 0.028000000000000025,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 54,
+            "t1": 34.667031145074745,
+            "t2": 9.176827057366664,
+            "single_qubit_error": 0.002189276222018366,
+            "readout_error": 0.07699999999999996,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 55,
+            "t1": 55.309866864305945,
+            "t2": 23.723816923837404,
+            "single_qubit_error": 0.0010936688467642064,
+            "readout_error": 0.02300000000000002,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 61,
+            "t1": 54.56004921411406,
+            "t2": 25.555697233725642,
+            "single_qubit_error": 0.0008672988873588139,
+            "readout_error": 0.03600000000000003,
+            "frequency": null,
+            "metadata": {}
+          },
+          {
+            "qubit_id": 62,
+            "t1": 27.569265902638307,
+            "t2": 20.295088998700805,
+            "single_qubit_error": 0.001208618103288761,
+            "readout_error": 0.016000000000000014,
+            "frequency": null,
+            "metadata": {}
+          }
+        ],
+        "couplers": [
+          {
+            "qubit_pair": [
+              68,
+              61
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              75,
+              68
+            ],
+            "gate_error": 0.006038251222127644,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              69,
+              68
+            ],
+            "gate_error": 0.0062751985019577905,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              69,
+              62
+            ],
+            "gate_error": 0.056110240950261625,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              76,
+              69
+            ],
+            "gate_error": 0.05847755293400081,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              70,
+              69
+            ],
+            "gate_error": 0.013963596776476406,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              77,
+              70
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              76,
+              75
+            ],
+            "gate_error": 0.08310757308059324,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              77,
+              76
+            ],
+            "gate_error": 0.01992574585142559,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              78,
+              77
+            ],
+            "gate_error": 0.017465280512007575,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              79,
+              78
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              54,
+              47
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              48,
+              47
+            ],
+            "gate_error": 0.032635263803071246,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              55,
+              48
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              61,
+              54
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              55,
+              54
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              62,
+              55
+            ],
+            "gate_error": 0.5,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          },
+          {
+            "qubit_pair": [
+              62,
+              61
+            ],
+            "gate_error": 0.015198413859184412,
+            "gate_duration": null,
+            "gate_type": "cx",
+            "directional": false,
+            "metadata": {}
+          }
+        ]
+      }
+    }
+  ]
+}

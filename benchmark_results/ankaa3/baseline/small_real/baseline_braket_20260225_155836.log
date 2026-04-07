@@ -1,0 +1,242 @@
+2026-02-25 15:58:36,408 - INFO - Baseline Benchmark - BRAKET
+2026-02-25 15:58:36,409 - INFO - Backend: ankaa-3
+2026-02-25 15:58:36,409 - INFO - Log file: ./benchmark_results/ankaa3/baseline/small_real\baseline_braket_20260225_155836.log
+2026-02-25 15:58:36,409 - INFO - ============================================================
+
+2026-02-25 15:58:36,409 - INFO - 
+============================================================
+2026-02-25 15:58:36,409 - INFO - Baseline Execution (No Hypervisor)
+2026-02-25 15:58:36,410 - INFO - ============================================================
+2026-02-25 15:58:36,411 - INFO - Backend  : ankaa-3
+2026-02-25 15:58:36,411 - INFO - Provider : AWS Braket
+2026-02-25 15:58:36,411 - INFO - Mode     : Real device / managed simulator (synchronous)
+2026-02-25 15:58:36,412 - INFO - Circuits : 29
+2026-02-25 15:58:36,412 - INFO - Shots    : 1024
+2026-02-25 15:59:07,574 - INFO - 
+[1/29] adder_n4  (4 qubits)
+2026-02-25 15:59:07,614 - INFO -   Transpiled: depth=54, gates=132
+2026-02-25 15:59:07,614 - INFO -   Submitting to Ankaa-3...
+2026-02-25 15:59:13,065 - INFO -   ✗ Error: An error occurred (ValidationException) when calling the CreateQuantumTask operation: Used 84 qubits, which is more than the device qubit count of 82
+2026-02-25 15:59:13,074 - INFO -   Checkpoint saved (1/29 circuits complete)
+2026-02-25 15:59:13,074 - INFO - 
+[2/29] basis_change_n3  (3 qubits)
+2026-02-25 15:59:13,082 - INFO -   Transpiled: depth=89, gates=130
+2026-02-25 15:59:13,083 - INFO -   Submitting to Ankaa-3...
+2026-02-25 15:59:14,975 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/3c230f2f-49ca-4148-87e7-3ae846538c9b
+2026-02-25 15:59:14,975 - INFO -   Waiting for result...
+2026-02-25 15:59:21,197 - INFO -   ✓ Done  (8.1s, 8 unique outcomes)
+2026-02-25 15:59:21,198 - INFO -   Checkpoint saved (2/29 circuits complete)
+2026-02-25 15:59:21,198 - INFO - 
+[3/29] basis_test_n4  (4 qubits)
+2026-02-25 15:59:21,207 - INFO -   Transpiled: depth=245, gates=507
+2026-02-25 15:59:21,207 - INFO -   Submitting to Ankaa-3...
+2026-02-25 15:59:23,395 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/56c5e8b5-342b-4c64-8f79-8f3dbca77347
+2026-02-25 15:59:23,396 - INFO -   Waiting for result...
+2026-02-25 15:59:28,421 - INFO -   ✓ Done  (7.2s, 16 unique outcomes)
+2026-02-25 15:59:28,422 - INFO -   Checkpoint saved (3/29 circuits complete)
+2026-02-25 15:59:28,423 - INFO - 
+[4/29] basis_trotter_n4  (4 qubits)
+2026-02-25 15:59:28,471 - INFO -   Transpiled: depth=3154, gates=6377
+2026-02-25 15:59:28,472 - INFO -   Submitting to Ankaa-3...
+2026-02-25 15:59:31,845 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/6952fc95-8612-4bf7-818c-fe37c3d9bf48
+2026-02-25 15:59:31,845 - INFO -   Waiting for result...
+2026-02-25 15:59:53,585 - INFO -   ✓ Done  (25.2s, 16 unique outcomes)
+2026-02-25 15:59:53,586 - INFO -   Checkpoint saved (4/29 circuits complete)
+2026-02-25 15:59:53,587 - INFO - 
+[5/29] bell_n4  (4 qubits)
+2026-02-25 15:59:53,595 - INFO -   Transpiled: depth=35, gates=89
+2026-02-25 15:59:53,595 - INFO -   Submitting to Ankaa-3...
+2026-02-25 15:59:55,575 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/4f2f6b8a-5e4d-404b-a015-c358b0c598b2
+2026-02-25 15:59:55,575 - INFO -   Waiting for result...
+2026-02-25 15:59:59,955 - INFO -   ✓ Done  (6.4s, 16 unique outcomes)
+2026-02-25 15:59:59,955 - INFO -   Checkpoint saved (5/29 circuits complete)
+2026-02-25 15:59:59,956 - INFO - 
+[6/29] cat_state_n4  (4 qubits)
+2026-02-25 15:59:59,962 - INFO -   Transpiled: depth=26, gates=47
+2026-02-25 15:59:59,962 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:02,631 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/e61fa21b-5859-4755-bb02-67cad34dde7a
+2026-02-25 16:00:02,631 - INFO -   Waiting for result...
+2026-02-25 16:00:06,172 - INFO -   ✓ Done  (6.2s, 16 unique outcomes)
+2026-02-25 16:00:06,174 - INFO -   Checkpoint saved (6/29 circuits complete)
+2026-02-25 16:00:06,174 - INFO - 
+[7/29] deutsch_n2  (2 qubits)
+2026-02-25 16:00:06,179 - INFO -   Transpiled: depth=11, gates=14
+2026-02-25 16:00:06,180 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:07,975 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/8c22742e-570f-4088-9d1b-7fe42a05c59e
+2026-02-25 16:00:07,975 - INFO -   Waiting for result...
+2026-02-25 16:00:11,161 - INFO -   ✓ Done  (5.0s, 4 unique outcomes)
+2026-02-25 16:00:11,162 - INFO -   Checkpoint saved (7/29 circuits complete)
+2026-02-25 16:00:11,162 - INFO - 
+[8/29] dnn_n2  (2 qubits)
+2026-02-25 16:00:11,173 - INFO -   Transpiled: depth=356, gates=503
+2026-02-25 16:00:11,173 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:13,033 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/729a82f2-ebae-4928-9356-a0a43248adc9
+2026-02-25 16:00:13,033 - INFO -   Waiting for result...
+2026-02-25 16:00:18,063 - INFO -   ✓ Done  (6.9s, 4 unique outcomes)
+2026-02-25 16:00:18,065 - INFO -   Checkpoint saved (8/29 circuits complete)
+2026-02-25 16:00:18,065 - INFO - 
+[9/29] dnn_n8  (8 qubits)
+2026-02-25 16:00:18,102 - INFO -   Transpiled: depth=405, gates=2276
+2026-02-25 16:00:18,102 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:20,494 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/ab083e4a-51af-41d0-b6fc-caf68e42cc80
+2026-02-25 16:00:20,494 - INFO -   Waiting for result...
+2026-02-25 16:00:31,438 - INFO -   ✓ Done  (13.4s, 238 unique outcomes)
+2026-02-25 16:00:31,439 - INFO -   Checkpoint saved (9/29 circuits complete)
+2026-02-25 16:00:31,439 - INFO - 
+[10/29] error_correctiond3_n5  (5 qubits)
+2026-02-25 16:00:31,470 - INFO -   Transpiled: depth=388, gates=629
+2026-02-25 16:00:31,471 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:33,351 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/c245045b-0fea-4b76-a2d9-c4eb91c534db
+2026-02-25 16:00:33,352 - INFO -   Waiting for result...
+2026-02-25 16:00:38,499 - INFO -   ✓ Done  (7.1s, 32 unique outcomes)
+2026-02-25 16:00:38,500 - INFO -   Checkpoint saved (10/29 circuits complete)
+2026-02-25 16:00:38,500 - INFO - 
+[11/29] fredkin_n3  (3 qubits)
+2026-02-25 16:00:38,512 - INFO -   Transpiled: depth=105, gates=166
+2026-02-25 16:00:38,513 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:40,154 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/649c55e6-08cf-40ef-bdc2-9374a1c537ad
+2026-02-25 16:00:40,154 - INFO -   Waiting for result...
+2026-02-25 16:00:43,380 - INFO -   ✓ Done  (4.9s, 8 unique outcomes)
+2026-02-25 16:00:43,381 - INFO -   Checkpoint saved (11/29 circuits complete)
+2026-02-25 16:00:43,382 - INFO - 
+[12/29] grover_n2  (2 qubits)
+2026-02-25 16:00:43,388 - INFO -   Transpiled: depth=19, gates=26
+2026-02-25 16:00:43,388 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:45,074 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/62e09d80-a998-4e07-8ff6-70b281d929ca
+2026-02-25 16:00:45,074 - INFO -   Waiting for result...
+2026-02-25 16:00:48,312 - INFO -   ✓ Done  (4.9s, 4 unique outcomes)
+2026-02-25 16:00:48,314 - INFO -   Checkpoint saved (12/29 circuits complete)
+2026-02-25 16:00:48,314 - INFO - 
+[13/29] hs4_n4  (4 qubits)
+2026-02-25 16:00:48,321 - INFO -   Transpiled: depth=20, gates=54
+2026-02-25 16:00:48,321 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:50,039 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/405e79ad-60c7-43ed-824c-00404687b777
+2026-02-25 16:00:50,040 - INFO -   Waiting for result...
+2026-02-25 16:00:53,230 - INFO -   ✓ Done  (4.9s, 13 unique outcomes)
+2026-02-25 16:00:53,232 - INFO -   Checkpoint saved (13/29 circuits complete)
+2026-02-25 16:00:53,232 - INFO - 
+[14/29] ising_n10  (10 qubits)
+2026-02-25 16:00:53,248 - INFO -   Transpiled: depth=195, gates=1235
+2026-02-25 16:00:53,248 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:00:56,236 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/d1f87341-f809-4df8-9363-1cfb3dd8d1e2
+2026-02-25 16:00:56,237 - INFO -   Waiting for result...
+2026-02-25 16:01:04,567 - INFO -   ✓ Done  (11.3s, 580 unique outcomes)
+2026-02-25 16:01:04,569 - INFO -   Checkpoint saved (14/29 circuits complete)
+2026-02-25 16:01:04,570 - INFO - 
+[15/29] iswap_n2  (2 qubits)
+2026-02-25 16:01:04,575 - INFO -   Transpiled: depth=20, gates=29
+2026-02-25 16:01:04,575 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:06,931 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/0520f47a-d4b1-440f-a7f5-92aac13137b7
+2026-02-25 16:01:06,931 - INFO -   Waiting for result...
+2026-02-25 16:01:10,181 - INFO -   ✓ Done  (5.6s, 4 unique outcomes)
+2026-02-25 16:01:10,183 - INFO -   Checkpoint saved (15/29 circuits complete)
+2026-02-25 16:01:10,183 - INFO - 
+[16/29] linearsolver_n3  (3 qubits)
+2026-02-25 16:01:10,190 - INFO -   Transpiled: depth=35, gates=48
+2026-02-25 16:01:10,190 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:11,960 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/5303e782-5e6c-4bd0-8cea-2d9216d3c033
+2026-02-25 16:01:11,961 - INFO -   Waiting for result...
+2026-02-25 16:01:15,298 - INFO -   ✓ Done  (5.1s, 8 unique outcomes)
+2026-02-25 16:01:15,301 - INFO -   Checkpoint saved (16/29 circuits complete)
+2026-02-25 16:01:15,301 - INFO - 
+[17/29] lpn_n5  (5 qubits)
+2026-02-25 16:01:15,308 - INFO -   Transpiled: depth=18, gates=26
+2026-02-25 16:01:15,308 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:17,710 - INFO -   ✗ Error: An error occurred (ValidationException) when calling the CreateQuantumTask operation: Used 84 qubits, which is more than the device qubit count of 82
+2026-02-25 16:01:17,718 - INFO -   Checkpoint saved (17/29 circuits complete)
+2026-02-25 16:01:17,718 - INFO - 
+[18/29] qaoa_n3  (3 qubits)
+2026-02-25 16:01:17,737 - INFO -   Transpiled: depth=70, gates=100
+2026-02-25 16:01:17,737 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:19,415 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/02e50cd1-ee34-4860-b797-db5d63eab5aa
+2026-02-25 16:01:19,415 - INFO -   Waiting for result...
+2026-02-25 16:01:22,694 - INFO -   ✓ Done  (5.0s, 8 unique outcomes)
+2026-02-25 16:01:22,697 - INFO -   Checkpoint saved (18/29 circuits complete)
+2026-02-25 16:01:22,697 - INFO - 
+[19/29] qaoa_n6  (6 qubits)
+2026-02-25 16:01:22,720 - INFO -   Transpiled: depth=394, gates=801
+2026-02-25 16:01:22,721 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:25,018 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/6796447d-3c34-4cd7-b0f2-04535676f3b6
+2026-02-25 16:01:25,018 - INFO -   Waiting for result...
+2026-02-25 16:01:31,635 - INFO -   ✓ Done  (8.9s, 64 unique outcomes)
+2026-02-25 16:01:31,637 - INFO -   Checkpoint saved (19/29 circuits complete)
+2026-02-25 16:01:31,638 - INFO - 
+[20/29] qec_en_n5  (5 qubits)
+2026-02-25 16:01:31,644 - INFO -   Transpiled: depth=80, gates=120
+2026-02-25 16:01:31,644 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:33,314 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/60874ba6-37d1-4206-8612-106882365142
+2026-02-25 16:01:33,314 - INFO -   Waiting for result...
+2026-02-25 16:01:37,940 - INFO -   ✓ Done  (6.3s, 32 unique outcomes)
+2026-02-25 16:01:37,943 - INFO -   Checkpoint saved (20/29 circuits complete)
+2026-02-25 16:01:37,943 - INFO - 
+[21/29] qft_n4  (4 qubits)
+2026-02-25 16:01:37,960 - INFO -   Transpiled: depth=160, gates=226
+2026-02-25 16:01:37,960 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:39,688 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/4fccce35-a7da-4b6f-a8a2-230b508290ca
+2026-02-25 16:01:39,689 - INFO -   Waiting for result...
+2026-02-25 16:01:44,612 - INFO -   ✓ Done  (6.7s, 16 unique outcomes)
+2026-02-25 16:01:44,614 - INFO -   Checkpoint saved (21/29 circuits complete)
+2026-02-25 16:01:44,615 - INFO - 
+[22/29] qrng_n4  (4 qubits)
+2026-02-25 16:01:44,620 - INFO -   Transpiled: depth=4, gates=16
+2026-02-25 16:01:44,620 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:46,291 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/e0167ba6-3dbf-4b35-bf8c-7d45507a85bd
+2026-02-25 16:01:46,291 - INFO -   Waiting for result...
+2026-02-25 16:01:49,539 - INFO -   ✓ Done  (4.9s, 16 unique outcomes)
+2026-02-25 16:01:49,542 - INFO -   Checkpoint saved (22/29 circuits complete)
+2026-02-25 16:01:49,542 - INFO - 
+[23/29] quantumwalks_n2  (2 qubits)
+2026-02-25 16:01:49,547 - INFO -   Transpiled: depth=32, gates=50
+2026-02-25 16:01:49,547 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:51,332 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/709fd75f-9117-43df-b1c4-9496bba68d4e
+2026-02-25 16:01:51,332 - INFO -   Waiting for result...
+2026-02-25 16:01:54,658 - INFO -   ✓ Done  (5.1s, 4 unique outcomes)
+2026-02-25 16:01:54,660 - INFO -   Checkpoint saved (23/29 circuits complete)
+2026-02-25 16:01:54,660 - INFO - 
+[24/29] simon_n6  (6 qubits)
+2026-02-25 16:01:54,688 - INFO -   Transpiled: depth=187, gates=272
+2026-02-25 16:01:54,689 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:56,331 - INFO -   ✗ Error: An error occurred (ValidationException) when calling the CreateQuantumTask operation: Used 84 qubits, which is more than the device qubit count of 82
+2026-02-25 16:01:56,337 - INFO -   Checkpoint saved (24/29 circuits complete)
+2026-02-25 16:01:56,338 - INFO - 
+[25/29] teleportation_n3  (3 qubits)
+2026-02-25 16:01:56,345 - INFO -   Transpiled: depth=19, gates=31
+2026-02-25 16:01:56,345 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:01:59,171 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/34f12084-40a6-4a0f-9eed-a7fb78915841
+2026-02-25 16:01:59,172 - INFO -   Waiting for result...
+2026-02-25 16:02:02,605 - INFO -   ✓ Done  (6.3s, 8 unique outcomes)
+2026-02-25 16:02:02,609 - INFO -   Checkpoint saved (25/29 circuits complete)
+2026-02-25 16:02:02,610 - INFO - 
+[26/29] toffoli_n3  (3 qubits)
+2026-02-25 16:02:02,628 - INFO -   Transpiled: depth=77, gates=110
+2026-02-25 16:02:02,628 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:02:04,407 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/8685242b-8149-43bd-997a-31788a882b23
+2026-02-25 16:02:04,407 - INFO -   Waiting for result...
+2026-02-25 16:02:08,856 - INFO -   ✓ Done  (6.2s, 8 unique outcomes)
+2026-02-25 16:02:08,859 - INFO -   Checkpoint saved (26/29 circuits complete)
+2026-02-25 16:02:08,859 - INFO - 
+[27/29] variational_n4  (4 qubits)
+2026-02-25 16:02:08,865 - INFO -   Transpiled: depth=98, gates=188
+2026-02-25 16:02:08,865 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:02:10,792 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/693d1b19-f8e1-4346-8fb4-4594e8c32ae9
+2026-02-25 16:02:10,792 - INFO -   Waiting for result...
+2026-02-25 16:02:15,458 - INFO -   ✓ Done  (6.6s, 16 unique outcomes)
+2026-02-25 16:02:15,462 - INFO -   Checkpoint saved (27/29 circuits complete)
+2026-02-25 16:02:15,462 - INFO - 
+[28/29] vqe_n4  (4 qubits)
+2026-02-25 16:02:15,468 - INFO -   Transpiled: depth=64, gates=144
+2026-02-25 16:02:15,468 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:02:17,292 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/98faf249-dd81-48c2-b9d1-06d0136053f3
+2026-02-25 16:02:17,293 - INFO -   Waiting for result...
+2026-02-25 16:02:21,882 - INFO -   ✓ Done  (6.4s, 16 unique outcomes)
+2026-02-25 16:02:21,884 - INFO -   Checkpoint saved (28/29 circuits complete)
+2026-02-25 16:02:21,884 - INFO - 
+[29/29] wstate_n3  (3 qubits)
+2026-02-25 16:02:21,907 - INFO -   Transpiled: depth=123, gates=175
+2026-02-25 16:02:21,907 - INFO -   Submitting to Ankaa-3...
+2026-02-25 16:02:23,596 - INFO -   Task ARN: arn:aws:braket:us-west-1:761018870202:quantum-task/d9d0c45b-ded8-4d23-b24f-2e7810d1bbf3
+2026-02-25 16:02:23,596 - INFO -   Waiting for result...
+2026-02-25 16:02:26,768 - INFO -   ✓ Done  (4.9s, 8 unique outcomes)
+2026-02-25 16:02:26,772 - INFO -   Checkpoint saved (29/29 circuits complete)
+2026-02-25 16:02:26,772 - INFO - 
+✓ Baseline results saved to ./benchmark_results/ankaa3/baseline/small_real\baseline_results.json

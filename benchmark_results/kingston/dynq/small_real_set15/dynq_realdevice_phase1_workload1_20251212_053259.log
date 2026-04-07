@@ -1,0 +1,65 @@
+2025-12-12 05:32:59,237 - INFO - DynQ Benchmark - Workload 1
+2025-12-12 05:32:59,237 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real_set15/dynq_realdevice_phase1_workload1_20251212_053259.log
+2025-12-12 05:32:59,237 - INFO - Mode: realdevice, Phase: phase1
+2025-12-12 05:32:59,237 - INFO - ============================================================
+
+2025-12-12 05:32:59,237 - INFO - 
+============================================================
+2025-12-12 05:32:59,237 - INFO - DynQ Benchmark - Workload 1
+2025-12-12 05:32:59,238 - INFO - ============================================================
+2025-12-12 05:32:59,238 - INFO - Backend: ibm_kingston
+2025-12-12 05:32:59,238 - INFO - Execution mode: Real Device
+2025-12-12 05:32:59,238 - INFO - Phase 2 Features: Disabled
+2025-12-12 05:32:59,238 - INFO - Total circuits: 29
+2025-12-12 05:32:59,238 - INFO - Max batch size: 15
+2025-12-12 05:32:59,238 - INFO - 
+============================================================
+2025-12-12 05:32:59,238 - INFO - Phase 1: Discovering Atomic Units
+2025-12-12 05:32:59,238 - INFO - ============================================================
+2025-12-12 05:33:00,316 - INFO - ✓ Discovered 15 atomic units in 1.08s
+2025-12-12 05:33:00,316 - INFO -   Unit sizes: [2, 3, 3, 3, 3, 7, 20, 6, 20, 20, 20, 1, 8, 20, 20]
+2025-12-12 05:33:00,322 - INFO - 
+============================================================
+2025-12-12 05:33:00,322 - INFO - Phase 2: Allocating and Executing Circuits (with Retry)
+2025-12-12 05:33:00,322 - INFO - ============================================================
+2025-12-12 05:33:00,322 - INFO - 
+Batch 1: Processing circuits 1-15
+2025-12-12 05:33:00,326 - INFO -   ✓ Allocated 14/15 circuits
+2025-12-12 05:33:00,326 - INFO -     - Single Unit: 14
+2025-12-12 05:33:00,326 - INFO -   ⚠ Failed to allocate: iswap_n2
+2025-12-12 05:33:00,326 - INFO -   → 1 circuits will be retried in next batch
+2025-12-12 05:33:00,326 - INFO -   → Submitting job to real device with 14 circuits...
+2025-12-12 05:33:01,619 - INFO -   ✓ Job submitted: d4tjh3eaec6c738qc740
+2025-12-12 05:33:01,619 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:33:01,619 - INFO - 
+Batch 2: 1 retries + 14 new circuits
+2025-12-12 05:33:01,621 - INFO -   ✓ Allocated 14/15 circuits
+2025-12-12 05:33:01,621 - INFO -     - Single Unit: 14
+2025-12-12 05:33:01,621 - INFO -   ⚠ Failed to allocate: wstate_n3
+2025-12-12 05:33:01,621 - INFO -   → 1 circuits will be retried in next batch
+2025-12-12 05:33:01,621 - INFO -   → Submitting job to real device with 14 circuits...
+2025-12-12 05:33:02,495 - INFO -   ✓ Job submitted: d4tjh3leastc73cg7d70
+2025-12-12 05:33:02,495 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:33:02,496 - INFO - 
+Batch 3: 1 retries + 0 new circuits
+2025-12-12 05:33:02,496 - INFO -   ✓ Allocated 1/1 circuits
+2025-12-12 05:33:02,496 - INFO -     - Single Unit: 1
+2025-12-12 05:33:02,496 - INFO -   → Submitting job to real device with 1 circuits...
+2025-12-12 05:33:03,447 - INFO -   ✓ Job submitted: d4tjh3sgk3fc73asvh8g
+2025-12-12 05:33:03,447 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:33:03,447 - INFO - 
+============================================================
+2025-12-12 05:33:03,447 - INFO - Benchmark Complete
+2025-12-12 05:33:03,447 - INFO - ============================================================
+2025-12-12 05:33:03,447 - INFO - Total circuits: 29
+2025-12-12 05:33:03,447 - INFO - 
+Allocation Statistics:
+2025-12-12 05:33:03,447 - INFO -   - First attempt success: 27 circuits (93.1%)
+2025-12-12 05:33:03,447 - INFO -   - Retry success: 2 circuits (6.9%)
+2025-12-12 05:33:03,447 - INFO -   - Final success rate: 29/29 (100.0%)
+2025-12-12 05:33:03,447 - INFO -   - Final failures: 0 circuits
+2025-12-12 05:33:03,447 - INFO - 
+Total jobs submitted: 3
+2025-12-12 05:33:03,448 - INFO - Total time: 4.21s
+2025-12-12 05:33:03,451 - INFO - 
+✓ Results saved to: ./benchmark_results/kingston/dynq/small_real_set15/benchmark_results_1.json

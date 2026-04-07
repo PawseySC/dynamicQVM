@@ -1,0 +1,64 @@
+2025-12-11 10:10:06,919 - INFO - DynQ Benchmark - Workload 1
+2025-12-11 10:10:06,919 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real_set8/dynq_realdevice_phase1_workload1_20251211_101006.log
+2025-12-11 10:10:06,919 - INFO - Mode: realdevice, Phase: phase1
+2025-12-11 10:10:06,919 - INFO - ============================================================
+
+2025-12-11 10:10:06,919 - INFO - 
+============================================================
+2025-12-11 10:10:06,919 - INFO - DynQ Benchmark - Workload 1
+2025-12-11 10:10:06,919 - INFO - ============================================================
+2025-12-11 10:10:06,919 - INFO - Backend: ibm_kingston
+2025-12-11 10:10:06,919 - INFO - Execution mode: Real Device
+2025-12-11 10:10:06,919 - INFO - Phase 2 Features: Disabled
+2025-12-11 10:10:06,919 - INFO - Total circuits: 29
+2025-12-11 10:10:06,920 - INFO - Max batch size: 8
+2025-12-11 10:10:06,920 - INFO - 
+============================================================
+2025-12-11 10:10:06,920 - INFO - Phase 1: Discovering Atomic Units
+2025-12-11 10:10:06,920 - INFO - ============================================================
+2025-12-11 10:10:07,892 - INFO - ✓ Discovered 15 atomic units in 0.97s
+2025-12-11 10:10:07,892 - INFO -   Unit sizes: [3, 3, 2, 3, 3, 7, 6, 20, 20, 20, 20, 1, 8, 20, 20]
+2025-12-11 10:10:07,898 - INFO - 
+============================================================
+2025-12-11 10:10:07,898 - INFO - Phase 2: Allocating and Executing Circuits
+2025-12-11 10:10:07,898 - INFO - ============================================================
+2025-12-11 10:10:07,898 - INFO - 
+Batch 1: Processing circuits 1-8
+2025-12-11 10:10:07,900 - INFO -   ✓ Allocated 8/8 circuits
+2025-12-11 10:10:07,900 - INFO -     - Single Unit: 8
+2025-12-11 10:10:07,900 - INFO -   → Submitting job to real device with 8 circuits...
+2025-12-11 10:10:09,452 - INFO -   ✓ Job submitted: d4t2g045fjns73d319i0
+2025-12-11 10:10:09,452 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-11 10:10:09,452 - INFO - 
+Batch 2: Processing circuits 9-16
+2025-12-11 10:10:09,455 - INFO -   ✓ Allocated 8/8 circuits
+2025-12-11 10:10:09,455 - INFO -     - Single Unit: 8
+2025-12-11 10:10:09,455 - INFO -   → Submitting job to real device with 8 circuits...
+2025-12-11 10:10:10,369 - INFO -   ✓ Job submitted: d4t2g0k5fjns73d319ig
+2025-12-11 10:10:10,369 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-11 10:10:10,369 - INFO - 
+Batch 3: Processing circuits 17-24
+2025-12-11 10:10:10,370 - INFO -   ✓ Allocated 8/8 circuits
+2025-12-11 10:10:10,370 - INFO -     - Single Unit: 8
+2025-12-11 10:10:10,370 - INFO -   → Submitting job to real device with 8 circuits...
+2025-12-11 10:10:11,233 - INFO -   ✓ Job submitted: d4t2g0vt3pms7399qcj0
+2025-12-11 10:10:11,233 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-11 10:10:11,233 - INFO - 
+Batch 4: Processing circuits 25-29
+2025-12-11 10:10:11,234 - INFO -   ✓ Allocated 5/5 circuits
+2025-12-11 10:10:11,234 - INFO -     - Single Unit: 5
+2025-12-11 10:10:11,234 - INFO -   → Submitting job to real device with 5 circuits...
+2025-12-11 10:10:11,998 - INFO -   ✓ Job submitted: d4t2g0vt3pms7399qckg
+2025-12-11 10:10:11,998 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-11 10:10:11,999 - INFO - 
+============================================================
+2025-12-11 10:10:11,999 - INFO - Benchmark Complete
+2025-12-11 10:10:11,999 - INFO - ============================================================
+2025-12-11 10:10:11,999 - INFO - Total circuits: 29
+2025-12-11 10:10:11,999 - INFO - Successfully allocated: 29
+2025-12-11 10:10:11,999 - INFO - Failed allocations: 0
+2025-12-11 10:10:11,999 - INFO - Success rate: 100.0%
+2025-12-11 10:10:11,999 - INFO - Total jobs submitted: 4
+2025-12-11 10:10:11,999 - INFO - Total time: 5.08s
+2025-12-11 10:10:12,002 - INFO - 
+✓ Results saved to: ./benchmark_results/kingston/dynq/small_real_set8/benchmark_results_1.json

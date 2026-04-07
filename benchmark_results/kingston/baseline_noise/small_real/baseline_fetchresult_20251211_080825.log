@@ -1,0 +1,4 @@
+2025-12-11 08:08:25,303 - INFO - Running in fetch result mode...
+2025-12-11 08:08:25,303 - INFO - Log file: ./benchmark_results/kingston/baseline_noise/small_real/baseline_fetchresult_20251211_080825.log
+2025-12-11 08:08:25,304 - INFO - Error: Results file not found: ./benchmark_results/kingston/baseline_noise/small_real/baseline_results.json
+2025-12-11 08:08:25,304 - INFO - Please run the baseline benchmark with --realdevice first to submit jobs.

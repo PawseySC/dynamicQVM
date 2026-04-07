@@ -1,0 +1,2635 @@
+{
+  "summary": {
+    "total_circuits": 29,
+    "allocated_circuits": 29,
+    "executed_circuits": 29,
+    "first_attempt_success": 29,
+    "retry_success": 0,
+    "final_failures": 0,
+    "execution_failures": 0,
+    "first_attempt_rate": 1.0,
+    "final_success_rate": 1.0,
+    "execution_success_rate": 1.0,
+    "retry_improvement": 0.0,
+    "total_jobs": 29,
+    "total_time_seconds": 64.00558233261108,
+    "atomic_units": {
+      "total_units": 10,
+      "discovery_time": 0.01397395133972168,
+      "unit_sizes": [
+        12,
+        14,
+        14,
+        15,
+        14,
+        15,
+        16,
+        16,
+        20,
+        20
+      ],
+      "unit_scores": [
+        0.24166666666666667,
+        0.23846153846153847,
+        0.23846153846153847,
+        0.2357142857142857,
+        0.2357142857142857,
+        0.23333333333333334,
+        0.23333333333333334,
+        0.23125,
+        0.22631578947368422,
+        0.22631578947368422
+      ]
+    },
+    "failure_details": [],
+    "execution_failure_details": []
+  },
+  "allocations": [
+    {
+      "program_id": "adder_n4_0",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.35,
+      "allocation_time": 7.605552673339844e-05,
+      "metadata": {
+        "request": {
+          "program_id": "adder_n4_0",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 10,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "basis_change_n3_1",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.27179487179487183,
+      "allocation_time": 4.839897155761719e-05,
+      "metadata": {
+        "request": {
+          "program_id": "basis_change_n3_1",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 10,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "basis_test_n4_2",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.31846153846153846,
+      "allocation_time": 3.981590270996094e-05,
+      "metadata": {
+        "request": {
+          "program_id": "basis_test_n4_2",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 34,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "basis_trotter_n4_3",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.35,
+      "allocation_time": 0.00015044212341308594,
+      "metadata": {
+        "request": {
+          "program_id": "basis_trotter_n4_3",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 462,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "bell_n4_4",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.31846153846153846,
+      "allocation_time": 5.5789947509765625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "bell_n4_4",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 7,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "cat_state_n4_5",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.31846153846153846,
+      "allocation_time": 4.1484832763671875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "cat_state_n4_5",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 3,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "deutsch_n2_6",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.23,
+      "allocation_time": 0.0001537799835205078,
+      "metadata": {
+        "request": {
+          "program_id": "deutsch_n2_6",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 1,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "dnn_n2_7",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.21846153846153848,
+      "allocation_time": 5.841255187988281e-05,
+      "metadata": {
+        "request": {
+          "program_id": "dnn_n2_7",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 42,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "dnn_n8_8",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.3884615384615385,
+      "allocation_time": 4.57763671875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "dnn_n8_8",
+          "n_qubits": 8,
+          "num_clbits": 8,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 192,
+          "required_connectivity": 0.2857142857142857,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 8
+      }
+    },
+    {
+      "program_id": "error_correctiond3_n5_9",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.374,
+      "allocation_time": 0.000171661376953125,
+      "metadata": {
+        "request": {
+          "program_id": "error_correctiond3_n5_9",
+          "n_qubits": 5,
+          "num_clbits": 5,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 49,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 5
+      }
+    },
+    {
+      "program_id": "fredkin_n3_10",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.27179487179487183,
+      "allocation_time": 6.747245788574219e-05,
+      "metadata": {
+        "request": {
+          "program_id": "fredkin_n3_10",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 8,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "grover_n2_11",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.21846153846153848,
+      "allocation_time": 5.0067901611328125e-05,
+      "metadata": {
+        "request": {
+          "program_id": "grover_n2_11",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "hs4_n4_12",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.35,
+      "allocation_time": 0.000164031982421875,
+      "metadata": {
+        "request": {
+          "program_id": "hs4_n4_12",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 4,
+          "required_connectivity": 0.3333333333333333,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "ising_n10_13",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.4024615384615385,
+      "allocation_time": 5.53131103515625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "ising_n10_13",
+          "n_qubits": 10,
+          "num_clbits": 10,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 90,
+          "required_connectivity": 0.2,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 10
+      }
+    },
+    {
+      "program_id": "iswap_n2_14",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.21846153846153848,
+      "allocation_time": 4.100799560546875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "iswap_n2_14",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "linearsolver_n3_15",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.31,
+      "allocation_time": 0.00014495849609375,
+      "metadata": {
+        "request": {
+          "program_id": "linearsolver_n3_15",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 4,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "lpn_n5_16",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.3464615384615385,
+      "allocation_time": 6.031990051269531e-05,
+      "metadata": {
+        "request": {
+          "program_id": "lpn_n5_16",
+          "n_qubits": 5,
+          "num_clbits": 5,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.2,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 5
+      }
+    },
+    {
+      "program_id": "qaoa_n3_17",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.27179487179487183,
+      "allocation_time": 4.363059997558594e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qaoa_n3_17",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 6,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "qaoa_n6_18",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.39,
+      "allocation_time": 0.00015807151794433594,
+      "metadata": {
+        "request": {
+          "program_id": "qaoa_n6_18",
+          "n_qubits": 6,
+          "num_clbits": 6,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 54,
+          "required_connectivity": 0.6,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 6
+      }
+    },
+    {
+      "program_id": "qec_en_n5_19",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.3464615384615385,
+      "allocation_time": 6.151199340820312e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qec_en_n5_19",
+          "n_qubits": 5,
+          "num_clbits": 5,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 10,
+          "required_connectivity": 0.4,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 5
+      }
+    },
+    {
+      "program_id": "qft_n4_20",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.31846153846153846,
+      "allocation_time": 4.553794860839844e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qft_n4_20",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 6,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "qrng_n4_21",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.35,
+      "allocation_time": 0.00015926361083984375,
+      "metadata": {
+        "request": {
+          "program_id": "qrng_n4_21",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 0,
+          "required_connectivity": 0.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "quantumwalks_n2_22",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.21846153846153848,
+      "allocation_time": 6.246566772460938e-05,
+      "metadata": {
+        "request": {
+          "program_id": "quantumwalks_n2_22",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 3,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "simon_n6_23",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.3651282051282052,
+      "allocation_time": 4.887580871582031e-05,
+      "metadata": {
+        "request": {
+          "program_id": "simon_n6_23",
+          "n_qubits": 6,
+          "num_clbits": 6,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.13333333333333333,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 6
+      }
+    },
+    {
+      "program_id": "teleportation_n3_24",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.31,
+      "allocation_time": 0.00016427040100097656,
+      "metadata": {
+        "request": {
+          "program_id": "teleportation_n3_24",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "toffoli_n3_25",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.27179487179487183,
+      "allocation_time": 5.888938903808594e-05,
+      "metadata": {
+        "request": {
+          "program_id": "toffoli_n3_25",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 6,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "variational_n4_26",
+      "physical_qubits": [
+        128,
+        129,
+        130,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        117,
+        118,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_7"
+      ],
+      "score": 0.31846153846153846,
+      "allocation_time": 4.267692565917969e-05,
+      "metadata": {
+        "request": {
+          "program_id": "variational_n4_26",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 16,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "vqe_n4_27",
+      "physical_qubits": [
+        64,
+        36,
+        40,
+        41,
+        42,
+        43,
+        44,
+        20,
+        21,
+        56,
+        62,
+        63
+      ],
+      "num_qubits": 12,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_2"
+      ],
+      "score": 0.35,
+      "allocation_time": 0.0001544952392578125,
+      "metadata": {
+        "request": {
+          "program_id": "vqe_n4_27",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 9,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 12,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "wstate_n3_28",
+      "physical_qubits": [
+        98,
+        99,
+        73,
+        79,
+        112,
+        111,
+        113,
+        114,
+        115,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "num_qubits": 14,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_6"
+      ],
+      "score": 0.27179487179487183,
+      "allocation_time": 5.340576171875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "wstate_n3_28",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.3333333333333333,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 14,
+        "required_size": 3
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "sim_batch_1_adder_n4_0",
+      "circuit_ids": [
+        "adder_n4_0"
+      ],
+      "circuit_results": [
+        {
+          "0101": 2,
+          "1001": 970,
+          "0110": 1,
+          "0010": 2,
+          "1101": 11,
+          "0111": 2,
+          "1011": 6,
+          "0001": 7,
+          "0000": 8,
+          "0011": 3,
+          "0100": 2,
+          "1000": 9,
+          "1100": 1
+        }
+      ],
+      "submit_time": 1773616897.6372738,
+      "duration": 0,
+      "batch_id": "sim_batch_1"
+    },
+    {
+      "job_id": "sim_batch_1_basis_change_n3_1",
+      "circuit_ids": [
+        "basis_change_n3_1"
+      ],
+      "circuit_results": [
+        {
+          "000": 978,
+          "010": 11,
+          "101": 3,
+          "110": 1,
+          "100": 16,
+          "001": 12,
+          "011": 3
+        }
+      ],
+      "submit_time": 1773616897.6372762,
+      "duration": 0,
+      "batch_id": "sim_batch_1"
+    },
+    {
+      "job_id": "sim_batch_1_basis_test_n4_2",
+      "circuit_ids": [
+        "basis_test_n4_2"
+      ],
+      "circuit_results": [
+        {
+          "0000": 943,
+          "0001": 11,
+          "1010": 1,
+          "0100": 15,
+          "0010": 20,
+          "1001": 1,
+          "0011": 8,
+          "1100": 6,
+          "1000": 15,
+          "0110": 4
+        }
+      ],
+      "submit_time": 1773616897.6372776,
+      "duration": 0,
+      "batch_id": "sim_batch_1"
+    },
+    {
+      "job_id": "sim_batch_2_basis_trotter_n4_3",
+      "circuit_ids": [
+        "basis_trotter_n4_3"
+      ],
+      "circuit_results": [
+        {
+          "0110": 55,
+          "1011": 38,
+          "1101": 46,
+          "1000": 85,
+          "1001": 54,
+          "1010": 53,
+          "0100": 94,
+          "1100": 52,
+          "0010": 100,
+          "1110": 32,
+          "0111": 51,
+          "0011": 56,
+          "0101": 58,
+          "0001": 75,
+          "0000": 145,
+          "1111": 30
+        }
+      ],
+      "submit_time": 1773616914.6818388,
+      "duration": 0,
+      "batch_id": "sim_batch_2"
+    },
+    {
+      "job_id": "sim_batch_2_bell_n4_4",
+      "circuit_ids": [
+        "bell_n4_4"
+      ],
+      "circuit_results": [
+        {
+          "1101": 104,
+          "1010": 22,
+          "1111": 34,
+          "0001": 22,
+          "1100": 27,
+          "0100": 27,
+          "0010": 100,
+          "1000": 96,
+          "1001": 19,
+          "0000": 108,
+          "0101": 106,
+          "0111": 96,
+          "0110": 22,
+          "1011": 113,
+          "1110": 108,
+          "0011": 20
+        }
+      ],
+      "submit_time": 1773616914.6818411,
+      "duration": 0,
+      "batch_id": "sim_batch_2"
+    },
+    {
+      "job_id": "sim_batch_2_cat_state_n4_5",
+      "circuit_ids": [
+        "cat_state_n4_5"
+      ],
+      "circuit_results": [
+        {
+          "1111": 518,
+          "0000": 496,
+          "0001": 3,
+          "1110": 3,
+          "0111": 1,
+          "0100": 1,
+          "1011": 1,
+          "1000": 1
+        }
+      ],
+      "submit_time": 1773616914.6818428,
+      "duration": 0,
+      "batch_id": "sim_batch_2"
+    },
+    {
+      "job_id": "sim_batch_3_deutsch_n2_6",
+      "circuit_ids": [
+        "deutsch_n2_6"
+      ],
+      "circuit_results": [
+        {
+          "01": 500,
+          "11": 502,
+          "00": 12,
+          "10": 10
+        }
+      ],
+      "submit_time": 1773616925.9497826,
+      "duration": 0,
+      "batch_id": "sim_batch_3"
+    },
+    {
+      "job_id": "sim_batch_3_dnn_n2_7",
+      "circuit_ids": [
+        "dnn_n2_7"
+      ],
+      "circuit_results": [
+        {
+          "11": 185,
+          "01": 112,
+          "00": 561,
+          "10": 166
+        }
+      ],
+      "submit_time": 1773616925.9497857,
+      "duration": 0,
+      "batch_id": "sim_batch_3"
+    },
+    {
+      "job_id": "sim_batch_3_dnn_n8_8",
+      "circuit_ids": [
+        "dnn_n8_8"
+      ],
+      "circuit_results": [
+        {
+          "00000110": 19,
+          "01111000": 9,
+          "00001110": 2,
+          "10101001": 1,
+          "10011010": 3,
+          "11100100": 3,
+          "01100100": 2,
+          "00000111": 21,
+          "00100100": 4,
+          "01101000": 10,
+          "00010100": 12,
+          "11000001": 23,
+          "11000100": 1,
+          "01100011": 1,
+          "00100110": 3,
+          "01000001": 21,
+          "10000110": 16,
+          "01000011": 4,
+          "10011101": 3,
+          "01010001": 2,
+          "00111111": 1,
+          "01011101": 1,
+          "11110001": 1,
+          "10111011": 3,
+          "11000110": 11,
+          "11110111": 2,
+          "11101000": 1,
+          "01000110": 2,
+          "10110101": 3,
+          "00000011": 9,
+          "00110001": 1,
+          "01110101": 2,
+          "00110000": 13,
+          "11101110": 4,
+          "00110100": 6,
+          "00010000": 19,
+          "01110000": 18,
+          "10011000": 4,
+          "10100100": 2,
+          "00001000": 17,
+          "10100001": 10,
+          "10100011": 2,
+          "11101111": 2,
+          "00000101": 9,
+          "10110100": 2,
+          "10111111": 2,
+          "11010101": 2,
+          "11011111": 1,
+          "11000111": 2,
+          "10100000": 2,
+          "11011001": 3,
+          "01001111": 2,
+          "11100111": 3,
+          "00111100": 3,
+          "01010100": 1,
+          "00111010": 7,
+          "00001010": 3,
+          "10110000": 2,
+          "01011111": 3,
+          "01110110": 2,
+          "00110101": 1,
+          "00011010": 13,
+          "10110010": 2,
+          "00000001": 17,
+          "01110001": 3,
+          "00011000": 18,
+          "11111101": 2,
+          "11111011": 4,
+          "10100101": 1,
+          "10110001": 6,
+          "10011100": 5,
+          "10001011": 2,
+          "11000101": 3,
+          "11100011": 2,
+          "11100010": 1,
+          "01100101": 1,
+          "10000001": 16,
+          "01100000": 21,
+          "10001101": 2,
+          "11000000": 12,
+          "10010000": 3,
+          "01101110": 3,
+          "10001111": 1,
+          "10011110": 3,
+          "11010000": 3,
+          "01111010": 1,
+          "00011100": 33,
+          "11010001": 5,
+          "11100101": 1,
+          "11101001": 1,
+          "10101111": 1,
+          "11011011": 1,
+          "11100001": 7,
+          "00111101": 1,
+          "01100111": 5,
+          "00100010": 3,
+          "00001101": 4,
+          "01101100": 7,
+          "00001100": 9,
+          "01000000": 12,
+          "01100001": 5,
+          "00000010": 17,
+          "10110111": 3,
+          "01000010": 4,
+          "00101110": 1,
+          "10011111": 3,
+          "10011001": 3,
+          "00100000": 19,
+          "01100010": 4,
+          "11111100": 1,
+          "00000100": 18,
+          "01010010": 1,
+          "00100101": 2,
+          "01001000": 4,
+          "00010101": 1,
+          "10001001": 3,
+          "10111101": 2,
+          "01000111": 2,
+          "10001110": 2,
+          "00011011": 7,
+          "01010000": 12,
+          "10101110": 2,
+          "01001101": 1,
+          "00000000": 165,
+          "01111100": 3,
+          "00110110": 1,
+          "00001111": 4,
+          "01110111": 2,
+          "00011101": 2,
+          "01001100": 1,
+          "11001001": 4,
+          "00101010": 1,
+          "01101101": 4,
+          "00111000": 3,
+          "00100011": 1,
+          "01000101": 2,
+          "00010111": 2,
+          "00101001": 1,
+          "10010001": 2,
+          "01011011": 1,
+          "10110011": 1,
+          "00011111": 2,
+          "10000111": 8,
+          "11111001": 1,
+          "01011010": 1,
+          "10000101": 6,
+          "01110011": 1,
+          "11001100": 1,
+          "10100111": 3,
+          "00001011": 3,
+          "01110010": 3,
+          "11101100": 2,
+          "10010101": 1,
+          "10000011": 6,
+          "10000000": 14,
+          "01101011": 2,
+          "00001001": 1,
+          "00011110": 9,
+          "01010011": 2,
+          "00010011": 1,
+          "10101101": 1,
+          "11100000": 2,
+          "00100111": 4,
+          "01111110": 1,
+          "11010110": 2,
+          "11011000": 1,
+          "11111110": 1,
+          "00110010": 2,
+          "00101000": 3,
+          "11000010": 2,
+          "01000100": 1,
+          "11011010": 1,
+          "11001111": 1,
+          "10100010": 1,
+          "01101010": 2,
+          "00010010": 3,
+          "00110111": 2,
+          "11011101": 1,
+          "11001101": 1,
+          "10111001": 1,
+          "11100110": 3,
+          "00010110": 1,
+          "11000011": 4,
+          "10000010": 4,
+          "11110011": 1,
+          "01010101": 1,
+          "11011100": 1,
+          "10110110": 1,
+          "11111000": 1,
+          "10010011": 1,
+          "11110000": 2,
+          "00111011": 1,
+          "01111101": 3,
+          "10011011": 2,
+          "00011001": 2
+        }
+      ],
+      "submit_time": 1773616925.9497871,
+      "duration": 0,
+      "batch_id": "sim_batch_3"
+    },
+    {
+      "job_id": "sim_batch_4_error_correctiond3_n5_9",
+      "circuit_ids": [
+        "error_correctiond3_n5_9"
+      ],
+      "circuit_results": [
+        {
+          "10111": 60,
+          "11101": 62,
+          "11011": 51,
+          "11000": 48,
+          "00000": 54,
+          "10101": 14,
+          "01101": 2,
+          "10001": 51,
+          "10100": 53,
+          "00110": 66,
+          "11010": 9,
+          "00011": 53,
+          "10010": 54,
+          "01011": 7,
+          "11110": 66,
+          "01100": 61,
+          "00101": 57,
+          "01111": 51,
+          "01010": 72,
+          "01000": 7,
+          "10110": 8,
+          "01110": 8,
+          "11001": 5,
+          "10011": 9,
+          "00001": 6,
+          "11111": 8,
+          "01001": 58,
+          "10000": 5,
+          "00100": 4,
+          "00010": 7,
+          "00111": 4,
+          "11100": 4
+        }
+      ],
+      "submit_time": 1773616931.2282257,
+      "duration": 0,
+      "batch_id": "sim_batch_4"
+    },
+    {
+      "job_id": "sim_batch_4_fredkin_n3_10",
+      "circuit_ids": [
+        "fredkin_n3_10"
+      ],
+      "circuit_results": [
+        {
+          "011": 11,
+          "001": 20,
+          "101": 979,
+          "111": 10,
+          "100": 3,
+          "110": 1
+        }
+      ],
+      "submit_time": 1773616931.2282288,
+      "duration": 0,
+      "batch_id": "sim_batch_4"
+    },
+    {
+      "job_id": "sim_batch_4_grover_n2_11",
+      "circuit_ids": [
+        "grover_n2_11"
+      ],
+      "circuit_results": [
+        {
+          "11": 987,
+          "01": 5,
+          "00": 1,
+          "10": 31
+        }
+      ],
+      "submit_time": 1773616931.2282302,
+      "duration": 0,
+      "batch_id": "sim_batch_4"
+    },
+    {
+      "job_id": "sim_batch_5_hs4_n4_12",
+      "circuit_ids": [
+        "hs4_n4_12"
+      ],
+      "circuit_results": [
+        {
+          "0111": 19,
+          "0101": 968,
+          "0100": 14,
+          "0110": 16,
+          "1101": 7
+        }
+      ],
+      "submit_time": 1773616935.3905091,
+      "duration": 0,
+      "batch_id": "sim_batch_5"
+    },
+    {
+      "job_id": "sim_batch_5_ising_n10_13",
+      "circuit_ids": [
+        "ising_n10_13"
+      ],
+      "circuit_results": [
+        {
+          "0111000100": 1,
+          "0010010000": 1,
+          "1110101110": 1,
+          "0001100011": 1,
+          "1101111011": 1,
+          "1110000101": 1,
+          "1111110101": 2,
+          "0001011011": 1,
+          "0000010100": 1,
+          "0000111111": 1,
+          "1100110001": 1,
+          "1101010000": 2,
+          "1110111001": 1,
+          "0111111010": 1,
+          "0101010001": 1,
+          "1101001101": 2,
+          "1111001001": 8,
+          "0001010110": 1,
+          "0111001101": 1,
+          "1111011100": 1,
+          "1111110110": 1,
+          "1111111001": 5,
+          "0011001000": 1,
+          "1000111110": 1,
+          "1001100001": 1,
+          "0010010101": 1,
+          "0111010101": 1,
+          "1100010000": 1,
+          "1110000011": 2,
+          "1011101101": 1,
+          "0000000001": 1,
+          "0011011111": 1,
+          "1000100100": 1,
+          "1100011001": 1,
+          "0011010101": 4,
+          "1010101001": 2,
+          "1100000100": 1,
+          "0001010010": 1,
+          "0011110001": 1,
+          "1110101101": 1,
+          "1100111010": 3,
+          "1011100000": 1,
+          "1011110011": 2,
+          "1010110111": 1,
+          "1110000100": 1,
+          "0011101101": 1,
+          "0111110100": 2,
+          "0110001011": 1,
+          "0001111111": 1,
+          "1010100010": 1,
+          "1100110000": 2,
+          "0101101010": 1,
+          "1100100011": 2,
+          "1000111000": 2,
+          "0111110101": 1,
+          "0010010010": 2,
+          "1111001110": 1,
+          "1001110010": 3,
+          "0100011101": 1,
+          "0010101111": 1,
+          "1011010100": 1,
+          "0101010010": 2,
+          "0011001010": 2,
+          "1001110100": 1,
+          "1110001101": 1,
+          "0000001101": 1,
+          "1010010100": 2,
+          "0110100001": 1,
+          "0011000011": 1,
+          "0011111001": 1,
+          "0101111000": 1,
+          "0001001010": 2,
+          "0111010100": 2,
+          "0011011010": 2,
+          "1100101001": 1,
+          "1011100011": 1,
+          "1110010010": 9,
+          "1111101110": 1,
+          "0100010001": 1,
+          "0011111101": 1,
+          "1101100100": 2,
+          "1101100010": 4,
+          "0011111111": 1,
+          "1001000101": 1,
+          "1010010101": 1,
+          "1100010100": 3,
+          "1000010011": 5,
+          "1101010011": 7,
+          "0100111010": 1,
+          "1011000010": 1,
+          "0010000101": 1,
+          "0001000001": 1,
+          "1101011010": 2,
+          "0100011011": 1,
+          "0110010010": 1,
+          "1111100001": 2,
+          "1110011010": 1,
+          "1010011000": 1,
+          "0011001100": 1,
+          "0111010111": 1,
+          "0000010101": 1,
+          "1110100010": 3,
+          "1010010111": 1,
+          "1000110101": 1,
+          "0111010010": 1,
+          "1111101010": 3,
+          "0011101011": 1,
+          "0000111100": 1,
+          "1011101100": 2,
+          "1110010000": 2,
+          "1010111110": 1,
+          "0000000010": 2,
+          "1111110000": 7,
+          "1111000010": 2,
+          "1111011010": 2,
+          "1111010011": 31,
+          "1010110001": 2,
+          "0010101010": 2,
+          "1000010000": 3,
+          "1111111111": 2,
+          "1110100100": 1,
+          "1100101011": 1,
+          "1111011011": 1,
+          "1010011110": 1,
+          "0100011110": 1,
+          "1010100001": 2,
+          "1111000101": 1,
+          "1111001000": 7,
+          "1010001011": 2,
+          "1100100010": 1,
+          "1010111100": 1,
+          "1000010101": 3,
+          "0011010011": 2,
+          "0001110000": 1,
+          "0111110011": 2,
+          "1100101010": 1,
+          "1101011101": 1,
+          "1000101100": 1,
+          "1000101001": 1,
+          "1111011101": 2,
+          "1100101111": 1,
+          "1111111100": 3,
+          "1110111111": 1,
+          "1010101100": 1,
+          "1111111011": 3,
+          "0011110010": 5,
+          "1110001001": 3,
+          "1001001100": 1,
+          "1101110000": 3,
+          "1000111100": 2,
+          "1101011111": 2,
+          "1101101100": 2,
+          "1000001010": 2,
+          "1100010011": 8,
+          "0011100011": 1,
+          "0011000101": 1,
+          "0010000011": 1,
+          "1111110100": 8,
+          "0001111011": 1,
+          "0010010001": 4,
+          "0011111010": 1,
+          "1101111010": 2,
+          "1110110101": 4,
+          "1011010101": 1,
+          "1011010010": 4,
+          "1101101010": 7,
+          "0010100011": 1,
+          "1100001010": 4,
+          "0100111100": 1,
+          "0000110010": 5,
+          "1100001011": 3,
+          "0000110011": 1,
+          "0111010001": 2,
+          "1001111100": 1,
+          "0011001101": 1,
+          "1101001100": 4,
+          "0001100010": 1,
+          "1110110111": 1,
+          "1011101001": 1,
+          "0010001111": 1,
+          "1010001100": 2,
+          "1111001010": 12,
+          "1100111111": 1,
+          "1110010011": 12,
+          "1101111100": 2,
+          "1111000100": 2,
+          "1111100011": 5,
+          "1101110111": 1,
+          "1111110010": 17,
+          "1100100000": 1,
+          "1000110100": 1,
+          "1110001010": 4,
+          "1101000001": 1,
+          "1000110010": 5,
+          "1010110110": 1,
+          "1101100101": 1,
+          "1001110001": 2,
+          "1100000001": 1,
+          "1000011100": 2,
+          "1111101100": 5,
+          "1000101010": 1,
+          "0001010001": 2,
+          "1111000000": 3,
+          "0100001001": 3,
+          "1001001111": 1,
+          "1010101101": 1,
+          "0101101110": 1,
+          "1111010000": 12,
+          "1101110010": 10,
+          "1101100011": 4,
+          "0011010010": 7,
+          "1100100001": 3,
+          "1011100010": 1,
+          "1101101011": 1,
+          "1111101011": 5,
+          "1001010000": 1,
+          "1100010010": 19,
+          "1000010001": 11,
+          "1010100000": 2,
+          "1101001000": 2,
+          "1101010111": 2,
+          "1100100101": 1,
+          "1111011111": 6,
+          "1111110011": 16,
+          "1101101001": 1,
+          "1101010100": 2,
+          "1111101001": 2,
+          "1101001010": 4,
+          "1011000011": 2,
+          "1110110010": 8,
+          "1010110100": 2,
+          "1100110011": 2,
+          "1001011001": 1,
+          "1010100100": 1,
+          "1110100001": 3,
+          "1101101000": 1,
+          "0011010001": 7,
+          "1111010001": 27,
+          "1110001011": 3,
+          "1001110011": 2,
+          "0011110101": 1,
+          "1110110001": 1,
+          "1111000001": 1,
+          "0100010010": 1,
+          "1000110011": 5,
+          "1100010101": 2,
+          "1101110100": 5,
+          "1111010101": 8,
+          "1010110010": 2,
+          "1101111101": 1,
+          "0000001111": 1,
+          "0100110010": 1,
+          "1101100000": 2,
+          "1111010010": 30,
+          "1001100100": 1,
+          "0011010000": 3,
+          "1000010100": 3,
+          "0101011011": 1,
+          "1101110011": 5,
+          "1100110111": 1,
+          "0000001001": 1,
+          "1011110010": 3,
+          "1101001001": 1,
+          "1000000100": 1,
+          "1010000111": 1,
+          "1101010001": 5,
+          "1111001011": 5,
+          "1110111010": 2,
+          "1110100011": 5,
+          "1011111010": 1,
+          "0011101001": 1,
+          "0011010100": 8,
+          "1111100100": 1,
+          "0011001011": 2,
+          "1111101101": 3,
+          "0001100110": 1,
+          "1101010110": 1,
+          "1111111010": 9,
+          "1011111111": 1,
+          "0001110010": 3,
+          "1001100011": 2,
+          "1010010011": 4,
+          "0001101101": 3,
+          "0000010010": 6,
+          "0101001001": 1,
+          "1110010001": 8,
+          "1101000101": 1,
+          "0000111011": 1,
+          "1011100100": 1,
+          "1001000011": 1,
+          "0011110011": 2,
+          "1010000001": 1,
+          "1100110010": 3,
+          "0010100001": 2,
+          "1110111101": 3,
+          "1000001011": 1,
+          "1101001111": 1,
+          "0001110100": 1,
+          "1111111101": 3,
+          "1010010000": 3,
+          "0011110100": 1,
+          "1100110100": 1,
+          "0111000010": 1,
+          "1010011010": 3,
+          "0111010011": 3,
+          "1010110011": 2,
+          "1110111011": 1,
+          "1111100010": 8,
+          "1111110111": 2,
+          "1010101000": 1,
+          "1000001000": 1,
+          "1000101011": 2,
+          "0001110101": 2,
+          "0100010000": 1,
+          "1010001000": 3,
+          "0100000101": 1,
+          "1001001011": 1,
+          "0010010100": 1,
+          "1000111111": 3,
+          "0011110000": 1,
+          "0100101011": 1,
+          "1110101010": 3,
+          "1101100001": 5,
+          "1100001001": 2,
+          "1010111000": 1,
+          "1001010011": 1,
+          "1110001100": 3,
+          "1000001101": 1,
+          "1101111111": 4,
+          "1010101010": 1,
+          "1001111010": 1,
+          "1111000011": 2,
+          "1111010111": 2,
+          "0001101010": 1,
+          "1110101011": 2,
+          "1000001001": 3,
+          "1100010001": 10,
+          "0000010011": 3,
+          "0000001100": 1,
+          "0100010011": 2,
+          "1010100011": 1,
+          "1101110101": 1,
+          "0010111001": 1,
+          "0010001010": 3,
+          "1010010001": 5,
+          "1011110000": 2,
+          "0100100010": 1,
+          "0101110010": 1,
+          "0010100010": 2,
+          "1111010100": 11,
+          "1101010010": 6,
+          "1110010111": 2,
+          "1110010100": 2,
+          "0010110011": 1,
+          "1001010001": 1,
+          "0111100010": 1,
+          "1000011110": 2,
+          "0001010100": 1,
+          "1011010001": 5,
+          "1010010010": 11,
+          "1110000001": 3,
+          "1010101011": 2,
+          "0100110011": 2,
+          "1101110001": 4,
+          "1011000001": 1,
+          "0010101011": 1,
+          "1110110100": 2,
+          "1101011011": 1,
+          "0001101110": 1,
+          "1001101010": 1,
+          "1111001101": 6,
+          "1110110011": 5,
+          "1100011011": 1,
+          "1011010000": 3,
+          "1000110000": 3,
+          "1111110001": 11,
+          "1000010010": 1,
+          "0001111101": 1,
+          "1110010101": 1,
+          "0100010100": 1,
+          "1111010110": 2,
+          "1110100000": 1,
+          "1000100001": 1,
+          "1110110000": 2,
+          "1100001100": 1,
+          "1111001100": 5,
+          "1111001111": 4,
+          "0000101100": 1,
+          "1101000010": 1,
+          "1110101100": 1,
+          "1010110000": 2,
+          "1011001010": 1,
+          "1001101000": 1
+        }
+      ],
+      "submit_time": 1773616935.3905115,
+      "duration": 0,
+      "batch_id": "sim_batch_5"
+    },
+    {
+      "job_id": "sim_batch_5_iswap_n2_14",
+      "circuit_ids": [
+        "iswap_n2_14"
+      ],
+      "circuit_results": [
+        {
+          "10": 1019,
+          "11": 2,
+          "01": 1,
+          "00": 2
+        }
+      ],
+      "submit_time": 1773616935.390513,
+      "duration": 0,
+      "batch_id": "sim_batch_5"
+    },
+    {
+      "job_id": "sim_batch_6_linearsolver_n3_15",
+      "circuit_ids": [
+        "linearsolver_n3_15"
+      ],
+      "circuit_results": [
+        {
+          "100": 825,
+          "111": 2,
+          "101": 11,
+          "110": 9,
+          "001": 75,
+          "000": 100,
+          "011": 2
+        }
+      ],
+      "submit_time": 1773616939.3654706,
+      "duration": 0,
+      "batch_id": "sim_batch_6"
+    },
+    {
+      "job_id": "sim_batch_6_lpn_n5_16",
+      "circuit_ids": [
+        "lpn_n5_16"
+      ],
+      "circuit_results": [
+        {
+          "00010": 7,
+          "00101": 2,
+          "00000": 490,
+          "11101": 1,
+          "10000": 2,
+          "00100": 4,
+          "01111": 1,
+          "01101": 511,
+          "01001": 2,
+          "01100": 1,
+          "01000": 2,
+          "00001": 1
+        }
+      ],
+      "submit_time": 1773616939.3654728,
+      "duration": 0,
+      "batch_id": "sim_batch_6"
+    },
+    {
+      "job_id": "sim_batch_6_qaoa_n3_17",
+      "circuit_ids": [
+        "qaoa_n3_17"
+      ],
+      "circuit_results": [
+        {
+          "100": 37,
+          "011": 233,
+          "000": 213,
+          "110": 151,
+          "010": 117,
+          "111": 39,
+          "101": 127,
+          "001": 107
+        }
+      ],
+      "submit_time": 1773616939.365474,
+      "duration": 0,
+      "batch_id": "sim_batch_6"
+    },
+    {
+      "job_id": "sim_batch_7_qaoa_n6_18",
+      "circuit_ids": [
+        "qaoa_n6_18"
+      ],
+      "circuit_results": [
+        {
+          "010011": 40,
+          "000110": 7,
+          "011001": 45,
+          "110001": 8,
+          "001101": 42,
+          "000010": 6,
+          "111100": 12,
+          "100001": 6,
+          "111010": 12,
+          "010111": 18,
+          "110111": 12,
+          "001110": 13,
+          "111111": 12,
+          "101010": 10,
+          "000111": 10,
+          "000101": 12,
+          "010010": 28,
+          "010000": 11,
+          "011111": 10,
+          "000001": 12,
+          "111101": 14,
+          "111000": 8,
+          "011000": 6,
+          "111110": 6,
+          "010001": 19,
+          "110100": 11,
+          "110000": 11,
+          "100010": 31,
+          "101100": 35,
+          "100100": 29,
+          "101101": 16,
+          "100111": 16,
+          "100011": 11,
+          "100110": 31,
+          "110010": 39,
+          "110110": 32,
+          "011011": 21,
+          "110011": 25,
+          "000011": 18,
+          "101001": 9,
+          "100101": 6,
+          "100000": 16,
+          "001001": 33,
+          "101000": 11,
+          "011100": 17,
+          "001100": 34,
+          "000100": 11,
+          "111001": 17,
+          "010101": 13,
+          "011010": 10,
+          "001000": 6,
+          "011101": 17,
+          "001010": 7,
+          "011110": 3,
+          "001111": 13,
+          "010100": 6,
+          "101111": 10,
+          "101110": 29,
+          "000000": 5,
+          "010110": 18,
+          "001011": 10,
+          "111011": 9,
+          "101011": 4,
+          "110101": 5
+        }
+      ],
+      "submit_time": 1773616944.011659,
+      "duration": 0,
+      "batch_id": "sim_batch_7"
+    },
+    {
+      "job_id": "sim_batch_7_qec_en_n5_19",
+      "circuit_ids": [
+        "qec_en_n5_19"
+      ],
+      "circuit_results": [
+        {
+          "00010": 2,
+          "00001": 10,
+          "00000": 782,
+          "01011": 128,
+          "10000": 17,
+          "00100": 19,
+          "10100": 24,
+          "11011": 6,
+          "01000": 3,
+          "10001": 4,
+          "10101": 2,
+          "11111": 6,
+          "01111": 4,
+          "11101": 2,
+          "10110": 4,
+          "11110": 1,
+          "01101": 1,
+          "11010": 1,
+          "11001": 1,
+          "00101": 1,
+          "01010": 2,
+          "00110": 1,
+          "01100": 2,
+          "00111": 1
+        }
+      ],
+      "submit_time": 1773616944.0116615,
+      "duration": 0,
+      "batch_id": "sim_batch_7"
+    },
+    {
+      "job_id": "sim_batch_7_qft_n4_20",
+      "circuit_ids": [
+        "qft_n4_20"
+      ],
+      "circuit_results": [
+        {
+          "1111": 69,
+          "1100": 70,
+          "0010": 70,
+          "1000": 61,
+          "0110": 53,
+          "0100": 63,
+          "0000": 61,
+          "1101": 79,
+          "0001": 76,
+          "1001": 61,
+          "1010": 66,
+          "0111": 64,
+          "1011": 68,
+          "1110": 60,
+          "0101": 48,
+          "0011": 55
+        }
+      ],
+      "submit_time": 1773616944.0116632,
+      "duration": 0,
+      "batch_id": "sim_batch_7"
+    },
+    {
+      "job_id": "sim_batch_8_qrng_n4_21",
+      "circuit_ids": [
+        "qrng_n4_21"
+      ],
+      "circuit_results": [
+        {
+          "1011": 65,
+          "0101": 68,
+          "0011": 55,
+          "1100": 58,
+          "0110": 69,
+          "1010": 68,
+          "1110": 58,
+          "1111": 69,
+          "0100": 69,
+          "1101": 66,
+          "0010": 67,
+          "0111": 57,
+          "0001": 56,
+          "1001": 53,
+          "1000": 66,
+          "0000": 80
+        }
+      ],
+      "submit_time": 1773616948.8362534,
+      "duration": 0,
+      "batch_id": "sim_batch_8"
+    },
+    {
+      "job_id": "sim_batch_8_quantumwalks_n2_22",
+      "circuit_ids": [
+        "quantumwalks_n2_22"
+      ],
+      "circuit_results": [
+        {
+          "00": 1001,
+          "10": 6,
+          "01": 10,
+          "11": 7
+        }
+      ],
+      "submit_time": 1773616948.8362567,
+      "duration": 0,
+      "batch_id": "sim_batch_8"
+    },
+    {
+      "job_id": "sim_batch_8_simon_n6_23",
+      "circuit_ids": [
+        "simon_n6_23"
+      ],
+      "circuit_results": [
+        {
+          "000001": 2,
+          "011001": 3,
+          "001111": 60,
+          "011100": 61,
+          "010110": 3,
+          "010011": 72,
+          "011111": 64,
+          "010100": 58,
+          "001000": 50,
+          "010111": 70,
+          "010001": 5,
+          "000011": 57,
+          "001101": 5,
+          "010000": 60,
+          "001011": 48,
+          "001110": 3,
+          "000111": 65,
+          "001100": 77,
+          "011011": 70,
+          "000000": 68,
+          "011000": 57,
+          "000100": 55,
+          "111000": 1,
+          "001001": 1,
+          "001010": 3,
+          "011010": 1,
+          "011101": 1,
+          "000010": 3,
+          "000110": 1
+        }
+      ],
+      "submit_time": 1773616948.836258,
+      "duration": 0,
+      "batch_id": "sim_batch_8"
+    },
+    {
+      "job_id": "sim_batch_9_teleportation_n3_24",
+      "circuit_ids": [
+        "teleportation_n3_24"
+      ],
+      "circuit_results": [
+        {
+          "100": 36,
+          "110": 192,
+          "001": 228,
+          "000": 224,
+          "010": 42,
+          "111": 208,
+          "011": 44,
+          "101": 50
+        }
+      ],
+      "submit_time": 1773616953.4567115,
+      "duration": 0,
+      "batch_id": "sim_batch_9"
+    },
+    {
+      "job_id": "sim_batch_9_toffoli_n3_25",
+      "circuit_ids": [
+        "toffoli_n3_25"
+      ],
+      "circuit_results": [
+        {
+          "101": 5,
+          "010": 3,
+          "111": 959,
+          "110": 50,
+          "011": 4,
+          "100": 2,
+          "001": 1
+        }
+      ],
+      "submit_time": 1773616953.456715,
+      "duration": 0,
+      "batch_id": "sim_batch_9"
+    },
+    {
+      "job_id": "sim_batch_9_variational_n4_26",
+      "circuit_ids": [
+        "variational_n4_26"
+      ],
+      "circuit_results": [
+        {
+          "1001": 259,
+          "1101": 3,
+          "0101": 260,
+          "1010": 210,
+          "0001": 4,
+          "1110": 4,
+          "0100": 2,
+          "0110": 264,
+          "0111": 4,
+          "1011": 2,
+          "0010": 9,
+          "0011": 2,
+          "1000": 1
+        }
+      ],
+      "submit_time": 1773616953.4567163,
+      "duration": 0,
+      "batch_id": "sim_batch_9"
+    },
+    {
+      "job_id": "sim_batch_10_vqe_n4_27",
+      "circuit_ids": [
+        "vqe_n4_27"
+      ],
+      "circuit_results": [
+        {
+          "0010": 65,
+          "0101": 35,
+          "0011": 141,
+          "0100": 54,
+          "0000": 64,
+          "1111": 78,
+          "1110": 28,
+          "1100": 1,
+          "1010": 19,
+          "0111": 290,
+          "1101": 73,
+          "1000": 2,
+          "1001": 82,
+          "1011": 17,
+          "0001": 13,
+          "0110": 62
+        }
+      ],
+      "submit_time": 1773616957.4315398,
+      "duration": 0,
+      "batch_id": "sim_batch_10"
+    },
+    {
+      "job_id": "sim_batch_10_wstate_n3_28",
+      "circuit_ids": [
+        "wstate_n3_28"
+      ],
+      "circuit_results": [
+        {
+          "111": 5,
+          "000": 6,
+          "110": 7,
+          "011": 12,
+          "100": 335,
+          "010": 341,
+          "001": 314,
+          "101": 4
+        }
+      ],
+      "submit_time": 1773616957.4315422,
+      "duration": 0,
+      "batch_id": "sim_batch_10"
+    }
+  ],
+  "start_time": 1773616893.4261687,
+  "end_time": 1773616957.431751
+}

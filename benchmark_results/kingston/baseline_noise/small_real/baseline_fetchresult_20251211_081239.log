@@ -1,0 +1,278 @@
+2025-12-11 08:12:39,653 - INFO - Running in fetch result mode...
+2025-12-11 08:12:39,654 - INFO - Log file: ./benchmark_results/kingston/baseline_noise/small_real/baseline_fetchresult_20251211_081239.log
+2025-12-11 08:12:39,654 - INFO - 
+============================================================
+2025-12-11 08:12:39,654 - INFO - Fetching Baseline Real Device Results
+2025-12-11 08:12:39,654 - INFO - ============================================================
+2025-12-11 08:12:39,655 - INFO - Found 29 submitted jobs
+2025-12-11 08:12:39,655 - INFO - 
+Connecting to IBM Quantum...
+2025-12-11 08:12:46,699 - INFO - ✓ Connected
+2025-12-11 08:12:46,700 - INFO - 
+[1/29] Fetching job: d4suqjc5fjns73d2ti50
+2025-12-11 08:12:46,700 - INFO -   Circuit: adder_n4
+2025-12-11 08:12:48,276 - INFO -   Status: DONE
+2025-12-11 08:12:48,276 - INFO -   → Retrieving results...
+2025-12-11 08:12:48,788 - INFO -   → Found classical register: c
+2025-12-11 08:12:48,789 - INFO -   → Extracted 14 unique measurement outcomes
+2025-12-11 08:12:49,094 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:49,094 - INFO -     - Execution time: 5.00s
+2025-12-11 08:12:49,094 - INFO - 
+[2/29] Fetching job: d4suqjnt3pms7399mlhg
+2025-12-11 08:12:49,094 - INFO -   Circuit: basis_change_n3
+2025-12-11 08:12:49,698 - INFO -   Status: DONE
+2025-12-11 08:12:49,698 - INFO -   → Retrieving results...
+2025-12-11 08:12:50,680 - INFO -   → Found classical register: c
+2025-12-11 08:12:50,680 - INFO -   → Extracted 6 unique measurement outcomes
+2025-12-11 08:12:50,987 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:50,988 - INFO -     - Execution time: 5.00s
+2025-12-11 08:12:50,988 - INFO - 
+[3/29] Fetching job: d4suqjrher1c73bdp49g
+2025-12-11 08:12:50,988 - INFO -   Circuit: basis_test_n4
+2025-12-11 08:12:51,639 - INFO -   Status: DONE
+2025-12-11 08:12:51,639 - INFO -   → Retrieving results...
+2025-12-11 08:12:51,977 - INFO -   → Found classical register: c
+2025-12-11 08:12:51,977 - INFO -   → Extracted 13 unique measurement outcomes
+2025-12-11 08:12:52,307 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:52,307 - INFO -     - Execution time: 4.00s
+2025-12-11 08:12:52,307 - INFO - 
+[4/29] Fetching job: d4suqk7t3pms7399mli0
+2025-12-11 08:12:52,308 - INFO -   Circuit: basis_trotter_n4
+2025-12-11 08:12:52,923 - INFO -   Status: DONE
+2025-12-11 08:12:52,923 - INFO -   → Retrieving results...
+2025-12-11 08:12:53,266 - INFO -   → Found classical register: c
+2025-12-11 08:12:53,267 - INFO -   → Extracted 16 unique measurement outcomes
+2025-12-11 08:12:53,577 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:53,577 - INFO -     - Execution time: 2.00s
+2025-12-11 08:12:53,577 - INFO - 
+[5/29] Fetching job: d4suqkc5fjns73d2ti60
+2025-12-11 08:12:53,577 - INFO -   Circuit: bell_n4
+2025-12-11 08:12:54,322 - INFO -   Status: DONE
+2025-12-11 08:12:54,322 - INFO -   → Retrieving results...
+2025-12-11 08:12:54,665 - INFO -   → Found classical register: m_a
+2025-12-11 08:12:54,665 - INFO -   → Extracted 2 unique measurement outcomes
+2025-12-11 08:12:54,965 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:54,965 - INFO -     - Execution time: 2.00s
+2025-12-11 08:12:54,965 - INFO - 
+[6/29] Fetching job: d4suqkc5fjns73d2ti6g
+2025-12-11 08:12:54,965 - INFO -   Circuit: cat_state_n4
+2025-12-11 08:12:55,563 - INFO -   Status: DONE
+2025-12-11 08:12:55,563 - INFO -   → Retrieving results...
+2025-12-11 08:12:55,898 - INFO -   → Found classical register: c
+2025-12-11 08:12:55,898 - INFO -   → Extracted 12 unique measurement outcomes
+2025-12-11 08:12:56,199 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:56,199 - INFO -     - Execution time: 2.00s
+2025-12-11 08:12:56,199 - INFO - 
+[7/29] Fetching job: d4suqkk5fjns73d2ti7g
+2025-12-11 08:12:56,199 - INFO -   Circuit: deutsch_n2
+2025-12-11 08:12:56,795 - INFO -   Status: DONE
+2025-12-11 08:12:56,796 - INFO -   → Retrieving results...
+2025-12-11 08:12:57,116 - INFO -   → Found classical register: c
+2025-12-11 08:12:57,117 - INFO -   → Extracted 4 unique measurement outcomes
+2025-12-11 08:12:57,418 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:57,419 - INFO -     - Execution time: 4.00s
+2025-12-11 08:12:57,419 - INFO - 
+[8/29] Fetching job: d4suqkrher1c73bdp4b0
+2025-12-11 08:12:57,419 - INFO -   Circuit: dnn_n2
+2025-12-11 08:12:58,017 - INFO -   Status: DONE
+2025-12-11 08:12:58,017 - INFO -   → Retrieving results...
+2025-12-11 08:12:58,356 - INFO -   → Found classical register: ans
+2025-12-11 08:12:58,356 - INFO -   → Extracted 4 unique measurement outcomes
+2025-12-11 08:12:58,662 - INFO -   ✓ Results retrieved
+2025-12-11 08:12:58,662 - INFO -     - Execution time: 2.00s
+2025-12-11 08:12:58,662 - INFO - 
+[9/29] Fetching job: d4suql3her1c73bdp4c0
+2025-12-11 08:12:58,662 - INFO -   Circuit: dnn_n8
+2025-12-11 08:12:59,293 - INFO -   Status: DONE
+2025-12-11 08:12:59,294 - INFO -   → Retrieving results...
+2025-12-11 08:13:00,585 - INFO -   → Found classical register: ans
+2025-12-11 08:13:00,585 - INFO -   → Extracted 212 unique measurement outcomes
+2025-12-11 08:13:00,890 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:00,890 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:00,890 - INFO - 
+[10/29] Fetching job: d4suqlft3pms7399mlk0
+2025-12-11 08:13:00,890 - INFO -   Circuit: error_correctiond3_n5
+2025-12-11 08:13:01,500 - INFO -   Status: DONE
+2025-12-11 08:13:01,500 - INFO -   → Retrieving results...
+2025-12-11 08:13:01,846 - INFO -   → Found classical register: c
+2025-12-11 08:13:01,847 - INFO -   → Extracted 32 unique measurement outcomes
+2025-12-11 08:13:02,160 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:02,160 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:02,160 - INFO - 
+[11/29] Fetching job: d4suqlsfitbs739jdgj0
+2025-12-11 08:13:02,160 - INFO -   Circuit: fredkin_n3
+2025-12-11 08:13:02,758 - INFO -   Status: DONE
+2025-12-11 08:13:02,758 - INFO -   → Retrieving results...
+2025-12-11 08:13:03,089 - INFO -   → Found classical register: c
+2025-12-11 08:13:03,090 - INFO -   → Extracted 8 unique measurement outcomes
+2025-12-11 08:13:03,391 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:03,391 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:03,391 - INFO - 
+[12/29] Fetching job: d4suqlrher1c73bdp4d0
+2025-12-11 08:13:03,392 - INFO -   Circuit: grover_n2
+2025-12-11 08:13:03,991 - INFO -   Status: DONE
+2025-12-11 08:13:03,991 - INFO -   → Retrieving results...
+2025-12-11 08:13:04,324 - INFO -   → Found classical register: c
+2025-12-11 08:13:04,324 - INFO -   → Extracted 3 unique measurement outcomes
+2025-12-11 08:13:04,631 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:04,631 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:04,631 - INFO - 
+[13/29] Fetching job: d4suqm3her1c73bdp4dg
+2025-12-11 08:13:04,631 - INFO -   Circuit: hs4_n4
+2025-12-11 08:13:05,219 - INFO -   Status: DONE
+2025-12-11 08:13:05,219 - INFO -   → Retrieving results...
+2025-12-11 08:13:05,542 - INFO -   → Found classical register: c
+2025-12-11 08:13:05,543 - INFO -   → Extracted 10 unique measurement outcomes
+2025-12-11 08:13:05,848 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:05,848 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:05,848 - INFO - 
+[14/29] Fetching job: d4suqmbher1c73bdp4e0
+2025-12-11 08:13:05,849 - INFO -   Circuit: ising_n10
+2025-12-11 08:13:06,437 - INFO -   Status: DONE
+2025-12-11 08:13:06,437 - INFO -   → Retrieving results...
+2025-12-11 08:13:06,778 - INFO -   → Found classical register: c
+2025-12-11 08:13:06,778 - INFO -   → Extracted 401 unique measurement outcomes
+2025-12-11 08:13:07,088 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:07,088 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:07,088 - INFO - 
+[15/29] Fetching job: d4suqmnt3pms7399mllg
+2025-12-11 08:13:07,088 - INFO -   Circuit: iswap_n2
+2025-12-11 08:13:07,686 - INFO -   Status: DONE
+2025-12-11 08:13:07,686 - INFO -   → Retrieving results...
+2025-12-11 08:13:08,022 - INFO -   → Found classical register: c
+2025-12-11 08:13:08,023 - INFO -   → Extracted 4 unique measurement outcomes
+2025-12-11 08:13:08,376 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:08,376 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:08,376 - INFO - 
+[16/29] Fetching job: d4suqmk5fjns73d2tiag
+2025-12-11 08:13:08,376 - INFO -   Circuit: linearsolver_n3
+2025-12-11 08:13:08,966 - INFO -   Status: DONE
+2025-12-11 08:13:08,966 - INFO -   → Retrieving results...
+2025-12-11 08:13:09,298 - INFO -   → Found classical register: c
+2025-12-11 08:13:09,299 - INFO -   → Extracted 7 unique measurement outcomes
+2025-12-11 08:13:09,598 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:09,598 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:09,598 - INFO - 
+[17/29] Fetching job: d4suqms5fjns73d2tibg
+2025-12-11 08:13:09,598 - INFO -   Circuit: lpn_n5
+2025-12-11 08:13:10,191 - INFO -   Status: DONE
+2025-12-11 08:13:10,192 - INFO -   → Retrieving results...
+2025-12-11 08:13:10,663 - INFO -   → Found classical register: c
+2025-12-11 08:13:10,664 - INFO -   → Extracted 7 unique measurement outcomes
+2025-12-11 08:13:10,959 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:10,959 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:10,959 - INFO - 
+[18/29] Fetching job: d4suqn45fjns73d2tic0
+2025-12-11 08:13:10,959 - INFO -   Circuit: qaoa_n3
+2025-12-11 08:13:11,559 - INFO -   Status: DONE
+2025-12-11 08:13:11,559 - INFO -   → Retrieving results...
+2025-12-11 08:13:11,925 - INFO -   → Found classical register: m0
+2025-12-11 08:13:11,926 - INFO -   → Extracted 2 unique measurement outcomes
+2025-12-11 08:13:12,220 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:12,220 - INFO -     - Execution time: 4.00s
+2025-12-11 08:13:12,220 - INFO - 
+[19/29] Fetching job: d4suqnc5fjns73d2ticg
+2025-12-11 08:13:12,220 - INFO -   Circuit: qaoa_n6
+2025-12-11 08:13:12,813 - INFO -   Status: DONE
+2025-12-11 08:13:12,813 - INFO -   → Retrieving results...
+2025-12-11 08:13:13,142 - INFO -   → Found classical register: mm
+2025-12-11 08:13:13,142 - INFO -   → Extracted 64 unique measurement outcomes
+2025-12-11 08:13:13,440 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:13,440 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:13,440 - INFO - 
+[20/29] Fetching job: d4suqnk5fjns73d2tid0
+2025-12-11 08:13:13,440 - INFO -   Circuit: qec_en_n5
+2025-12-11 08:13:14,048 - INFO -   Status: DONE
+2025-12-11 08:13:14,049 - INFO -   → Retrieving results...
+2025-12-11 08:13:14,420 - INFO -   → Found classical register: c
+2025-12-11 08:13:14,420 - INFO -   → Extracted 23 unique measurement outcomes
+2025-12-11 08:13:14,721 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:14,721 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:14,721 - INFO - 
+[21/29] Fetching job: d4suqnkfitbs739jdgkg
+2025-12-11 08:13:14,721 - INFO -   Circuit: qft_n4
+2025-12-11 08:13:15,320 - INFO -   Status: DONE
+2025-12-11 08:13:15,320 - INFO -   → Retrieving results...
+2025-12-11 08:13:15,672 - INFO -   → Found classical register: c
+2025-12-11 08:13:15,673 - INFO -   → Extracted 16 unique measurement outcomes
+2025-12-11 08:13:15,975 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:15,975 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:15,975 - INFO - 
+[22/29] Fetching job: d4suqns5fjns73d2tieg
+2025-12-11 08:13:15,975 - INFO -   Circuit: qrng_n4
+2025-12-11 08:13:16,580 - INFO -   Status: DONE
+2025-12-11 08:13:16,580 - INFO -   → Retrieving results...
+2025-12-11 08:13:16,951 - INFO -   → Found classical register: c
+2025-12-11 08:13:16,952 - INFO -   → Extracted 16 unique measurement outcomes
+2025-12-11 08:13:17,400 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:17,400 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:17,400 - INFO - 
+[23/29] Fetching job: d4suqo7t3pms7399mlng
+2025-12-11 08:13:17,400 - INFO -   Circuit: quantumwalks_n2
+2025-12-11 08:13:17,996 - INFO -   Status: DONE
+2025-12-11 08:13:17,996 - INFO -   → Retrieving results...
+2025-12-11 08:13:18,323 - INFO -   → Found classical register: c1
+2025-12-11 08:13:18,324 - INFO -   → Extracted 4 unique measurement outcomes
+2025-12-11 08:13:18,627 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:18,627 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:18,627 - INFO - 
+[24/29] Fetching job: d4suqoft3pms7399mlo0
+2025-12-11 08:13:18,627 - INFO -   Circuit: simon_n6
+2025-12-11 08:13:19,228 - INFO -   Status: DONE
+2025-12-11 08:13:19,228 - INFO -   → Retrieving results...
+2025-12-11 08:13:19,566 - INFO -   → Found classical register: c
+2025-12-11 08:13:19,566 - INFO -   → Extracted 32 unique measurement outcomes
+2025-12-11 08:13:19,872 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:19,872 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:19,872 - INFO - 
+[25/29] Fetching job: d4suqoft3pms7399mlog
+2025-12-11 08:13:19,873 - INFO -   Circuit: teleportation_n3
+2025-12-11 08:13:20,483 - INFO -   Status: DONE
+2025-12-11 08:13:20,483 - INFO -   → Retrieving results...
+2025-12-11 08:13:20,830 - INFO -   → Found classical register: c
+2025-12-11 08:13:20,831 - INFO -   → Extracted 8 unique measurement outcomes
+2025-12-11 08:13:21,129 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:21,129 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:21,129 - INFO - 
+[26/29] Fetching job: d4suqojher1c73bdp4gg
+2025-12-11 08:13:21,129 - INFO -   Circuit: toffoli_n3
+2025-12-11 08:13:21,712 - INFO -   Status: DONE
+2025-12-11 08:13:21,712 - INFO -   → Retrieving results...
+2025-12-11 08:13:22,052 - INFO -   → Found classical register: c
+2025-12-11 08:13:22,053 - INFO -   → Extracted 8 unique measurement outcomes
+2025-12-11 08:13:22,346 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:22,346 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:22,346 - INFO - 
+[27/29] Fetching job: d4suqovt3pms7399mlpg
+2025-12-11 08:13:22,346 - INFO -   Circuit: variational_n4
+2025-12-11 08:13:22,943 - INFO -   Status: DONE
+2025-12-11 08:13:22,943 - INFO -   → Retrieving results...
+2025-12-11 08:13:23,278 - INFO -   → Found classical register: c
+2025-12-11 08:13:23,278 - INFO -   → Extracted 14 unique measurement outcomes
+2025-12-11 08:13:23,588 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:23,588 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:23,588 - INFO - 
+[28/29] Fetching job: d4suqp45fjns73d2tigg
+2025-12-11 08:13:23,588 - INFO -   Circuit: vqe_n4
+2025-12-11 08:13:24,175 - INFO -   Status: DONE
+2025-12-11 08:13:24,175 - INFO -   → Retrieving results...
+2025-12-11 08:13:24,500 - INFO -   → Found classical register: meas
+2025-12-11 08:13:24,501 - INFO -   → Extracted 16 unique measurement outcomes
+2025-12-11 08:13:24,817 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:24,818 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:24,818 - INFO - 
+[29/29] Fetching job: d4suqpbher1c73bdp4i0
+2025-12-11 08:13:24,818 - INFO -   Circuit: wstate_n3
+2025-12-11 08:13:25,456 - INFO -   Status: DONE
+2025-12-11 08:13:25,456 - INFO -   → Retrieving results...
+2025-12-11 08:13:25,773 - INFO -   → Found classical register: c
+2025-12-11 08:13:25,774 - INFO -   → Extracted 8 unique measurement outcomes
+2025-12-11 08:13:26,072 - INFO -   ✓ Results retrieved
+2025-12-11 08:13:26,072 - INFO -     - Execution time: 2.00s
+2025-12-11 08:13:26,072 - INFO - 
+============================================================
+2025-12-11 08:13:26,072 - INFO - Saving Results
+2025-12-11 08:13:26,072 - INFO - ============================================================
+2025-12-11 08:13:26,072 - INFO - ✓ Updated jobs with fetched results
+2025-12-11 08:13:26,075 - INFO - ✓ Results saved to: ./benchmark_results/kingston/baseline_noise/small_real/baseline_results.json
+2025-12-11 08:13:26,075 - INFO -   - Successfully fetched: 29 circuits

@@ -1,0 +1,78 @@
+2025-12-10 18:48:39,855 - INFO - DynQ Benchmark - Workload 1
+2025-12-10 18:48:39,855 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real/dynq_realdevice_phase1_workload1_20251210_184839.log
+2025-12-10 18:48:39,855 - INFO - Mode: realdevice, Phase: phase1
+2025-12-10 18:48:39,855 - INFO - ============================================================
+
+2025-12-10 18:48:39,856 - INFO - 
+============================================================
+2025-12-10 18:48:39,856 - INFO - DynQ Benchmark - Workload 1
+2025-12-10 18:48:39,856 - INFO - ============================================================
+2025-12-10 18:48:39,856 - INFO - Backend: ibm_kingston
+2025-12-10 18:48:39,856 - INFO - Execution mode: Real Device
+2025-12-10 18:48:39,856 - INFO - Phase 2 Features: Disabled
+2025-12-10 18:48:39,856 - INFO - Total circuits: 29
+2025-12-10 18:48:39,856 - INFO - Max batch size: 5
+2025-12-10 18:48:39,856 - INFO - 
+============================================================
+2025-12-10 18:48:39,856 - INFO - Phase 1: Discovering Atomic Units
+2025-12-10 18:48:39,856 - INFO - ============================================================
+2025-12-10 18:48:40,849 - INFO - ✓ Discovered 15 atomic units in 0.99s
+2025-12-10 18:48:40,850 - INFO -   Unit sizes: [3, 3, 2, 3, 3, 7, 20, 6, 20, 20, 20, 1, 8, 20, 20]
+2025-12-10 18:48:40,855 - INFO - 
+============================================================
+2025-12-10 18:48:40,855 - INFO - Phase 2: Allocating and Executing Circuits
+2025-12-10 18:48:40,855 - INFO - ============================================================
+2025-12-10 18:48:40,855 - INFO - 
+Batch 1: Processing circuits 1-5
+2025-12-10 18:48:40,858 - INFO -   ✓ Allocated 5/5 circuits
+2025-12-10 18:48:40,858 - INFO -     - Single Unit: 5
+2025-12-10 18:48:40,858 - INFO -   → Submitting job to real device with 5 circuits...
+2025-12-10 18:48:41,972 - INFO -   ✓ Job submitted: d4sl02ft3pms7399c9j0
+2025-12-10 18:48:41,972 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 18:48:41,972 - INFO - 
+Batch 2: Processing circuits 6-10
+2025-12-10 18:48:41,974 - INFO -   ✓ Allocated 5/5 circuits
+2025-12-10 18:48:41,974 - INFO -     - Single Unit: 5
+2025-12-10 18:48:41,974 - INFO -   → Submitting job to real device with 5 circuits...
+2025-12-10 18:48:42,978 - INFO -   ✓ Job submitted: d4sl02kfitbs739j36e0
+2025-12-10 18:48:42,978 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 18:48:42,978 - INFO - 
+Batch 3: Processing circuits 11-15
+2025-12-10 18:48:42,979 - INFO -   ✓ Allocated 5/5 circuits
+2025-12-10 18:48:42,980 - INFO -     - Single Unit: 5
+2025-12-10 18:48:42,980 - INFO -   → Submitting job to real device with 5 circuits...
+2025-12-10 18:48:43,959 - INFO -   ✓ Job submitted: d4sl02s5fjns73d2ihgg
+2025-12-10 18:48:43,960 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 18:48:43,960 - INFO - 
+Batch 4: Processing circuits 16-20
+2025-12-10 18:48:43,961 - INFO -   ✓ Allocated 5/5 circuits
+2025-12-10 18:48:43,961 - INFO -     - Single Unit: 5
+2025-12-10 18:48:43,961 - INFO -   → Submitting job to real device with 5 circuits...
+2025-12-10 18:48:44,779 - INFO -   ✓ Job submitted: d4sl034fitbs739j36f0
+2025-12-10 18:48:44,780 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 18:48:44,780 - INFO - 
+Batch 5: Processing circuits 21-25
+2025-12-10 18:48:44,780 - INFO -   ✓ Allocated 5/5 circuits
+2025-12-10 18:48:44,780 - INFO -     - Single Unit: 5
+2025-12-10 18:48:44,781 - INFO -   → Submitting job to real device with 5 circuits...
+2025-12-10 18:48:45,553 - INFO -   ✓ Job submitted: d4sl03bher1c73bdekig
+2025-12-10 18:48:45,553 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 18:48:45,553 - INFO - 
+Batch 6: Processing circuits 26-29
+2025-12-10 18:48:45,554 - INFO -   ✓ Allocated 4/4 circuits
+2025-12-10 18:48:45,554 - INFO -     - Single Unit: 4
+2025-12-10 18:48:45,554 - INFO -   → Submitting job to real device with 4 circuits...
+2025-12-10 18:48:46,558 - INFO -   ✓ Job submitted: d4sl03jher1c73bdekjg
+2025-12-10 18:48:46,558 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 18:48:46,558 - INFO - 
+============================================================
+2025-12-10 18:48:46,558 - INFO - Benchmark Complete
+2025-12-10 18:48:46,558 - INFO - ============================================================
+2025-12-10 18:48:46,558 - INFO - Total circuits: 29
+2025-12-10 18:48:46,558 - INFO - Successfully allocated: 29
+2025-12-10 18:48:46,558 - INFO - Failed allocations: 0
+2025-12-10 18:48:46,558 - INFO - Success rate: 100.0%
+2025-12-10 18:48:46,558 - INFO - Total jobs submitted: 6
+2025-12-10 18:48:46,558 - INFO - Total time: 6.70s
+2025-12-10 18:48:46,562 - INFO - 
+✓ Results saved to: ./benchmark_results/kingston/dynq/small_real/benchmark_results_1.json

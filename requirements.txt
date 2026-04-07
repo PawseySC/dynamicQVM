@@ -1,0 +1,7 @@
+qiskit>=1.0.0
+qiskit-ibm-runtime>=0.20.0
+qiskit-aer>=0.13.0
+networkx>=3.0
+python-louvain>=0.16
+numpy>=1.23.0
+python-dotenv>=1.0.0

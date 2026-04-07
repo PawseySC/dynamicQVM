@@ -1,0 +1,17 @@
+2026-03-16 06:38:41,706 - INFO - Baseline Benchmark - SIMULATOR
+2026-03-16 06:38:41,706 - INFO - Backend: ibm_pittsburgh
+2026-03-16 06:38:41,706 - INFO - Log file: ./benchmark_results/pittsburgh/baseline_noise/small/baseline_simulator_20260316_063841.log
+2026-03-16 06:38:41,706 - INFO - ============================================================
+
+2026-03-16 06:38:41,706 - INFO - 
+============================================================
+2026-03-16 06:38:41,706 - INFO - Baseline Execution (No Hypervisor)
+2026-03-16 06:38:41,706 - INFO - ============================================================
+2026-03-16 06:38:41,706 - INFO - Backend  : ibm_pittsburgh
+2026-03-16 06:38:41,706 - INFO - Provider : IBM Quantum
+2026-03-16 06:38:41,706 - INFO - Mode     : Noise Simulator
+2026-03-16 06:38:41,706 - INFO - Device   : GPU
+2026-03-16 06:38:41,706 - INFO - Circuits : 29
+2026-03-16 06:38:41,706 - INFO - Shots    : 1024
+2026-03-16 06:38:41,707 - INFO - ✓ Simulator initialized
+2026-03-16 06:38:41,707 - INFO - [1/29] Simulating adder_n4  (4 qubits)...

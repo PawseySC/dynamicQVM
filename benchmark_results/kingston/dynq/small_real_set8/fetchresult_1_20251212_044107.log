@@ -1,0 +1,180 @@
+2025-12-12 04:41:07,781 - INFO - Running in fetch result mode...
+2025-12-12 04:41:07,781 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real_set8/fetchresult_1_20251212_044107.log
+2025-12-12 04:41:07,782 - INFO - 
+============================================================
+2025-12-12 04:41:07,782 - INFO - Backup/Restore Check
+2025-12-12 04:41:07,782 - INFO - ============================================================
+2025-12-12 04:41:07,782 - INFO - ✓ No backup found, creating backup...
+2025-12-12 04:41:07,782 - INFO -   → Backing up benchmark_results_1.json
+2025-12-12 04:41:07,782 - INFO -   → to bench_results_1_dump.json
+2025-12-12 04:41:07,784 - INFO -   ✓ Backup created successfully
+2025-12-12 04:41:07,784 - INFO -   → Future fetches will restore from this backup
+2025-12-12 04:41:07,785 - INFO - 
+============================================================
+2025-12-12 04:41:07,785 - INFO - Fetching Real Device Results
+2025-12-12 04:41:07,785 - INFO - ============================================================
+2025-12-12 04:41:07,785 - INFO - Found 4 total jobs
+2025-12-12 04:41:07,785 - INFO -   - Already fetched: 0
+2025-12-12 04:41:07,785 - INFO -   - Need to fetch: 4
+2025-12-12 04:41:07,785 - INFO - 
+Connecting to IBM Quantum...
+2025-12-12 04:41:12,800 - INFO - ✓ Connected
+2025-12-12 04:41:12,800 - INFO - 
+[1/4] Fetching job: d4t2g045fjns73d319i0
+2025-12-12 04:41:12,800 - INFO -   Circuits: 8
+2025-12-12 04:41:14,218 - INFO -   Status: DONE
+2025-12-12 04:41:14,218 - INFO -   → Retrieving results...
+2025-12-12 04:41:14,643 - INFO -   → Found 8 classical registers: ['creg_adder_n4_0', 'creg_basis_change_n3_1', 'creg_basis_test_n4_2', 'creg_basis_trotter_n4_3', 'creg_bell_n4_4', 'creg_cat_state_n4_5', 'creg_deutsch_n2_6', 'creg_dnn_n2_7']
+2025-12-12 04:41:14,648 - INFO -   → Concatenating 8 registers...
+2025-12-12 04:41:14,648 - INFO -   → Got 8 BitArrays
+2025-12-12 04:41:14,648 - INFO -   → num_bits per register: [4, 3, 4, 4, 4, 4, 2, 2]
+2025-12-12 04:41:14,648 - INFO -   → num_shots: 1024
+2025-12-12 04:41:14,648 - INFO -   → Expected total bits: 27
+2025-12-12 04:41:14,652 - INFO -   → Sample bitstrings from each register:
+2025-12-12 04:41:14,652 - INFO -     - creg_adder_n4_0: ['1001', '1001', '1001']
+2025-12-12 04:41:14,652 - INFO -     - creg_basis_change_n3_1: ['100', '000', '000']
+2025-12-12 04:41:14,653 - INFO -     - creg_basis_test_n4_2: ['0000', '0000', '0000']
+2025-12-12 04:41:14,653 - INFO -     - creg_basis_trotter_n4_3: ['0000', '0000', '0000']
+2025-12-12 04:41:14,653 - INFO -     - creg_bell_n4_4: ['0111', '0010', '0011']
+2025-12-12 04:41:14,653 - INFO -     - creg_cat_state_n4_5: ['1111', '0001', '1111']
+2025-12-12 04:41:14,653 - INFO -     - creg_deutsch_n2_6: ['11', '01', '01']
+2025-12-12 04:41:14,653 - INFO -     - creg_dnn_n2_7: ['00', '00', '00']
+2025-12-12 04:41:14,654 - INFO -   ✓ Successfully concatenated 8 registers into 865 unique bitstrings
+2025-12-12 04:41:14,654 - INFO -   → Combined counts: 865 unique bitstrings
+2025-12-12 04:41:14,654 - INFO -   → Sample bitstrings: ['001111110111000000001001001', '000100010010000000000001001', '000111110011000000000001001']
+2025-12-12 04:41:14,654 - INFO -   → Bitstring lengths: [27, 27, 27]
+2025-12-12 04:41:14,654 - INFO -   → Demultiplexing results...
+2025-12-12 04:41:15,443 - INFO -   → Using saved clbit_counts: [4, 3, 4, 4, 4, 4, 2, 2]
+2025-12-12 04:41:15,443 - INFO -   → Expected total clbits: 27
+2025-12-12 04:41:15,443 - INFO -   → Circuits in batch: 8
+2025-12-12 04:41:15,445 - INFO -   → Circuit 0 (adder_n4_0): keys=['1001', '1000', '0000'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 1 (basis_change_n3_1): keys=['100', '000', '010'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 2 (basis_test_n4_2): keys=['0000', '0001', '0100'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 3 (basis_trotter_n4_3): keys=['0000', '0101', '1100'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 4 (bell_n4_4): keys=['0111', '0010', '0011'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 5 (cat_state_n4_5): keys=['1111', '0001', '0000'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 6 (deutsch_n2_6): keys=['11', '01', '00'], lengths=[2, 2, 2], has_empty=False
+2025-12-12 04:41:15,445 - INFO -   → Circuit 7 (dnn_n2_7): keys=['00', '11', '10'], lengths=[2, 2, 2], has_empty=False
+2025-12-12 04:41:15,915 - INFO -   ✓ Results retrieved and demultiplexed
+2025-12-12 04:41:15,915 - INFO -     - Execution time: 2.00s
+2025-12-12 04:41:15,915 - INFO -     - Circuits: 8
+2025-12-12 04:41:15,915 - INFO - 
+[2/4] Fetching job: d4t2g0k5fjns73d319ig
+2025-12-12 04:41:15,915 - INFO -   Circuits: 8
+2025-12-12 04:41:16,637 - INFO -   Status: DONE
+2025-12-12 04:41:16,637 - INFO -   → Retrieving results...
+2025-12-12 04:41:16,979 - INFO -   → Found 8 classical registers: ['creg_dnn_n8_8', 'creg_error_correctiond3_n5_9', 'creg_fredkin_n3_10', 'creg_grover_n2_11', 'creg_hs4_n4_12', 'creg_ising_n10_13', 'creg_iswap_n2_14', 'creg_linearsolver_n3_15']
+2025-12-12 04:41:16,984 - INFO -   → Concatenating 8 registers...
+2025-12-12 04:41:16,984 - INFO -   → Got 8 BitArrays
+2025-12-12 04:41:16,984 - INFO -   → num_bits per register: [8, 5, 3, 2, 4, 10, 2, 3]
+2025-12-12 04:41:16,985 - INFO -   → num_shots: 1024
+2025-12-12 04:41:16,985 - INFO -   → Expected total bits: 37
+2025-12-12 04:41:16,989 - INFO -   → Sample bitstrings from each register:
+2025-12-12 04:41:16,989 - INFO -     - creg_dnn_n8_8: ['11110111', '11101011', '01101110']
+2025-12-12 04:41:16,989 - INFO -     - creg_error_correctiond3_n5_9: ['00101', '00111', '01001']
+2025-12-12 04:41:16,989 - INFO -     - creg_fredkin_n3_10: ['101', '101', '101']
+2025-12-12 04:41:16,989 - INFO -     - creg_grover_n2_11: ['11', '11', '11']
+2025-12-12 04:41:16,989 - INFO -     - creg_hs4_n4_12: ['0101', '1101', '0001']
+2025-12-12 04:41:16,989 - INFO -     - creg_ising_n10_13: ['1110001010', '0100000000', '1111010111']
+2025-12-12 04:41:16,989 - INFO -     - creg_iswap_n2_14: ['10', '10', '10']
+2025-12-12 04:41:16,989 - INFO -     - creg_linearsolver_n3_15: ['100', '100', '100']
+2025-12-12 04:41:16,990 - INFO -   ✓ Successfully concatenated 8 registers into 1024 unique bitstrings
+2025-12-12 04:41:16,990 - INFO -   → Combined counts: 1024 unique bitstrings
+2025-12-12 04:41:16,990 - INFO -   → Sample bitstrings: ['1001011100010100101111010010111110111', '1001001000000001101111010011111101011', '1001011110101110001111010100101101110']
+2025-12-12 04:41:16,990 - INFO -   → Bitstring lengths: [37, 37, 37]
+2025-12-12 04:41:16,990 - INFO -   → Demultiplexing results...
+2025-12-12 04:41:17,941 - INFO -   → Using saved clbit_counts: [8, 5, 3, 2, 4, 10, 2, 3]
+2025-12-12 04:41:17,941 - INFO -   → Expected total clbits: 37
+2025-12-12 04:41:17,941 - INFO -   → Circuits in batch: 8
+2025-12-12 04:41:17,943 - INFO -   → Circuit 0 (dnn_n8_8): keys=['11110111', '11101011', '01101110'], lengths=[8, 8, 8], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 1 (error_correctiond3_n5_9): keys=['00101', '00111', '01001'], lengths=[5, 5, 5], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 2 (fredkin_n3_10): keys=['101', '100', '001'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 3 (grover_n2_11): keys=['11', '01', '10'], lengths=[2, 2, 2], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 4 (hs4_n4_12): keys=['0101', '1101', '0001'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 5 (ising_n10_13): keys=['1110001010', '0100000000', '1111010111'], lengths=[10, 10, 10], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 6 (iswap_n2_14): keys=['10', '11', '01'], lengths=[2, 2, 2], has_empty=False
+2025-12-12 04:41:17,943 - INFO -   → Circuit 7 (linearsolver_n3_15): keys=['100', '001', '000'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:18,242 - INFO -   ✓ Results retrieved and demultiplexed
+2025-12-12 04:41:18,242 - INFO -     - Execution time: 2.00s
+2025-12-12 04:41:18,242 - INFO -     - Circuits: 8
+2025-12-12 04:41:18,242 - INFO - 
+[3/4] Fetching job: d4t2g0vt3pms7399qcj0
+2025-12-12 04:41:18,242 - INFO -   Circuits: 8
+2025-12-12 04:41:18,852 - INFO -   Status: DONE
+2025-12-12 04:41:18,852 - INFO -   → Retrieving results...
+2025-12-12 04:41:19,181 - INFO -   → Found 8 classical registers: ['creg_lpn_n5_16', 'creg_qaoa_n3_17', 'creg_qaoa_n6_18', 'creg_qec_en_n5_19', 'creg_qft_n4_20', 'creg_qrng_n4_21', 'creg_quantumwalks_n2_22', 'creg_simon_n6_23']
+2025-12-12 04:41:19,186 - INFO -   → Concatenating 8 registers...
+2025-12-12 04:41:19,186 - INFO -   → Got 8 BitArrays
+2025-12-12 04:41:19,186 - INFO -   → num_bits per register: [5, 3, 6, 5, 4, 4, 2, 6]
+2025-12-12 04:41:19,187 - INFO -   → num_shots: 1024
+2025-12-12 04:41:19,187 - INFO -   → Expected total bits: 35
+2025-12-12 04:41:19,191 - INFO -   → Sample bitstrings from each register:
+2025-12-12 04:41:19,191 - INFO -     - creg_lpn_n5_16: ['01101', '00000', '01000']
+2025-12-12 04:41:19,191 - INFO -     - creg_qaoa_n3_17: ['000', '101', '000']
+2025-12-12 04:41:19,191 - INFO -     - creg_qaoa_n6_18: ['101001', '001011', '110001']
+2025-12-12 04:41:19,191 - INFO -     - creg_qec_en_n5_19: ['00000', '00000', '00000']
+2025-12-12 04:41:19,191 - INFO -     - creg_qft_n4_20: ['0000', '1001', '0010']
+2025-12-12 04:41:19,191 - INFO -     - creg_qrng_n4_21: ['1110', '1101', '0011']
+2025-12-12 04:41:19,191 - INFO -     - creg_quantumwalks_n2_22: ['00', '00', '00']
+2025-12-12 04:41:19,191 - INFO -     - creg_simon_n6_23: ['001000', '001011', '000100']
+2025-12-12 04:41:19,192 - INFO -   ✓ Successfully concatenated 8 registers into 1024 unique bitstrings
+2025-12-12 04:41:19,193 - INFO -   → Combined counts: 1024 unique bitstrings
+2025-12-12 04:41:19,193 - INFO -   → Sample bitstrings: ['00100000111000000000010100100001101', '00101100110110010000000101110100000', '00010000001100100000011000100001000']
+2025-12-12 04:41:19,193 - INFO -   → Bitstring lengths: [35, 35, 35]
+2025-12-12 04:41:19,193 - INFO -   → Demultiplexing results...
+2025-12-12 04:41:19,663 - INFO -   → Using saved clbit_counts: [5, 3, 6, 5, 4, 4, 2, 6]
+2025-12-12 04:41:19,663 - INFO -   → Expected total clbits: 35
+2025-12-12 04:41:19,663 - INFO -   → Circuits in batch: 8
+2025-12-12 04:41:19,665 - INFO -   → Circuit 0 (lpn_n5_16): keys=['01101', '00000', '01000'], lengths=[5, 5, 5], has_empty=False
+2025-12-12 04:41:19,665 - INFO -   → Circuit 1 (qaoa_n3_17): keys=['000', '101', '011'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:19,665 - INFO -   → Circuit 2 (qaoa_n6_18): keys=['101001', '001011', '110001'], lengths=[6, 6, 6], has_empty=False
+2025-12-12 04:41:19,665 - INFO -   → Circuit 3 (qec_en_n5_19): keys=['00000', '11100', '01011'], lengths=[5, 5, 5], has_empty=False
+2025-12-12 04:41:19,666 - INFO -   → Circuit 4 (qft_n4_20): keys=['0000', '1001', '0010'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:19,666 - INFO -   → Circuit 5 (qrng_n4_21): keys=['1110', '1101', '0011'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:19,666 - INFO -   → Circuit 6 (quantumwalks_n2_22): keys=['00', '10', '01'], lengths=[2, 2, 2], has_empty=False
+2025-12-12 04:41:19,666 - INFO -   → Circuit 7 (simon_n6_23): keys=['001000', '001011', '000100'], lengths=[6, 6, 6], has_empty=False
+2025-12-12 04:41:20,004 - INFO -   ✓ Results retrieved and demultiplexed
+2025-12-12 04:41:20,004 - INFO -     - Execution time: 2.00s
+2025-12-12 04:41:20,004 - INFO -     - Circuits: 8
+2025-12-12 04:41:20,005 - INFO - 
+[4/4] Fetching job: d4t2g0vt3pms7399qckg
+2025-12-12 04:41:20,005 - INFO -   Circuits: 5
+2025-12-12 04:41:20,593 - INFO -   Status: DONE
+2025-12-12 04:41:20,593 - INFO -   → Retrieving results...
+2025-12-12 04:41:20,920 - INFO -   → Found 5 classical registers: ['creg_teleportation_n3_24', 'creg_toffoli_n3_25', 'creg_variational_n4_26', 'creg_vqe_n4_27', 'creg_wstate_n3_28']
+2025-12-12 04:41:20,924 - INFO -   → Concatenating 5 registers...
+2025-12-12 04:41:20,924 - INFO -   → Got 5 BitArrays
+2025-12-12 04:41:20,924 - INFO -   → num_bits per register: [3, 3, 4, 4, 3]
+2025-12-12 04:41:20,924 - INFO -   → num_shots: 1024
+2025-12-12 04:41:20,924 - INFO -   → Expected total bits: 17
+2025-12-12 04:41:20,927 - INFO -   → Sample bitstrings from each register:
+2025-12-12 04:41:20,927 - INFO -     - creg_teleportation_n3_24: ['000', '001', '110']
+2025-12-12 04:41:20,927 - INFO -     - creg_toffoli_n3_25: ['111', '111', '111']
+2025-12-12 04:41:20,927 - INFO -     - creg_variational_n4_26: ['0101', '1010', '1010']
+2025-12-12 04:41:20,927 - INFO -     - creg_vqe_n4_27: ['1001', '0111', '1001']
+2025-12-12 04:41:20,927 - INFO -     - creg_wstate_n3_28: ['001', '100', '101']
+2025-12-12 04:41:20,928 - INFO -   ✓ Successfully concatenated 5 registers into 711 unique bitstrings
+2025-12-12 04:41:20,928 - INFO -   → Combined counts: 711 unique bitstrings
+2025-12-12 04:41:20,928 - INFO -   → Sample bitstrings: ['00110010101111000', '10001111010111001', '10110011010111110']
+2025-12-12 04:41:20,928 - INFO -   → Bitstring lengths: [17, 17, 17]
+2025-12-12 04:41:20,928 - INFO -   → Demultiplexing results...
+2025-12-12 04:41:21,431 - INFO -   → Using saved clbit_counts: [3, 3, 4, 4, 3]
+2025-12-12 04:41:21,431 - INFO -   → Expected total clbits: 17
+2025-12-12 04:41:21,432 - INFO -   → Circuits in batch: 5
+2025-12-12 04:41:21,432 - INFO -   → Circuit 0 (teleportation_n3_24): keys=['000', '001', '110'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:21,432 - INFO -   → Circuit 1 (toffoli_n3_25): keys=['111', '110', '010'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:21,432 - INFO -   → Circuit 2 (variational_n4_26): keys=['0101', '1010', '1001'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:21,433 - INFO -   → Circuit 3 (vqe_n4_27): keys=['1001', '0111', '1100'], lengths=[4, 4, 4], has_empty=False
+2025-12-12 04:41:21,433 - INFO -   → Circuit 4 (wstate_n3_28): keys=['001', '100', '101'], lengths=[3, 3, 3], has_empty=False
+2025-12-12 04:41:21,728 - INFO -   ✓ Results retrieved and demultiplexed
+2025-12-12 04:41:21,728 - INFO -     - Execution time: 2.00s
+2025-12-12 04:41:21,728 - INFO -     - Circuits: 5
+2025-12-12 04:41:21,728 - INFO - 
+============================================================
+2025-12-12 04:41:21,728 - INFO - Saving Results
+2025-12-12 04:41:21,728 - INFO - ============================================================
+2025-12-12 04:41:21,728 - INFO - ✓ Updated jobs with fetched results
+2025-12-12 04:41:21,731 - INFO - ✓ Results saved to: ./benchmark_results/kingston/dynq/small_real_set8/benchmark_results_1.json
+2025-12-12 04:41:21,731 - INFO -   - Total circuits with results: 29
+2025-12-12 04:41:21,732 - INFO -   - Already had results: 0 circuits
+2025-12-12 04:41:21,732 - INFO -   - Newly fetched: 29 circuits

@@ -1,0 +1,152 @@
+2025-12-10 13:58:06,156 - INFO - DynQ Benchmark - Workload 1
+2025-12-10 13:58:06,156 - INFO - Log file: ./benchmark_results/torino/dynq/small/dynq_simulator_phase1_workload1_20251210_135806.log
+2025-12-10 13:58:06,156 - INFO - Mode: simulator, Phase: phase1
+2025-12-10 13:58:06,157 - INFO - ============================================================
+
+2025-12-10 13:58:06,157 - INFO - 
+============================================================
+2025-12-10 13:58:06,157 - INFO - DynQ Benchmark - Workload 1
+2025-12-10 13:58:06,157 - INFO - ============================================================
+2025-12-10 13:58:06,157 - INFO - Backend: ibm_torino
+2025-12-10 13:58:06,157 - INFO - Execution mode: Noise Simulator
+2025-12-10 13:58:06,157 - INFO - Phase 2 Features: Disabled
+2025-12-10 13:58:06,157 - INFO - Total circuits: 29
+2025-12-10 13:58:06,157 - INFO - Max batch size: 3
+2025-12-10 13:58:06,157 - INFO - Simulation device: GPU
+2025-12-10 13:58:06,157 - INFO - 
+============================================================
+2025-12-10 13:58:06,157 - INFO - Initializing Noise Simulator
+2025-12-10 13:58:06,157 - INFO - ============================================================
+2025-12-10 13:58:06,157 - INFO - ✓ Simulator initialized
+2025-12-10 13:58:06,157 - INFO - 
+============================================================
+2025-12-10 13:58:06,157 - INFO - Phase 1: Discovering Atomic Units
+2025-12-10 13:58:06,158 - INFO - ============================================================
+2025-12-10 13:58:07,166 - INFO - ✓ Discovered 10 atomic units in 1.01s
+2025-12-10 13:58:07,166 - INFO -   Unit sizes: [2, 20, 1, 1, 20, 20, 9, 20, 20, 20]
+2025-12-10 13:58:07,171 - INFO - 
+============================================================
+2025-12-10 13:58:07,171 - INFO - Phase 2: Allocating and Executing Circuits
+2025-12-10 13:58:07,171 - INFO - ============================================================
+2025-12-10 13:58:07,171 - INFO - 
+Batch 1: Processing circuits 1-3
+2025-12-10 13:58:07,172 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:07,172 - INFO -     - Single Unit: 3
+2025-12-10 13:58:07,172 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:07,175 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:07,175 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:07,175 - INFO -     - Active Qubits:  49 qubits
+2025-12-10 13:58:07,175 - INFO -     - Circuit Depth:  57
+2025-12-10 13:58:07,175 - INFO -     - Total Gates:    165
+2025-12-10 13:58:11,713 - INFO -   ✓ Simulation completed: sim_batch_1
+2025-12-10 13:58:11,714 - INFO - 
+Batch 2: Processing circuits 4-6
+2025-12-10 13:58:11,716 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:11,716 - INFO -     - Single Unit: 3
+2025-12-10 13:58:11,716 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:11,735 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:11,735 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:11,735 - INFO -     - Active Qubits:  49 qubits
+2025-12-10 13:58:11,739 - INFO -     - Circuit Depth:  815
+2025-12-10 13:58:11,739 - INFO -     - Total Gates:    1555
+2025-12-10 13:58:27,806 - INFO -   ✓ Simulation completed: sim_batch_2
+2025-12-10 13:58:27,806 - INFO - 
+Batch 3: Processing circuits 7-9
+2025-12-10 13:58:27,808 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:27,808 - INFO -     - Single Unit: 3
+2025-12-10 13:58:27,808 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:27,819 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:27,819 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:27,819 - INFO -     - Active Qubits:  31 qubits
+2025-12-10 13:58:27,822 - INFO -     - Circuit Depth:  173
+2025-12-10 13:58:27,822 - INFO -     - Total Gates:    1251
+2025-12-10 13:58:38,951 - INFO -   ✓ Simulation completed: sim_batch_3
+2025-12-10 13:58:38,951 - INFO - 
+Batch 4: Processing circuits 10-12
+2025-12-10 13:58:38,952 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:38,952 - INFO -     - Single Unit: 3
+2025-12-10 13:58:38,952 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:38,955 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:38,955 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:38,955 - INFO -     - Active Qubits:  31 qubits
+2025-12-10 13:58:38,955 - INFO -     - Circuit Depth:  78
+2025-12-10 13:58:38,955 - INFO -     - Total Gates:    159
+2025-12-10 13:58:44,212 - INFO -   ✓ Simulation completed: sim_batch_4
+2025-12-10 13:58:44,212 - INFO - 
+Batch 5: Processing circuits 13-15
+2025-12-10 13:58:44,213 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:44,213 - INFO -     - Single Unit: 3
+2025-12-10 13:58:44,213 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:44,219 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:44,219 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:44,219 - INFO -     - Active Qubits:  31 qubits
+2025-12-10 13:58:44,221 - INFO -     - Circuit Depth:  71
+2025-12-10 13:58:44,221 - INFO -     - Total Gates:    533
+2025-12-10 13:58:49,091 - INFO -   ✓ Simulation completed: sim_batch_5
+2025-12-10 13:58:49,091 - INFO - 
+Batch 6: Processing circuits 16-18
+2025-12-10 13:58:49,092 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:49,092 - INFO -     - Single Unit: 3
+2025-12-10 13:58:49,092 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:49,093 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:49,093 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:49,093 - INFO -     - Active Qubits:  49 qubits
+2025-12-10 13:58:49,094 - INFO -     - Circuit Depth:  12
+2025-12-10 13:58:49,094 - INFO -     - Total Gates:    56
+2025-12-10 13:58:53,232 - INFO -   ✓ Simulation completed: sim_batch_6
+2025-12-10 13:58:53,232 - INFO - 
+Batch 7: Processing circuits 19-21
+2025-12-10 13:58:53,233 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:53,233 - INFO -     - Single Unit: 3
+2025-12-10 13:58:53,233 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:53,238 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:53,238 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:53,238 - INFO -     - Active Qubits:  49 qubits
+2025-12-10 13:58:53,239 - INFO -     - Circuit Depth:  110
+2025-12-10 13:58:53,239 - INFO -     - Total Gates:    322
+2025-12-10 13:58:57,356 - INFO -   ✓ Simulation completed: sim_batch_7
+2025-12-10 13:58:57,357 - INFO - 
+Batch 8: Processing circuits 22-24
+2025-12-10 13:58:57,357 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:58:57,357 - INFO -     - Single Unit: 3
+2025-12-10 13:58:57,357 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:58:57,359 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:58:57,359 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:58:57,359 - INFO -     - Active Qubits:  31 qubits
+2025-12-10 13:58:57,359 - INFO -     - Circuit Depth:  9
+2025-12-10 13:58:57,359 - INFO -     - Total Gates:    43
+2025-12-10 13:59:01,973 - INFO -   ✓ Simulation completed: sim_batch_8
+2025-12-10 13:59:01,973 - INFO - 
+Batch 9: Processing circuits 25-27
+2025-12-10 13:59:01,974 - INFO -   ✓ Allocated 3/3 circuits
+2025-12-10 13:59:01,974 - INFO -     - Single Unit: 3
+2025-12-10 13:59:01,974 - INFO -   → Running on noise simulator with 3 circuits...
+2025-12-10 13:59:01,976 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:59:01,976 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:59:01,976 - INFO -     - Active Qubits:  49 qubits
+2025-12-10 13:59:01,977 - INFO -     - Circuit Depth:  34
+2025-12-10 13:59:01,977 - INFO -     - Total Gates:    90
+2025-12-10 13:59:06,309 - INFO -   ✓ Simulation completed: sim_batch_9
+2025-12-10 13:59:06,309 - INFO - 
+Batch 10: Processing circuits 28-29
+2025-12-10 13:59:06,310 - INFO -   ✓ Allocated 2/2 circuits
+2025-12-10 13:59:06,310 - INFO -     - Single Unit: 2
+2025-12-10 13:59:06,310 - INFO -   → Running on noise simulator with 2 circuits...
+2025-12-10 13:59:06,312 - INFO -   ℹ Combined Circuit Stats:
+2025-12-10 13:59:06,312 - INFO -     - Physical Width: 133 qubits
+2025-12-10 13:59:06,312 - INFO -     - Active Qubits:  29 qubits
+2025-12-10 13:59:06,312 - INFO -     - Circuit Depth:  28
+2025-12-10 13:59:06,312 - INFO -     - Total Gates:    102
+2025-12-10 13:59:09,897 - INFO -   ✓ Simulation completed: sim_batch_10
+2025-12-10 13:59:09,897 - INFO - 
+============================================================
+2025-12-10 13:59:09,897 - INFO - Benchmark Complete
+2025-12-10 13:59:09,898 - INFO - ============================================================
+2025-12-10 13:59:09,898 - INFO - Total circuits: 29
+2025-12-10 13:59:09,898 - INFO - Successfully allocated: 29
+2025-12-10 13:59:09,898 - INFO - Failed allocations: 0
+2025-12-10 13:59:09,898 - INFO - Success rate: 100.0%
+2025-12-10 13:59:09,898 - INFO - Total jobs submitted: 29
+2025-12-10 13:59:09,898 - INFO - Total time: 63.74s
+2025-12-10 13:59:09,902 - INFO - 
+✓ Results saved to: ./benchmark_results/torino/dynq/small/benchmark_results_1.json

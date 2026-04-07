@@ -1,0 +1,57 @@
+2025-12-12 05:09:45,204 - INFO - DynQ Benchmark - Workload 1
+2025-12-12 05:09:45,204 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real_set10/dynq_realdevice_phase1_workload1_20251212_050945.log
+2025-12-12 05:09:45,204 - INFO - Mode: realdevice, Phase: phase1
+2025-12-12 05:09:45,205 - INFO - ============================================================
+
+2025-12-12 05:09:45,205 - INFO - 
+============================================================
+2025-12-12 05:09:45,205 - INFO - DynQ Benchmark - Workload 1
+2025-12-12 05:09:45,205 - INFO - ============================================================
+2025-12-12 05:09:45,205 - INFO - Backend: ibm_kingston
+2025-12-12 05:09:45,205 - INFO - Execution mode: Real Device
+2025-12-12 05:09:45,205 - INFO - Phase 2 Features: Disabled
+2025-12-12 05:09:45,205 - INFO - Total circuits: 29
+2025-12-12 05:09:45,205 - INFO - Max batch size: 10
+2025-12-12 05:09:45,205 - INFO - 
+============================================================
+2025-12-12 05:09:45,205 - INFO - Phase 1: Discovering Atomic Units
+2025-12-12 05:09:45,205 - INFO - ============================================================
+2025-12-12 05:09:46,058 - INFO - ✓ Discovered 15 atomic units in 0.85s
+2025-12-12 05:09:46,058 - INFO -   Unit sizes: [2, 3, 3, 3, 3, 7, 20, 6, 20, 20, 20, 1, 8, 20, 20]
+2025-12-12 05:09:46,064 - INFO - 
+============================================================
+2025-12-12 05:09:46,064 - INFO - Phase 2: Allocating and Executing Circuits
+2025-12-12 05:09:46,064 - INFO - ============================================================
+2025-12-12 05:09:46,064 - INFO - 
+Batch 1: Processing circuits 1-10
+2025-12-12 05:09:46,067 - INFO -   ✓ Allocated 10/10 circuits
+2025-12-12 05:09:46,067 - INFO -     - Single Unit: 10
+2025-12-12 05:09:46,067 - INFO -   → Submitting job to real device with 10 circuits...
+2025-12-12 05:09:47,376 - INFO -   ✓ Job submitted: d4tj66sgk3fc73asv50g
+2025-12-12 05:09:47,376 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:09:47,377 - INFO - 
+Batch 2: Processing circuits 11-20
+2025-12-12 05:09:47,378 - INFO -   ✓ Allocated 10/10 circuits
+2025-12-12 05:09:47,378 - INFO -     - Single Unit: 10
+2025-12-12 05:09:47,378 - INFO -   → Submitting job to real device with 10 circuits...
+2025-12-12 05:09:48,552 - INFO -   ✓ Job submitted: d4tj676aec6c738qbqng
+2025-12-12 05:09:48,552 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:09:48,552 - INFO - 
+Batch 3: Processing circuits 21-29
+2025-12-12 05:09:48,553 - INFO -   ✓ Allocated 9/9 circuits
+2025-12-12 05:09:48,553 - INFO -     - Single Unit: 9
+2025-12-12 05:09:48,553 - INFO -   → Submitting job to real device with 9 circuits...
+2025-12-12 05:09:49,413 - INFO -   ✓ Job submitted: d4tj67eaec6c738qbqog
+2025-12-12 05:09:49,413 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-12 05:09:49,413 - INFO - 
+============================================================
+2025-12-12 05:09:49,413 - INFO - Benchmark Complete
+2025-12-12 05:09:49,413 - INFO - ============================================================
+2025-12-12 05:09:49,413 - INFO - Total circuits: 29
+2025-12-12 05:09:49,413 - INFO - Successfully allocated: 29
+2025-12-12 05:09:49,413 - INFO - Failed allocations: 0
+2025-12-12 05:09:49,413 - INFO - Success rate: 100.0%
+2025-12-12 05:09:49,413 - INFO - Total jobs submitted: 3
+2025-12-12 05:09:49,413 - INFO - Total time: 4.21s
+2025-12-12 05:09:49,416 - INFO - 
+✓ Results saved to: ./benchmark_results/kingston/dynq/small_real_set10/benchmark_results_1.json

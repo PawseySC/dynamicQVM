@@ -1,0 +1,113 @@
+2026-02-26 09:58:02,880 - INFO - DynQ Benchmark - Workload 1
+2026-02-26 09:58:02,880 - INFO - Backend: Ankaa-3  Mode: realdevice
+2026-02-26 09:58:02,880 - INFO - Log file: ./benchmark_results/ankaa3/dynq/small_real\dynq_realdevice_workload1_20260226_095802.log
+2026-02-26 09:58:02,880 - INFO - ============================================================
+
+2026-02-26 09:58:02,881 - INFO - 
+============================================================
+2026-02-26 09:58:02,881 - INFO - DynQ Benchmark - Workload 1
+2026-02-26 09:58:02,881 - INFO - ============================================================
+2026-02-26 09:58:02,883 - INFO - Backend: Ankaa-3
+2026-02-26 09:58:02,883 - INFO - Execution mode: Real Device
+2026-02-26 09:58:02,883 - INFO - Total circuits: 29
+2026-02-26 09:58:02,883 - INFO - Max batch size: 3
+2026-02-26 09:58:02,883 - INFO - 
+============================================================
+2026-02-26 09:58:02,883 - INFO - Phase 1: Discovering Atomic Units
+2026-02-26 09:58:02,883 - INFO - ============================================================
+2026-02-26 09:58:02,888 - INFO - ✓ Discovered 4 atomic units in 0.00s
+2026-02-26 09:58:02,889 - INFO -   Unit sizes: [20, 20, 20, 20]
+2026-02-26 09:58:02,892 - INFO - 
+============================================================
+2026-02-26 09:58:02,892 - INFO - Allocating and Executing Circuits (with Retry)
+2026-02-26 09:58:02,892 - INFO - ============================================================
+2026-02-26 09:58:02,893 - INFO - 
+Batch 1: Processing circuits 1-3
+2026-02-26 09:58:02,893 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:58:02,893 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:58:08,493 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/83029b09-efde-4422-9480-2bd6bd4cd5de
+2026-02-26 09:58:08,493 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:58:15,263 - INFO -   ✓ Results collected for batch 1
+2026-02-26 09:58:15,263 - INFO - 
+Batch 2: Processing circuits 4-6
+2026-02-26 09:58:15,264 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:58:15,264 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:58:17,848 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/84681bc7-6534-4aac-9cf4-a3dd73fcee3e
+2026-02-26 09:58:17,848 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:58:32,772 - INFO -   ✓ Results collected for batch 2
+2026-02-26 09:58:32,772 - INFO - 
+Batch 3: Processing circuits 7-9
+2026-02-26 09:58:32,773 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:58:32,773 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:58:35,123 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/8b4693d5-3f03-4f92-bb5f-119dc610be4e
+2026-02-26 09:58:35,123 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:58:43,570 - INFO -   ✓ Results collected for batch 3
+2026-02-26 09:58:43,571 - INFO - 
+Batch 4: Processing circuits 10-12
+2026-02-26 09:58:43,571 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:58:43,572 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:58:45,314 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/68b16a34-3f98-4bbd-84b5-f105656a59ff
+2026-02-26 09:58:45,314 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:58:51,995 - INFO -   ✓ Results collected for batch 4
+2026-02-26 09:58:51,995 - INFO - 
+Batch 5: Processing circuits 13-15
+2026-02-26 09:58:51,996 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:58:51,996 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:58:54,219 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/d12dd447-07c2-4151-bc25-33e1bf6c5ad7
+2026-02-26 09:58:54,219 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:59:02,634 - INFO -   ✓ Results collected for batch 5
+2026-02-26 09:59:02,634 - INFO - 
+Batch 6: Processing circuits 16-18
+2026-02-26 09:59:02,634 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:59:02,634 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:59:04,414 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/527d9f87-7884-4364-9fd5-183b6d0a123f
+2026-02-26 09:59:04,415 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:59:09,909 - INFO -   ✓ Results collected for batch 6
+2026-02-26 09:59:09,909 - INFO - 
+Batch 7: Processing circuits 19-21
+2026-02-26 09:59:09,910 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:59:09,910 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:59:12,606 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/c6f4cb8a-5896-4b56-897e-e0aa07286260
+2026-02-26 09:59:12,607 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:59:20,952 - INFO -   ✓ Results collected for batch 7
+2026-02-26 09:59:20,952 - INFO - 
+Batch 8: Processing circuits 22-24
+2026-02-26 09:59:20,952 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:59:20,953 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:59:24,056 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/2ec3f84e-7768-45a9-9b35-b31443ef786b
+2026-02-26 09:59:24,056 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:59:29,222 - INFO -   ✓ Results collected for batch 8
+2026-02-26 09:59:29,222 - INFO - 
+Batch 9: Processing circuits 25-27
+2026-02-26 09:59:29,222 - INFO -   ✓ Allocated 3/3 circuits
+2026-02-26 09:59:29,223 - INFO -   → Submitting job with 3 circuits…
+2026-02-26 09:59:30,915 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/7c4670d4-4e57-471a-80b5-e4a9aee2b88f
+2026-02-26 09:59:30,916 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:59:36,116 - INFO -   ✓ Results collected for batch 9
+2026-02-26 09:59:36,116 - INFO - 
+Batch 10: Processing circuits 28-29
+2026-02-26 09:59:36,116 - INFO -   ✓ Allocated 2/2 circuits
+2026-02-26 09:59:36,116 - INFO -   → Submitting job with 2 circuits…
+2026-02-26 09:59:37,941 - INFO -   ✓ Job submitted: arn:aws:braket:us-west-1:761018870202:quantum-task/db52b9f0-8517-498e-9cf5-03914dd37415
+2026-02-26 09:59:37,941 - INFO -   → Waiting for Braket task to complete…
+2026-02-26 09:59:44,711 - INFO -   ✓ Results collected for batch 10
+2026-02-26 09:59:44,712 - INFO - 
+============================================================
+2026-02-26 09:59:44,712 - INFO - Benchmark Complete
+2026-02-26 09:59:44,712 - INFO - ============================================================
+2026-02-26 09:59:44,712 - INFO - Total circuits: 29
+2026-02-26 09:59:44,712 - INFO - 
+Allocation Statistics:
+2026-02-26 09:59:44,712 - INFO -   - First attempt success: 29 (100.0%)
+2026-02-26 09:59:44,713 - INFO -   - Retry success: 0 (0.0%)
+2026-02-26 09:59:44,713 - INFO -   - Final success rate: 29/29 (100.0%)
+2026-02-26 09:59:44,713 - INFO -   - Final failures: 0 circuits
+2026-02-26 09:59:44,713 - INFO - 
+Execution Statistics:
+2026-02-26 09:59:44,713 - INFO -   - Circuits executed successfully: 29 (100.0%)
+2026-02-26 09:59:44,713 - INFO -   - Execution failures: 0 circuits
+2026-02-26 09:59:44,714 - INFO - 
+Total jobs submitted: 29
+2026-02-26 09:59:44,714 - INFO - Total time: 101.83s
+2026-02-26 09:59:44,718 - INFO - 
+✓ Results saved to: ./benchmark_results/ankaa3/dynq/small_real\benchmark_results_1.json

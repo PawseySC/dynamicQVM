@@ -1,0 +1,4 @@
+2025-12-12 04:13:11,407 - INFO - Running in fetch result mode...
+2025-12-12 04:13:11,408 - INFO - Log file: ./benchmark_results/kingston/dynq/small_real_set2/baseline_fetchresult_20251212_041311.log
+2025-12-12 04:13:11,408 - INFO - Error: Results file not found: ./benchmark_results/kingston/dynq/small_real_set2/baseline_results.json
+2025-12-12 04:13:11,408 - INFO - Please run the baseline benchmark with --realdevice first to submit jobs.

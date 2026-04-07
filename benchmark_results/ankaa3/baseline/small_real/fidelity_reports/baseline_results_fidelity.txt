@@ -1,0 +1,38 @@
+Loading ideal results from: ./benchmark_results/ideal_results.json
+Loading DynQ results from: ./benchmark_results/ankaa3/baseline/small_real/baseline_results.json
+
+================================================================================
+Circuit Name              | L1 Error   | Fidelity   | Shots   
+--------------------------------------------------------------------------------
+adder_n4                  | 0.7871     | 0.6064     | 1024    
+basis_change_n3           | 1.6992     | 0.1504     | 1024    
+basis_test_n4             | 0.5039     | 0.7480     | 1024    
+basis_trotter_n4          | 1.9121     | 0.0439     | 1024    
+bell_n4                   | 0.5865     | 0.7068     | 1024    
+cat_state_n4              | 0.3281     | 0.8359     | 1024    
+deutsch_n2                | 0.1895     | 0.9053     | 1024    
+dnn_n2                    | 0.5892     | 0.7054     | 1024    
+dnn_n8                    | 1.4498     | 0.2751     | 1024    
+error_correctiond3_n5     | 1.0312     | 0.4844     | 1024    
+fredkin_n3                | 1.6016     | 0.1992     | 1024    
+grover_n2                 | 0.2617     | 0.8691     | 1024    
+hs4_n4                    | 0.3809     | 0.8096     | 1024    
+ising_n10                 | 1.3605     | 0.3197     | 1024    
+iswap_n2                  | 0.2305     | 0.8848     | 1024    
+linearsolver_n3           | 0.8777     | 0.5611     | 1024    
+Warning: Mismatch in job arn:aws:braket:us-west-1:761018870202:quantum-task/9c336f72-a419-4323-b1c4-8a824fe92141: 1 ids vs 0 results
+qaoa_n3                   | 0.4993     | 0.7503     | 1024    
+qaoa_n6                   | 0.6837     | 0.6581     | 1024    
+qec_en_n5                 | 0.8184     | 0.5908     | 1024    
+qft_n4                    | 0.5039     | 0.7480     | 1024    
+qrng_n4                   | 0.1191     | 0.9404     | 1024    
+quantumwalks_n2           | 0.9849     | 0.5076     | 1024    
+simon_n6                  | 0.9590     | 0.5205     | 1024    
+teleportation_n3          | 0.1407     | 0.9296     | 1024    
+toffoli_n3                | 1.7090     | 0.1455     | 1024    
+variational_n4            | 0.7343     | 0.6328     | 1024    
+vqe_n4                    | 0.9750     | 0.5125     | 1024    
+wstate_n3                 | 1.1406     | 0.4297     | 1024    
+--------------------------------------------------------------------------------
+AVERAGE                   | 0.8235     | 0.5883     | 28 circuits
+================================================================================

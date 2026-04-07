@@ -1,0 +1,102 @@
+2025-12-10 15:02:39,848 - INFO - Baseline Benchmark - REALDEVICE
+2025-12-10 15:02:39,848 - INFO - Log file: ./benchmark_results/torino/baseline_noise/small_real/baseline_realdevice_20251210_150239.log
+2025-12-10 15:02:39,848 - INFO - ============================================================
+
+2025-12-10 15:02:39,848 - INFO - 
+============================================================
+2025-12-10 15:02:39,848 - INFO - Baseline Execution (No Hypervisor)
+2025-12-10 15:02:39,849 - INFO - ============================================================
+2025-12-10 15:02:39,849 - INFO - Backend: ibm_torino
+2025-12-10 15:02:39,849 - INFO - Mode: Real Device
+2025-12-10 15:02:39,849 - INFO - 
+Connecting to IBM Quantum...
+2025-12-10 15:02:44,993 - INFO - ✓ Connected to ibm_torino
+2025-12-10 15:02:44,993 - INFO - [1/29] Running adder_n4...
+2025-12-10 15:02:47,139 - INFO -   → Job submitted: d4shm5jher1c73bdavug
+2025-12-10 15:02:47,139 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:47,139 - INFO - [2/29] Running basis_change_n3...
+2025-12-10 15:02:48,160 - INFO -   → Job submitted: d4shm5rher1c73bdavv0
+2025-12-10 15:02:48,160 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:48,160 - INFO - [3/29] Running basis_test_n4...
+2025-12-10 15:02:49,142 - INFO -   → Job submitted: d4shm63her1c73bdb000
+2025-12-10 15:02:49,142 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:49,142 - INFO - [4/29] Running basis_trotter_n4...
+2025-12-10 15:02:49,985 - INFO -   → Job submitted: d4shm6c5fjns73d2eb80
+2025-12-10 15:02:49,986 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:49,986 - INFO - [5/29] Running bell_n4...
+2025-12-10 15:02:50,764 - INFO -   → Job submitted: d4shm6k5fjns73d2eb90
+2025-12-10 15:02:50,764 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:50,764 - INFO - [6/29] Running cat_state_n4...
+2025-12-10 15:02:51,554 - INFO -   → Job submitted: d4shm6s5fjns73d2eb9g
+2025-12-10 15:02:51,554 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:51,554 - INFO - [7/29] Running deutsch_n2...
+2025-12-10 15:02:52,310 - INFO -   → Job submitted: d4shm73her1c73bdb010
+2025-12-10 15:02:52,310 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:52,310 - INFO - [8/29] Running dnn_n2...
+2025-12-10 15:02:53,115 - INFO -   → Job submitted: d4shm73her1c73bdb01g
+2025-12-10 15:02:53,115 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:53,115 - INFO - [9/29] Running dnn_n8...
+2025-12-10 15:02:54,273 - INFO -   → Job submitted: d4shm7nt3pms73998oag
+2025-12-10 15:02:54,273 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:54,273 - INFO - [10/29] Running error_correctiond3_n5...
+2025-12-10 15:02:55,042 - INFO -   → Job submitted: d4shm7nt3pms73998obg
+2025-12-10 15:02:55,043 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:55,043 - INFO - [11/29] Running fredkin_n3...
+2025-12-10 15:02:55,825 - INFO -   → Job submitted: d4shm7s5fjns73d2ebag
+2025-12-10 15:02:55,825 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:55,825 - INFO - [12/29] Running grover_n2...
+2025-12-10 15:02:56,658 - INFO -   → Job submitted: d4shm87t3pms73998ocg
+2025-12-10 15:02:56,658 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:56,658 - INFO - [13/29] Running hs4_n4...
+2025-12-10 15:02:57,491 - INFO -   → Job submitted: d4shm8ft3pms73998odg
+2025-12-10 15:02:57,491 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:57,491 - INFO - [14/29] Running ising_n10...
+2025-12-10 15:02:58,444 - INFO -   → Job submitted: d4shm8nt3pms73998oe0
+2025-12-10 15:02:58,444 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:58,444 - INFO - [15/29] Running iswap_n2...
+2025-12-10 15:02:59,457 - INFO -   → Job submitted: d4shm8s5fjns73d2ebcg
+2025-12-10 15:02:59,457 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:02:59,457 - INFO - [16/29] Running linearsolver_n3...
+2025-12-10 15:03:00,278 - INFO -   → Job submitted: d4shm8sfitbs739ivlu0
+2025-12-10 15:03:00,278 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:00,278 - INFO - [17/29] Running lpn_n5...
+2025-12-10 15:03:01,056 - INFO -   → Job submitted: d4shm945fjns73d2ebd0
+2025-12-10 15:03:01,056 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:01,056 - INFO - [18/29] Running qaoa_n3...
+2025-12-10 15:03:01,890 - INFO -   → Job submitted: d4shm9c5fjns73d2ebdg
+2025-12-10 15:03:01,891 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:01,891 - INFO - [19/29] Running qaoa_n6...
+2025-12-10 15:03:02,750 - INFO -   → Job submitted: d4shm9k5fjns73d2ebeg
+2025-12-10 15:03:02,751 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:02,751 - INFO - [20/29] Running qec_en_n5...
+2025-12-10 15:03:03,678 - INFO -   → Job submitted: d4shm9sfitbs739ivlv0
+2025-12-10 15:03:03,678 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:03,678 - INFO - [21/29] Running qft_n4...
+2025-12-10 15:03:04,475 - INFO -   → Job submitted: d4shma7t3pms73998ofg
+2025-12-10 15:03:04,476 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:04,476 - INFO - [22/29] Running qrng_n4...
+2025-12-10 15:03:05,272 - INFO -   → Job submitted: d4shmacfitbs739ivlvg
+2025-12-10 15:03:05,272 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:05,272 - INFO - [23/29] Running quantumwalks_n2...
+2025-12-10 15:03:06,070 - INFO -   → Job submitted: d4shmac5fjns73d2ebfg
+2025-12-10 15:03:06,070 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:06,070 - INFO - [24/29] Running simon_n6...
+2025-12-10 15:03:06,838 - INFO -   → Job submitted: d4shmant3pms73998oh0
+2025-12-10 15:03:06,838 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:06,838 - INFO - [25/29] Running teleportation_n3...
+2025-12-10 15:03:08,086 - INFO -   → Job submitted: d4shmarher1c73bdb05g
+2025-12-10 15:03:08,086 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:08,086 - INFO - [26/29] Running toffoli_n3...
+2025-12-10 15:03:08,911 - INFO -   → Job submitted: d4shmb7t3pms73998ohg
+2025-12-10 15:03:08,911 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:08,911 - INFO - [27/29] Running variational_n4...
+2025-12-10 15:03:09,911 - INFO -   → Job submitted: d4shmbc5fjns73d2ebhg
+2025-12-10 15:03:09,911 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:09,911 - INFO - [28/29] Running vqe_n4...
+2025-12-10 15:03:10,714 - INFO -   → Job submitted: d4shmbkfitbs739ivm1g
+2025-12-10 15:03:10,714 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:10,714 - INFO - [29/29] Running wstate_n3...
+2025-12-10 15:03:11,730 - INFO -   → Job submitted: d4shmbsfitbs739ivm2g
+2025-12-10 15:03:11,730 - INFO -     - Job tracking saved. Use --fetchresult to retrieve results later.
+2025-12-10 15:03:11,731 - INFO - 
+✓ Baseline results saved to ./benchmark_results/torino/baseline_noise/small_real/baseline_results.json

@@ -1,0 +1,2835 @@
+{
+  "summary": {
+    "total_circuits": 29,
+    "allocated_circuits": 29,
+    "failed_allocations": 0,
+    "allocation_success_rate": 1.0,
+    "total_jobs": 6,
+    "total_time_seconds": 6.864638566970825,
+    "atomic_units": {
+      "total_units": 10,
+      "discovery_time": 0.9609861373901367,
+      "unit_sizes": [
+        2,
+        20,
+        1,
+        1,
+        20,
+        20,
+        9,
+        20,
+        20,
+        20
+      ],
+      "unit_scores": [
+        0.8694934359696127,
+        0.43942826403221324,
+        0.319189453125,
+        0.26328125,
+        0.2511768083484698,
+        0.20128810305341915,
+        0.1769006834664035,
+        0.16161773460031614,
+        0.13696032072368422,
+        0.10917968750000001
+      ]
+    },
+    "phase2_stats": {}
+  },
+  "allocations": [
+    {
+      "program_id": "adder_n4_0",
+      "physical_qubits": [
+        129,
+        130,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "num_qubits": 9,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split6"
+      ],
+      "score": 0.39853805116433927,
+      "allocation_time": 7.033348083496094e-05,
+      "metadata": {
+        "request": {
+          "program_id": "adder_n4_0",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 10,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 9,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "basis_change_n3_1",
+      "physical_qubits": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        48,
+        51,
+        52
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split1"
+      ],
+      "score": 0.2557713056128853,
+      "allocation_time": 3.719329833984375e-05,
+      "metadata": {
+        "request": {
+          "program_id": "basis_change_n3_1",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 10,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "basis_test_n4_2",
+      "physical_qubits": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        49,
+        50,
+        56
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split3"
+      ],
+      "score": 0.22047072333938794,
+      "allocation_time": 3.0040740966796875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "basis_test_n4_2",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 34,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "basis_trotter_n4_3",
+      "physical_qubits": [
+        128,
+        131,
+        132,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        112,
+        113,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split5"
+      ],
+      "score": 0.20472576753715713,
+      "allocation_time": 2.5272369384765625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "basis_trotter_n4_3",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 462,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "bell_n4_4",
+      "physical_qubits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        15,
+        16,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        34,
+        35
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split0"
+      ],
+      "score": 0.18464709384012645,
+      "allocation_time": 1.9311904907226562e-05,
+      "metadata": {
+        "request": {
+          "program_id": "bell_n4_4",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 7,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "cat_state_n4_5",
+      "physical_qubits": [
+        129,
+        130,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "num_qubits": 9,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split6"
+      ],
+      "score": 0.39853805116433927,
+      "allocation_time": 0.0001285076141357422,
+      "metadata": {
+        "request": {
+          "program_id": "cat_state_n4_5",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 3,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 9,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "deutsch_n2_6",
+      "physical_qubits": [
+        57,
+        58
+      ],
+      "num_qubits": 2,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split7"
+      ],
+      "score": 0.9477973743878452,
+      "allocation_time": 4.482269287109375e-05,
+      "metadata": {
+        "request": {
+          "program_id": "deutsch_n2_6",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 1,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 2,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "dnn_n2_7",
+      "physical_qubits": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        48,
+        51,
+        52
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split1"
+      ],
+      "score": 0.2557713056128853,
+      "allocation_time": 3.4809112548828125e-05,
+      "metadata": {
+        "request": {
+          "program_id": "dnn_n2_7",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 42,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "dnn_n8_8",
+      "physical_qubits": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        49,
+        50,
+        56
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split3"
+      ],
+      "score": 0.3204707233393879,
+      "allocation_time": 2.9325485229492188e-05,
+      "metadata": {
+        "request": {
+          "program_id": "dnn_n8_8",
+          "n_qubits": 8,
+          "num_clbits": 8,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 192,
+          "required_connectivity": 0.2857142857142857,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 8
+      }
+    },
+    {
+      "program_id": "error_correctiond3_n5_9",
+      "physical_qubits": [
+        128,
+        131,
+        132,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        112,
+        113,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split5"
+      ],
+      "score": 0.24472576753715714,
+      "allocation_time": 2.5033950805664062e-05,
+      "metadata": {
+        "request": {
+          "program_id": "error_correctiond3_n5_9",
+          "n_qubits": 5,
+          "num_clbits": 5,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 49,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 5
+      }
+    },
+    {
+      "program_id": "fredkin_n3_10",
+      "physical_qubits": [
+        129,
+        130,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "num_qubits": 9,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split6"
+      ],
+      "score": 0.36853805116433924,
+      "allocation_time": 9.584426879882812e-05,
+      "metadata": {
+        "request": {
+          "program_id": "fredkin_n3_10",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 8,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 9,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "grover_n2_11",
+      "physical_qubits": [
+        57,
+        58
+      ],
+      "num_qubits": 2,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split7"
+      ],
+      "score": 0.9477973743878452,
+      "allocation_time": 4.220008850097656e-05,
+      "metadata": {
+        "request": {
+          "program_id": "grover_n2_11",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 2,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "hs4_n4_12",
+      "physical_qubits": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        48,
+        51,
+        52
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split1"
+      ],
+      "score": 0.29577130561288534,
+      "allocation_time": 3.4332275390625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "hs4_n4_12",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 4,
+          "required_connectivity": 0.3333333333333333,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "ising_n10_13",
+      "physical_qubits": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        49,
+        50,
+        56
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split3"
+      ],
+      "score": 0.340470723339388,
+      "allocation_time": 2.9087066650390625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "ising_n10_13",
+          "n_qubits": 10,
+          "num_clbits": 10,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 90,
+          "required_connectivity": 0.2,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 10
+      }
+    },
+    {
+      "program_id": "iswap_n2_14",
+      "physical_qubits": [
+        128,
+        131,
+        132,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        112,
+        113,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split5"
+      ],
+      "score": 0.16472576753715712,
+      "allocation_time": 2.47955322265625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "iswap_n2_14",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "linearsolver_n3_15",
+      "physical_qubits": [
+        129,
+        130,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "num_qubits": 9,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split6"
+      ],
+      "score": 0.36853805116433924,
+      "allocation_time": 0.00010180473327636719,
+      "metadata": {
+        "request": {
+          "program_id": "linearsolver_n3_15",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 4,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 9,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "lpn_n5_16",
+      "physical_qubits": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        48,
+        51,
+        52
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split1"
+      ],
+      "score": 0.3357713056128853,
+      "allocation_time": 3.910064697265625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "lpn_n5_16",
+          "n_qubits": 5,
+          "num_clbits": 5,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.2,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 5
+      }
+    },
+    {
+      "program_id": "qaoa_n3_17",
+      "physical_qubits": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        49,
+        50,
+        56
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split3"
+      ],
+      "score": 0.18047072333938793,
+      "allocation_time": 3.075599670410156e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qaoa_n3_17",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 6,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "qaoa_n6_18",
+      "physical_qubits": [
+        128,
+        131,
+        132,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        112,
+        113,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split5"
+      ],
+      "score": 0.27139243420382375,
+      "allocation_time": 2.6464462280273438e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qaoa_n6_18",
+          "n_qubits": 6,
+          "num_clbits": 6,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 54,
+          "required_connectivity": 0.6,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 6
+      }
+    },
+    {
+      "program_id": "qec_en_n5_19",
+      "physical_qubits": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        15,
+        16,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        34,
+        35
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split0"
+      ],
+      "score": 0.22464709384012646,
+      "allocation_time": 2.002716064453125e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qec_en_n5_19",
+          "n_qubits": 5,
+          "num_clbits": 5,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 10,
+          "required_connectivity": 0.4,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 5
+      }
+    },
+    {
+      "program_id": "qft_n4_20",
+      "physical_qubits": [
+        129,
+        130,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "num_qubits": 9,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split6"
+      ],
+      "score": 0.39853805116433927,
+      "allocation_time": 8.106231689453125e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qft_n4_20",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 6,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 9,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "qrng_n4_21",
+      "physical_qubits": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        48,
+        51,
+        52
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split1"
+      ],
+      "score": 0.29577130561288534,
+      "allocation_time": 3.8623809814453125e-05,
+      "metadata": {
+        "request": {
+          "program_id": "qrng_n4_21",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 0,
+          "required_connectivity": 0.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "quantumwalks_n2_22",
+      "physical_qubits": [
+        57,
+        58
+      ],
+      "num_qubits": 2,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split7"
+      ],
+      "score": 0.9477973743878452,
+      "allocation_time": 3.4332275390625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "quantumwalks_n2_22",
+          "n_qubits": 2,
+          "num_clbits": 2,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 3,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 2,
+        "required_size": 2
+      }
+    },
+    {
+      "program_id": "simon_n6_23",
+      "physical_qubits": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        49,
+        50,
+        56
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split3"
+      ],
+      "score": 0.28713739000605454,
+      "allocation_time": 3.0040740966796875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "simon_n6_23",
+          "n_qubits": 6,
+          "num_clbits": 6,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.13333333333333333,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 6
+      }
+    },
+    {
+      "program_id": "teleportation_n3_24",
+      "physical_qubits": [
+        128,
+        131,
+        132,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        112,
+        113,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split5"
+      ],
+      "score": 0.16472576753715712,
+      "allocation_time": 2.47955322265625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "teleportation_n3_24",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.6666666666666666,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "toffoli_n3_25",
+      "physical_qubits": [
+        129,
+        130,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "num_qubits": 9,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split6"
+      ],
+      "score": 0.36853805116433924,
+      "allocation_time": 7.867813110351562e-05,
+      "metadata": {
+        "request": {
+          "program_id": "toffoli_n3_25",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 6,
+          "required_connectivity": 1.0,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 9,
+        "required_size": 3
+      }
+    },
+    {
+      "program_id": "variational_n4_26",
+      "physical_qubits": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        18,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        36,
+        37,
+        48,
+        51,
+        52
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split1"
+      ],
+      "score": 0.29577130561288534,
+      "allocation_time": 3.719329833984375e-05,
+      "metadata": {
+        "request": {
+          "program_id": "variational_n4_26",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 16,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "vqe_n4_27",
+      "physical_qubits": [
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        74,
+        75,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        93,
+        49,
+        50,
+        56
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split3"
+      ],
+      "score": 0.22047072333938794,
+      "allocation_time": 3.0040740966796875e-05,
+      "metadata": {
+        "request": {
+          "program_id": "vqe_n4_27",
+          "n_qubits": 4,
+          "num_clbits": 4,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 9,
+          "required_connectivity": 0.5,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 4
+      }
+    },
+    {
+      "program_id": "wstate_n3_28",
+      "physical_qubits": [
+        128,
+        131,
+        132,
+        94,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        112,
+        113,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "num_qubits": 20,
+      "mapping": null,
+      "atomic_units_used": [
+        "comm_0_split5"
+      ],
+      "score": 0.16472576753715712,
+      "allocation_time": 2.5272369384765625e-05,
+      "metadata": {
+        "request": {
+          "program_id": "wstate_n3_28",
+          "n_qubits": 3,
+          "num_clbits": 3,
+          "min_connectivity": 0.5,
+          "priority": 0,
+          "noise_sensitive": false,
+          "max_avg_2q_error": null,
+          "max_readout_error": null,
+          "num_interactions": 2,
+          "required_connectivity": 0.3333333333333333,
+          "metadata": {}
+        },
+        "strategy": "best_fit",
+        "unit_size": 20,
+        "required_size": 3
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "d4sgee3her1c73bd9mmg",
+      "submit_time": 1765345081.1942334,
+      "batch_id": 1,
+      "num_circuits": 5,
+      "allocations": [
+        {
+          "program_id": "adder_n4_0",
+          "physical_qubits": [
+            129,
+            130,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "num_qubits": 9,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split6"
+          ],
+          "score": 0.39853805116433927,
+          "allocation_time": 7.033348083496094e-05,
+          "metadata": {
+            "request": {
+              "program_id": "adder_n4_0",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 10,
+              "required_connectivity": 0.6666666666666666,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 9,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "basis_change_n3_1",
+          "physical_qubits": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            48,
+            51,
+            52
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split1"
+          ],
+          "score": 0.2557713056128853,
+          "allocation_time": 3.719329833984375e-05,
+          "metadata": {
+            "request": {
+              "program_id": "basis_change_n3_1",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 10,
+              "required_connectivity": 0.6666666666666666,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 3
+          }
+        },
+        {
+          "program_id": "basis_test_n4_2",
+          "physical_qubits": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            93,
+            49,
+            50,
+            56
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split3"
+          ],
+          "score": 0.22047072333938794,
+          "allocation_time": 3.0040740966796875e-05,
+          "metadata": {
+            "request": {
+              "program_id": "basis_test_n4_2",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 34,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "basis_trotter_n4_3",
+          "physical_qubits": [
+            128,
+            131,
+            132,
+            94,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            112,
+            113,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split5"
+          ],
+          "score": 0.20472576753715713,
+          "allocation_time": 2.5272369384765625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "basis_trotter_n4_3",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 462,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "bell_n4_4",
+          "physical_qubits": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            34,
+            35
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split0"
+          ],
+          "score": 0.18464709384012645,
+          "allocation_time": 1.9311904907226562e-05,
+          "metadata": {
+            "request": {
+              "program_id": "bell_n4_4",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 7,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        }
+      ],
+      "circuit_ids": [
+        "adder_n4_0",
+        "basis_change_n3_1",
+        "basis_test_n4_2",
+        "basis_trotter_n4_3",
+        "bell_n4_4"
+      ],
+      "clbit_counts": [
+        4,
+        3,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "job_id": "d4sgeebher1c73bd9mn0",
+      "submit_time": 1765345082.0621421,
+      "batch_id": 2,
+      "num_circuits": 5,
+      "allocations": [
+        {
+          "program_id": "cat_state_n4_5",
+          "physical_qubits": [
+            129,
+            130,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "num_qubits": 9,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split6"
+          ],
+          "score": 0.39853805116433927,
+          "allocation_time": 0.0001285076141357422,
+          "metadata": {
+            "request": {
+              "program_id": "cat_state_n4_5",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 3,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 9,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "deutsch_n2_6",
+          "physical_qubits": [
+            57,
+            58
+          ],
+          "num_qubits": 2,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split7"
+          ],
+          "score": 0.9477973743878452,
+          "allocation_time": 4.482269287109375e-05,
+          "metadata": {
+            "request": {
+              "program_id": "deutsch_n2_6",
+              "n_qubits": 2,
+              "num_clbits": 2,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 1,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 2,
+            "required_size": 2
+          }
+        },
+        {
+          "program_id": "dnn_n2_7",
+          "physical_qubits": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            48,
+            51,
+            52
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split1"
+          ],
+          "score": 0.2557713056128853,
+          "allocation_time": 3.4809112548828125e-05,
+          "metadata": {
+            "request": {
+              "program_id": "dnn_n2_7",
+              "n_qubits": 2,
+              "num_clbits": 2,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 42,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 2
+          }
+        },
+        {
+          "program_id": "dnn_n8_8",
+          "physical_qubits": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            93,
+            49,
+            50,
+            56
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split3"
+          ],
+          "score": 0.3204707233393879,
+          "allocation_time": 2.9325485229492188e-05,
+          "metadata": {
+            "request": {
+              "program_id": "dnn_n8_8",
+              "n_qubits": 8,
+              "num_clbits": 8,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 192,
+              "required_connectivity": 0.2857142857142857,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 8
+          }
+        },
+        {
+          "program_id": "error_correctiond3_n5_9",
+          "physical_qubits": [
+            128,
+            131,
+            132,
+            94,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            112,
+            113,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split5"
+          ],
+          "score": 0.24472576753715714,
+          "allocation_time": 2.5033950805664062e-05,
+          "metadata": {
+            "request": {
+              "program_id": "error_correctiond3_n5_9",
+              "n_qubits": 5,
+              "num_clbits": 5,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 49,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 5
+          }
+        }
+      ],
+      "circuit_ids": [
+        "cat_state_n4_5",
+        "deutsch_n2_6",
+        "dnn_n2_7",
+        "dnn_n8_8",
+        "error_correctiond3_n5_9"
+      ],
+      "clbit_counts": [
+        4,
+        2,
+        2,
+        8,
+        5
+      ]
+    },
+    {
+      "job_id": "d4sgeent3pms73997gi0",
+      "submit_time": 1765345082.9081817,
+      "batch_id": 3,
+      "num_circuits": 5,
+      "allocations": [
+        {
+          "program_id": "fredkin_n3_10",
+          "physical_qubits": [
+            129,
+            130,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "num_qubits": 9,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split6"
+          ],
+          "score": 0.36853805116433924,
+          "allocation_time": 9.584426879882812e-05,
+          "metadata": {
+            "request": {
+              "program_id": "fredkin_n3_10",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 8,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 9,
+            "required_size": 3
+          }
+        },
+        {
+          "program_id": "grover_n2_11",
+          "physical_qubits": [
+            57,
+            58
+          ],
+          "num_qubits": 2,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split7"
+          ],
+          "score": 0.9477973743878452,
+          "allocation_time": 4.220008850097656e-05,
+          "metadata": {
+            "request": {
+              "program_id": "grover_n2_11",
+              "n_qubits": 2,
+              "num_clbits": 2,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 2,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 2,
+            "required_size": 2
+          }
+        },
+        {
+          "program_id": "hs4_n4_12",
+          "physical_qubits": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            48,
+            51,
+            52
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split1"
+          ],
+          "score": 0.29577130561288534,
+          "allocation_time": 3.4332275390625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "hs4_n4_12",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 4,
+              "required_connectivity": 0.3333333333333333,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "ising_n10_13",
+          "physical_qubits": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            93,
+            49,
+            50,
+            56
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split3"
+          ],
+          "score": 0.340470723339388,
+          "allocation_time": 2.9087066650390625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "ising_n10_13",
+              "n_qubits": 10,
+              "num_clbits": 10,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 90,
+              "required_connectivity": 0.2,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 10
+          }
+        },
+        {
+          "program_id": "iswap_n2_14",
+          "physical_qubits": [
+            128,
+            131,
+            132,
+            94,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            112,
+            113,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split5"
+          ],
+          "score": 0.16472576753715712,
+          "allocation_time": 2.47955322265625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "iswap_n2_14",
+              "n_qubits": 2,
+              "num_clbits": 2,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 2,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 2
+          }
+        }
+      ],
+      "circuit_ids": [
+        "fredkin_n3_10",
+        "grover_n2_11",
+        "hs4_n4_12",
+        "ising_n10_13",
+        "iswap_n2_14"
+      ],
+      "clbit_counts": [
+        3,
+        2,
+        4,
+        10,
+        2
+      ]
+    },
+    {
+      "job_id": "d4sgeesfitbs739iue20",
+      "submit_time": 1765345083.7604363,
+      "batch_id": 4,
+      "num_circuits": 5,
+      "allocations": [
+        {
+          "program_id": "linearsolver_n3_15",
+          "physical_qubits": [
+            129,
+            130,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "num_qubits": 9,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split6"
+          ],
+          "score": 0.36853805116433924,
+          "allocation_time": 0.00010180473327636719,
+          "metadata": {
+            "request": {
+              "program_id": "linearsolver_n3_15",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 4,
+              "required_connectivity": 0.6666666666666666,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 9,
+            "required_size": 3
+          }
+        },
+        {
+          "program_id": "lpn_n5_16",
+          "physical_qubits": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            48,
+            51,
+            52
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split1"
+          ],
+          "score": 0.3357713056128853,
+          "allocation_time": 3.910064697265625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "lpn_n5_16",
+              "n_qubits": 5,
+              "num_clbits": 5,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 2,
+              "required_connectivity": 0.2,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 5
+          }
+        },
+        {
+          "program_id": "qaoa_n3_17",
+          "physical_qubits": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            93,
+            49,
+            50,
+            56
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split3"
+          ],
+          "score": 0.18047072333938793,
+          "allocation_time": 3.075599670410156e-05,
+          "metadata": {
+            "request": {
+              "program_id": "qaoa_n3_17",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 6,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 3
+          }
+        },
+        {
+          "program_id": "qaoa_n6_18",
+          "physical_qubits": [
+            128,
+            131,
+            132,
+            94,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            112,
+            113,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split5"
+          ],
+          "score": 0.27139243420382375,
+          "allocation_time": 2.6464462280273438e-05,
+          "metadata": {
+            "request": {
+              "program_id": "qaoa_n6_18",
+              "n_qubits": 6,
+              "num_clbits": 6,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 54,
+              "required_connectivity": 0.6,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 6
+          }
+        },
+        {
+          "program_id": "qec_en_n5_19",
+          "physical_qubits": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            15,
+            16,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            34,
+            35
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split0"
+          ],
+          "score": 0.22464709384012646,
+          "allocation_time": 2.002716064453125e-05,
+          "metadata": {
+            "request": {
+              "program_id": "qec_en_n5_19",
+              "n_qubits": 5,
+              "num_clbits": 5,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 10,
+              "required_connectivity": 0.4,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 5
+          }
+        }
+      ],
+      "circuit_ids": [
+        "linearsolver_n3_15",
+        "lpn_n5_16",
+        "qaoa_n3_17",
+        "qaoa_n6_18",
+        "qec_en_n5_19"
+      ],
+      "clbit_counts": [
+        3,
+        5,
+        3,
+        6,
+        5
+      ]
+    },
+    {
+      "job_id": "d4sgef45fjns73d2d2b0",
+      "submit_time": 1765345084.622806,
+      "batch_id": 5,
+      "num_circuits": 5,
+      "allocations": [
+        {
+          "program_id": "qft_n4_20",
+          "physical_qubits": [
+            129,
+            130,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "num_qubits": 9,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split6"
+          ],
+          "score": 0.39853805116433927,
+          "allocation_time": 8.106231689453125e-05,
+          "metadata": {
+            "request": {
+              "program_id": "qft_n4_20",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 6,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 9,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "qrng_n4_21",
+          "physical_qubits": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            48,
+            51,
+            52
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split1"
+          ],
+          "score": 0.29577130561288534,
+          "allocation_time": 3.8623809814453125e-05,
+          "metadata": {
+            "request": {
+              "program_id": "qrng_n4_21",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 0,
+              "required_connectivity": 0.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "quantumwalks_n2_22",
+          "physical_qubits": [
+            57,
+            58
+          ],
+          "num_qubits": 2,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split7"
+          ],
+          "score": 0.9477973743878452,
+          "allocation_time": 3.4332275390625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "quantumwalks_n2_22",
+              "n_qubits": 2,
+              "num_clbits": 2,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 3,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 2,
+            "required_size": 2
+          }
+        },
+        {
+          "program_id": "simon_n6_23",
+          "physical_qubits": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            93,
+            49,
+            50,
+            56
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split3"
+          ],
+          "score": 0.28713739000605454,
+          "allocation_time": 3.0040740966796875e-05,
+          "metadata": {
+            "request": {
+              "program_id": "simon_n6_23",
+              "n_qubits": 6,
+              "num_clbits": 6,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 2,
+              "required_connectivity": 0.13333333333333333,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 6
+          }
+        },
+        {
+          "program_id": "teleportation_n3_24",
+          "physical_qubits": [
+            128,
+            131,
+            132,
+            94,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            112,
+            113,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split5"
+          ],
+          "score": 0.16472576753715712,
+          "allocation_time": 2.47955322265625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "teleportation_n3_24",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 2,
+              "required_connectivity": 0.6666666666666666,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 3
+          }
+        }
+      ],
+      "circuit_ids": [
+        "qft_n4_20",
+        "qrng_n4_21",
+        "quantumwalks_n2_22",
+        "simon_n6_23",
+        "teleportation_n3_24"
+      ],
+      "clbit_counts": [
+        4,
+        4,
+        2,
+        6,
+        3
+      ]
+    },
+    {
+      "job_id": "d4sgefcfitbs739iue2g",
+      "submit_time": 1765345085.4632854,
+      "batch_id": 6,
+      "num_circuits": 4,
+      "allocations": [
+        {
+          "program_id": "toffoli_n3_25",
+          "physical_qubits": [
+            129,
+            130,
+            114,
+            115,
+            116,
+            117,
+            118,
+            119,
+            120
+          ],
+          "num_qubits": 9,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split6"
+          ],
+          "score": 0.36853805116433924,
+          "allocation_time": 7.867813110351562e-05,
+          "metadata": {
+            "request": {
+              "program_id": "toffoli_n3_25",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 6,
+              "required_connectivity": 1.0,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 9,
+            "required_size": 3
+          }
+        },
+        {
+          "program_id": "variational_n4_26",
+          "physical_qubits": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            17,
+            18,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            36,
+            37,
+            48,
+            51,
+            52
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split1"
+          ],
+          "score": 0.29577130561288534,
+          "allocation_time": 3.719329833984375e-05,
+          "metadata": {
+            "request": {
+              "program_id": "variational_n4_26",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 16,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "vqe_n4_27",
+          "physical_qubits": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            74,
+            75,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            93,
+            49,
+            50,
+            56
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split3"
+          ],
+          "score": 0.22047072333938794,
+          "allocation_time": 3.0040740966796875e-05,
+          "metadata": {
+            "request": {
+              "program_id": "vqe_n4_27",
+              "n_qubits": 4,
+              "num_clbits": 4,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 9,
+              "required_connectivity": 0.5,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 4
+          }
+        },
+        {
+          "program_id": "wstate_n3_28",
+          "physical_qubits": [
+            128,
+            131,
+            132,
+            94,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            112,
+            113,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127
+          ],
+          "num_qubits": 20,
+          "mapping": null,
+          "atomic_units_used": [
+            "comm_0_split5"
+          ],
+          "score": 0.16472576753715712,
+          "allocation_time": 2.5272369384765625e-05,
+          "metadata": {
+            "request": {
+              "program_id": "wstate_n3_28",
+              "n_qubits": 3,
+              "num_clbits": 3,
+              "min_connectivity": 0.5,
+              "priority": 0,
+              "noise_sensitive": false,
+              "max_avg_2q_error": null,
+              "max_readout_error": null,
+              "num_interactions": 2,
+              "required_connectivity": 0.3333333333333333,
+              "metadata": {}
+            },
+            "strategy": "best_fit",
+            "unit_size": 20,
+            "required_size": 3
+          }
+        }
+      ],
+      "circuit_ids": [
+        "toffoli_n3_25",
+        "variational_n4_26",
+        "vqe_n4_27",
+        "wstate_n3_28"
+      ],
+      "clbit_counts": [
+        3,
+        4,
+        4,
+        3
+      ]
+    }
+  ],
+  "start_time": 1765345078.5987132,
+  "end_time": 1765345085.4633517
+}
